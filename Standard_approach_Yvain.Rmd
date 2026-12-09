@@ -1,0 +1,225 @@
+---
+title: "Standard approach 2.0"
+author: "JB Camps"
+date: "2026-11-18"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r load}
+## Put your beast2 bin path here
+beast_bin_folder = "/home/jbcamps/Data/F/Stemmatologie/bayesian/beast/bin/"
+library("ape")
+library("phangorn")
+source("fbd.R")
+library("ggplot2")
+source("utils.R")
+```
+
+# Load data
+
+```{r loadData}
+data = import.TEIApparatus(file="texts/conversion_tei/Yvain_reviewed_2026_ids_simplified_merged.xml", appTypes = c("grammatical"))
+# Find rows with multiple readings and remove them
+data[grep(pattern = ",", data)] = NA
+class(data) = "numeric"
+# Find witnesses with too few variants
+apply(X = is.na(data), MARGIN = 2, FUN = sum) / nrow(data)
+data = data[, c("A", "An", "F", "G", "H", "P", "R", "S", "V")]
+max_state <- max(as.integer(data), na.rm = TRUE)
+data = phyDat(as.matrix(t(data)), type = "USER", levels = 0:max_state, ambiguity=NA)
+```
+
+# Analyses (current SOTA)
+
+## Maximum likelihood
+
+### Point estimate
+
+```{r peML}
+dm <- dist.hamming(data)
+mm_start <- NJ(dm)
+fit_mk <- pml(mm_start, data = data)
+fit_opt_stoch <- optim.pml(
+    fit_mk, 
+    rearrangement = "stochastic", # Replaces deterministic optNni = TRUE
+    optEdge = TRUE,     # Optimize branch lengths
+    #optGamma = TRUE,    # Fit +G (Gamma rate variation across site variants)
+    control = pml.control(trace = 0)
+)
+```
+
+```{r}
+plot(fit_opt_stoch$tree, "unrooted", show.node.label = TRUE, main="ML (Stoch. rearr.) point estimate")
+plot(fit_opt_NNI$tree, "unrooted", show.node.label = TRUE, main="ML (NNI) point estimate")
+```
+
+### Bootstrap
+
+Default, NNI (but if time is not an issue, and the tradition is below 20 witnesses, BS with stochastic rearrangement below can also be attempted)
+```{r bsML}
+dm <- dist.hamming(data)
+mm_start <- NJ(dm)
+fit_mk <- pml(mm_start, data = data)
+fit_opt_NNI <- optim.pml(
+    fit_mk, 
+    optNni = TRUE,
+    optEdge = TRUE,
+    control = pml.control(trace = 0)
+)
+bs_trees_nni <- bootstrap.pml(
+    fit_opt_NNI, 
+    bs = 1000, 
+    multicore = TRUE,
+    optNni = TRUE
+)
+bs_trees = bs_trees_nni
+```
+
+```{r bsMLStoch}
+dm <- dist.hamming(data)
+mm_start <- NJ(dm)
+fit_mk <- pml(mm_start, data = data)
+fit_opt_stoch <- optim.pml(
+    fit_mk, 
+    rearrangement = "stochastic", # Replaces deterministic optNni = TRUE
+    optEdge = TRUE,     # Optimize branch lengths
+    control = pml.control(trace = 0)
+)
+bs_trees_stoch <- bootstrap.pml(
+    fit_opt_stoch, 
+    bs = 1000, 
+    multicore = TRUE,
+    rearrangement = "stochastic" # Replaces deterministic optNni = TRUE
+)
+bs_trees = bs_trees_stoch
+```
+
+
+50% MRC tree:
+```{r}
+plot(ape::consensus(bs_trees, p = 0.5), 
+     "unrooted", 
+     show.node.label = TRUE,
+     main = "ML (NNI) MRC at 50%",
+     sub = "1000 Bootstrap replicates"
+     )
+```
+
+**Experimental: consensus network**
+```{r}
+cn = phangorn::consensusNet(bs_trees, 
+                            prob=0.3)
+plot(cn,
+     main = "ML (NNI) BS consensus network (p=0.3)",
+     sub = "1000 Bootstrap replicates"
+     )
+```
+
+## Maximum parsimony (TODO: optimise)
+
+```{r bsMP}
+mp_fun <- function(x) {
+  mm_start <- NJ(dist.hamming(x))
+  trees = pratchet(x, start = mm_start, minit = 10, maxit = 10000, all = TRUE, trace = 0, method = "fitch", rearrangements = "SPR", perturbation = "ratchet")
+  if (inherits(trees, "multiPhylo")) {
+    trees <- ape::consensus(trees, p = 1)
+  }
+  trees
+}
+bs_trees_mp = bootstrap.phyDat(data, FUN = mp_fun, bs = 100)
+bs_trees = bs_trees_mp
+```
+
+50% MRC tree:
+```{r}
+con <- ape::consensus(bs_trees, p = 0.5)
+con$node.label[1] <- ""  # optional: hide the trivial '1' at the center
+plot(con, 
+     "unrooted", 
+     show.node.label = TRUE,
+     edge.width = 2.5,
+     cex = 1.3,
+     font = 4,
+     main="MP (Ratchet) MRC at 50%",
+     sub = "1000 Bootstrap replicates")
+```
+
+**Experimental: consensus network**
+```{r}
+cn = phangorn::consensusNet(bs_trees, prob=0.3)
+plot(cn,
+     main = "MP BS consensus network (p=0.3)",
+     sub = "1000 Bootstrap replicates"
+     )
+```
+
+<!-- 
+P et C contaminés ? 
+Contamination extra-stemmatique ? 
+Ce sont aussi les deux plus tardifs
+-->
+
+## BI: FBD with relaxed clock, date priors, no root reading priors
+
+```{r}
+dates_vector = c(
+  "A"=1230,
+  "B"=1238,
+  "C"=1250,
+  "M"=1210,
+  "P"=1288,
+  "R"=1230,
+  "S"=1225
+)
+```
+
+
+```{r}
+BI = fbd(data,
+         dates_vector,
+         nj_init = FALSE,
+         template_file =
+           "beast_templates/FBD_uncorrLogNorm.xml",
+         out = "cliges_out/vanilla",
+         chain_length=10000000, 
+         bin_folder = beast_bin_folder)
+
+
+write.tree(BI$mrc_tree, file="cliges_out/vanilla_mrc.tree")
+write.tree(BI$mcc_tree, file="cliges_out/vanilla_mcc.tree")
+```
+
+Or just load them:
+```{r}
+# Just MCC/MRC
+BI = return_bi_trees("cliges_out/vanilla-dummyname.trees", bin_folder = beast_bin_folder)
+# All trees
+bi_alltrees = trees <- ape::read.nexus("cliges_out/vanilla-dummyname.trees")
+n_trees <- length(trees)
+burnin_cutoff <- floor(0.1 * n_trees)
+trees_after_burnin <- trees[(burnin_cutoff + 1):n_trees]
+```
+
+
+```{r}
+plot(BI$mrc_tree, type="unrooted", main="Fossilised BD (relaxed clock) MRC")#, show.node.label = TRUE)
+#plot(BI$mrc_tree)
+#plot(BI$mcc_tree)
+plot(BI$mcc_tree, type="unrooted", main="Fossilised BD (relaxed clock) Max. Clade Credib. ")
+```
+
+**Experimental: consensus network**
+```{r}
+plot(phangorn::consensusNet(trees_after_burnin, 
+                            prob=0.3),
+     main = "FBD (sc) consensus network (p=0.3)",
+     sub = "Samples drawn from posterior"
+     )
+```
+
+
+

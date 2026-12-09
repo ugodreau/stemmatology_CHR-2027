@@ -1,0 +1,3353 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="odd/out/OpenCollate.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="odd/out/OpenCollate.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Title</title>
+         </titleStmt>
+         <publicationStmt>
+            <p part="N">Publication Information</p>
+         </publicationStmt>
+         <sourceDesc default="false">
+            <listWit>
+            
+            <witness xml:id="B">
+               <msDesc status="draft">
+                  <msIdentifier>
+                     <settlement>Berlin</settlement>
+                     <repository>Staatsbibliothek und Preussischer Kulturbesitz</repository>
+                     <idno type="shelfmark">Gall. quarto 48</idno>
+                  </msIdentifier>
+               </msDesc>
+            </witness>
+            
+            <witness xml:id="P1">
+               <msDesc status="draft">
+                  <msIdentifier>
+                     <settlement>Paris</settlement>
+                     <repository>Bibliothèque nationale de France</repository>
+                     <idno type="shelfmark">français 2495</idno>
+                  </msIdentifier>
+               </msDesc>
+            </witness>
+            
+            <witness xml:id="R">
+               <msDesc status="draft">
+                  <msIdentifier>
+                     <settlement>Città del Vaticano</settlement>
+                     <repository>Biblioteca Apostolica Vaticana</repository>
+                     <idno type="shelfmark">Reginensi latini 1360</idno>
+                  </msIdentifier>
+               </msDesc>
+            </witness>
+            
+            <witness xml:id="W">
+               <msDesc status="draft">
+                  <msIdentifier>
+                     <settlement>Nottingham</settlement>
+                     <repository>University Library, Department of manuscripts</repository>
+                     <idno type="shelfmark">WLC/LM/6</idno>
+                  </msIdentifier>
+               </msDesc>
+            </witness>
+            
+            <witness xml:id="M">
+               <msDesc status="draft">
+                  <msIdentifier>
+                     <settlement>Antwerpen</settlement>
+                     <repository>Bibliotheek van het Ruusbroecgenootschap</repository>
+                     <idno type="shelfmark">hs. Neerl. 15/1</idno>
+                  </msIdentifier>
+               </msDesc>
+            </witness>
+            
+            </listWit>
+         </sourceDesc>
+      </fileDesc>
+  </teiHeader>
+   
+   <text>
+      <body>
+         <div part="N" org="uniform" sample="complete">
+            
+            <!--B jusqu'à Hiamont s'en fuient tel sept cent.
+            P1 Jusqu’a Eaumont s’en furent tel sept cent
+            R Jusqua E. s’an fuent bien vii cent
+            W Dusq'a Aumon s'enfuient tel set cent-->
+            
+            <l xml:id="l-1" part="N">
+               <app type="grammatical" xml:id="l-1_1" subtype="gramm">
+                  <!-- or maybe semlex:minor -->
+                  <rdg wit="#R #P1 #B">Jusqu'a</rdg>
+                  <rdg wit="#W">Dusq'a</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-1_2">
+                  <rdg wit="#W">Aumon</rdg>
+                  <rdg wit="#R">E.</rdg>
+                  <rdg wit="#P1">Eaumont</rdg>
+                  <rdg wit="#B">Hiamont</rdg>
+                  <rdg wit="#M" xml:lang="dum" type="adaptation"> hyamont </rdg>
+               </app>
+               <app type="graphemic" xml:id="l-1_3">
+                  <rdg wit="#W #B">s'enfuient</rdg>
+                  <rdg wit="#R">s'anfuient</rdg>
+                  <rdg wit="#P1">s'enfurent</rdg>
+               </app>
+               <app type="grammatical" subtype="gramm">
+                  <rdg wit="#W #P1 #B">tel</rdg>
+                  <rdg wit="#R">bien</rdg>
+               </app>
+               <app type="graphemic">
+                  <rdg wit="#W">set</rdg>
+                  <rdg wit="#R">vii</rdg>
+                  <rdg wit="#P1 #B">sept</rdg>
+               </app>
+               cent
+            </l>
+            
+           <!--B li plus en vont lor boiaus trainant.
+           P1 que li esdent hautemant enarant
+           R li plus heur votre lor voigx trahmant
+           W Li plus en vont lor boiax traïnant:-->
+                                                                      
+            <l xml:id="l-2" part="N"> 
+               <app type="semantic" xml:id="l-2_1">
+                  <rdg wit="#B #R #W">li plus 
+                     <app type="semantic" xml:id="l-2_2">
+                        <rdg wit="#B #W">en vont</rdg>
+                        <rdg wit="R">heur votre</rdg>
+                     </app> lor 
+                     <app type="semantic" xml:id="l-2_3">
+                        <rdg wit="#W #B">boiaus</rdg>
+                        <rdg wit="#R">voigx</rdg>
+                     </app> trainant</rdg> 
+                  <rdg wit="#P1">que li esdent hautemant enarant</rdg>                 
+               </app>
+            </l>
+            
+            <!--B + lor seignor voient; si li vont escriant
+            R lor soignor voient sih votre esetiant-->
+            
+            <l xml:id="l-3" part="N">
+               <app type="sequence" xml:id="l-3_1"><!--  type="deletion">-->
+                  <rdg wit="B R">lor 
+                     <app type="graphemic" xml:id="l-3_2">
+                        <rdg wit="#B">seignor</rdg>
+                        <rdg wit="#R">soignor</rdg>
+                     </app> voient si li votre escriant</rdg>
+                  <rdg wit="P1 W"/>                 
+               </app>
+            </l>
+            
+            <!--B 180" hé Hiamont sire, veci no finement.
+            P1 he Eaumont sire vez ci no finemant
+            R he E. sire vez ci voz finemant
+            W «∞Hé! Aumes, sire, ves ci no finemant.-->
+            
+            <l xml:id="l-4" part="N">he
+               <app type="graphemic" xml:id="l-4_1">
+                  <rdg wit="#B">Hiamont</rdg>
+                  <rdg wit="#P1">Eaumont</rdg>
+                  <rdg wit="#R">E.</rdg>
+                  <rdg wit="#W">Aumes</rdg>
+               </app> sire
+               <app type="graphemic" xml:id="l-4_2"> 
+                  <rdg wit="P1 R">vez ci</rdg>
+                  <rdg wit="B">veci</rdg> 
+                  <rdg wit="W">ves ci</rdg>
+               </app>
+               <app type="semantic" xml:id="l-4_3"> 
+                  <rdg wit="W P1 B">no</rdg>
+                  <rdg wit="R" cert="low">voz</rdg> 
+               </app>
+               <app type="graphemic" xml:id="l-4_4"> 
+                  <rdg wit="#B">finement</rdg>
+                  <rdg wit="#P1 #R #W">finemant</rdg> 
+               </app>
+               <app type="sequence" xml:id="l-4_5"><!-- type="addition">-->
+                  <rdg wit="#B #R #W"/>
+                  <rdg wit="#P1">li plusor vont lor boiax finant</rdg>
+<!--                  I have added this here cause I forgot to save space for the extra line-->
+               </app>
+            </l>
+            
+            <!--P1 li plusor vont lor boiax finant-->
+            
+            
+           <!-- B à toi uenons: car nos soiez garant.
+            P1 a toi venas que nos soies garant
+            R a toi fuons car nos soiez garrant
+            W A toi fuions que nos soies garant.∞»-->
+            
+            <l xml:id="l-5" part="N">a toi
+               <app type="semantic" xml:id="l-5_1">
+                  <rdg wit="#B #P1">
+                     <app type="grammatical" xml:id="l-5_2">
+                        <rdg wit="#B">venons</rdg>
+                        <rdg wit="#P1">venas</rdg>
+                     </app> 
+                  </rdg>
+                  <rdg wit="#R #W">
+                     <app type="graphemic" xml:id="l-5_3">
+                        <rdg wit="#R">fuons</rdg>
+                        <rdg wit="W">fuions</rdg>
+                     </app> 
+                  </rdg>
+               </app>
+               <app type="semantic" xml:id="l-5_4">
+                  <rdg wit="#B #R">car</rdg>
+                  <rdg wit="#P1 #W">que</rdg>
+               </app> nos
+               <app type="graphemic" xml:id="l-5_5">
+                  <rdg wit="#B #R">soiez</rdg>
+                  <rdg wit="#P1 #W">soies</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-5_6">
+                  <rdg wit="#B #P1 #W">garant</rdg>
+                  <rdg wit="#R">garrant</rdg>
+               </app>                 
+            </l>
+            
+            <!--B Hiamon l'entent; à poi d'ire ne fent.
+            P1 Eaumont lentent a poi dire nefent
+            R beaumionz lantant a pou dire ne fant
+            W Aumes l'entent; a poi d'ire ne fant.-->
+            
+            <l xml:id="l-6" part="N">
+               <app type="graphemic" xml:id="l-6_1">
+                  <rdg wit="#B">Hiamon</rdg>
+                  <rdg wit="#P1">Eaumont</rdg>
+                  <rdg wit="#R">Heaumionz</rdg>
+                  <rdg wit="W">Aumes</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-6_2">
+                  <rdg wit="#B #P1 #W">l'entent</rdg>
+                  <rdg wit="#R">l'antant</rdg>
+               </app> a
+               <app type="graphemic" xml:id="l-6_3">
+                  <rdg wit="#B #P1 #W">poi</rdg>
+                  <rdg wit="R">pou</rdg>
+               </app> d'ire ne
+               <app type="graphemic" xml:id="l-6_4">
+                  <rdg wit="#B #P1">fent</rdg>
+                  <rdg wit="#R #W">fant</rdg>
+               </app>
+            </l>
+            
+            <!--B tint Durendart sa entese le brant 
+            P1 tint durendart qui [...uche] durenant
+            R tin durendart si antoise loubranc
+            W Tint Durendal, s'a entesé le brant,
+            M Hi hilt den scarpen durendale-->
+            
+            <l xml:id="l-7" part="N">
+               <app type="grammatical" xml:id="l-7_1">
+                  <rdg wit="#B #P1 #W">tint</rdg>
+                  <rdg wit="#R">tin</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-7_2">
+                  <rdg wit="#B #P1 #R">durendart</rdg>
+                  <rdg wit="#W #M">durendal</rdg>
+               </app>
+               <app type="semantic" xml:id="l-7_3">
+                  <rdg wit="#B #R #W">
+                     <app type="grammatical" xml:id="l-7_4">
+                        <rdg wit="#B #W">s'a</rdg>
+                        <rdg wit="#R">si</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-7_5">
+                        <rdg wit="#B #W">entese le brant</rdg>
+                        <rdg wit="#P1">antoise loubranc</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1">qui [...uche] durenant</rdg>
+               </app>
+            </l>
+            
+            <!--B tote mollie de si au poign de sanc.
+            P1 x
+            R touz moilliez iert de ci au poig de sanc
+            W Tot mailenté, desci es poins sanglant.
+            M Die bebloet was altemale-->
+            
+            <l xml:id="l-8" part="N">
+               <app type="sequence" xml:id="l-8_1"><!--type="absence">-->
+                  <rdg wit="#P1"/>
+                  <rdg wit="#B #R #W #M">   
+                     <app type="semantic" xml:id="l-8_2">
+                        <rdg wit="#B #W">
+                           <app type="graphemic" xml:id="l-8_3">
+                              <rdg wit="#B">tote</rdg>
+                              <rdg wit="W">tot</rdg>
+                           </app>
+                        </rdg>
+                        <rdg wit="#R">touz</rdg>
+                     </app>
+                     <app type="semantic" xml:id="l-8_4">
+                        <rdg wit="#B #R">
+                           <app type="graphemic" xml:id="l-8_5">
+                              <rdg wit="#B">mollie</rdg>
+                              <rdg wit="#R">moilliez</rdg>
+                           </app>
+                        </rdg>
+                        <rdg wit="W">mailenté</rdg>
+                     </app>
+                     <app type="sequence" xml:id="l-8_6"><!--type="absence">-->
+                        <rdg wit="#R">iert</rdg>
+                        <rdg wit="#B #W"/>
+                     </app>
+                     <app type="graphemic" xml:id="l-8_7">
+                        <rdg wit="#B">de si</rdg>
+                        <rdg wit="#R">de ci</rdg>
+                        <rdg wit="#W">desci</rdg>
+                     </app>
+                     <app type="semantic" xml:id="l-8_8">
+                        <rdg wit="#B #R">au</rdg>
+                        <rdg wit="#W">es</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-8_9">
+                        <rdg wit="#B">poign</rdg>
+                        <rdg wit="#R">poig</rdg>
+                        <rdg wit="#W">poins</rdg>
+                     </app>
+                     <app type="ERROR" xml:id="l-8_10">
+                        <rdg wit="#B #R #W">
+                           <app type="grammatical" xml:id="l-8_11">
+                              <rdg wit="#B #R">de sanc</rdg>
+                              <rdg wit="#W">sanglant</rdg>
+                           </app>
+                        </rdg>
+                        <rdg wit="#M">bebloet</rdg>
+                     </app>
+                  </rdg>      
+               </app>
+            </l>
+            
+<!--            B par la batalle vet tost esperonnant.
+            P1 jusqu’a petit fera K. dolant
+            R par la bataille va tost aperoimant
+            W Dusq'a petit fera Karlon dolant.
+            M Dor die battaelge smet hi met sporen-->
+            
+            <l xml:id="l-9" part="N">
+               <app type="semantic" xml:id="l-9-1">
+                  <rdg wit="#B #R #M">par la
+                     <app type="ERROR" xml:id="l-9_2">
+                        <rdg wit="#B #R">
+                           <app type="graphemic" xml:id="l-9_3">
+                              <rdg wit="#B">batalle</rdg>
+                              <rdg wit="R">bataille</rdg>
+                           </app>
+                        </rdg>
+                        <rdg wit="#M">battaelge</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-9_4">
+                        <rdg wit="#B">vet</rdg>
+                        <rdg wit="#R">va</rdg>
+                     </app> tost
+                     <app type="semantic" xml:id="l-9_5">
+                        <rdg wit="#B">esperonnant</rdg>
+                        <rdg wit="#R">aperoimant</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1 #W">
+                     <app type="graphemic" xml:id="l-9_6">
+                        <rdg wit="#P1">Jusqu'a</rdg>
+                        <rdg wit="W">Dusqu'a</rdg>
+                     </app> petit fera
+                     <app type="graphemic" xml:id="l-9_7">
+                        <rdg wit="#P1">K.</rdg>
+                        <rdg wit="#W">Karlon</rdg>
+                     </app> dolant
+                  </rdg>
+               </app>
+            </l>
+            
+<!--            B fiert Anquetin, un preu conte vallian:
+            P1 Fiert anquitin le pu/ (prince?) et le vaillant
+            R fiert anquitin .i. prou conte vaillant
+            W Fiert Ansquetin, un tel prince vallant
+            M Antquintine den hertoge vercoren-->
+            
+            <l xml:id="l-10" part="N"> fiert
+               <app type="graphemic" xml:id="l-10_1">
+                  <rdg wit="#B">anquetin</rdg>
+                  <rdg wit="P1 #R">anquitin</rdg>
+                  <rdg wit="#W">Ansquetin</rdg>
+               </app>
+               <app type="semantic" xml:id="l-10_2">
+                  <rdg wit="#B #R #W">
+                     <app type="graphemic" xml:id="l-10_3">
+                        <rdg wit="#B #W">un</rdg>
+                        <rdg wit="#R">.i.</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1 #M">
+                     <app type="ERROR" xml:id="l-10_4">
+                        <rdg wit="#P1">le</rdg>
+                        <rdg wit="#M">den</rdg>
+                     </app>
+                  </rdg>
+               </app>
+               <app type="semantic" xml:id="l-10_5">
+                  <rdg wit="#B #R #M">
+                     <app type="graphemic" xml:id="l-10_6">
+                        <rdg wit="#B">preu</rdg>
+                        <rdg wit="#R">prou</rdg>
+                     </app> 
+                     <app type="ERROR" xml:id="l-10_7">
+                        <rdg wit="#B #R">conte</rdg>
+                        <rdg wit="#M">hertoge</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1 #W">
+                     <app type="sequence" xml:id="l-10_8"><!--type="absence">-->
+                        <rdg wit="#W">tel</rdg>
+                        <rdg wit="#P1"/>
+                     </app> prince
+                  </rdg>
+               </app>
+               <app type="sequence" xml:id="l-10_9"><!--type="absence">-->
+                  <rdg wit="#P1">et le</rdg>
+                  <rdg wit="#B #R #W #M"/>
+               </app>
+               <app type="graphemic" xml:id="l-10_10">
+                  <rdg wit="#B">vallian</rdg>
+                  <rdg wit="#P1 #R">vaillant</rdg>
+                  <rdg wit="#W">vallant</rdg>
+               </app>
+            </l>
+            
+<!--            B Karles n'ot homme gueres miuz conbatant.
+            P1 K. navoit home nuels conbatant
+            R .K. nout home gaires muiz conbatant
+            W Karles n'ot ome gaires mels conbatant.-->
+            
+            <l xml:id="l-11" part="N">
+               <app type="graphemic" xml:id="l-11_1">
+                  <rdg wit="#B #W">Karles</rdg>
+                  <rdg wit="#P1 #R">K.</rdg>
+               </app>
+               <app type="semantic" xml:id="l-11_2">
+                  <rdg wit="#B #R #W">
+                     <app type="graphemic" xml:id="l-11_3">
+                        <rdg wit="#B #W">n'ot</rdg>
+                        <rdg wit="#R">nout</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1">navoit</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-11_4">
+                  <rdg wit="#B">homme</rdg>
+                  <rdg wit="#P1 #R">home</rdg>
+                  <rdg wit="#W">ome</rdg>
+               </app>
+               <app type="sequence" xml:id="l-11_5"><!--type="absence">-->
+                  <rdg wit="#B #R #W">
+                     <app type="graphemic" xml:id="l-11_6">
+                        <rdg wit="#B">gueres</rdg>
+                        <rdg wit="#R #W">gaires</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1"/>
+               </app>
+               <app type="graphemic" xml:id="l-11_8">
+                  <rdg wit="#B #R">muiz</rdg>
+                  <rdg wit="#P1 W">mels</rdg>
+               </app> conbatant
+            </l>
+            
+    <!--        B li rois Hiamon le fiert par tel semblant,
+            P1 li rois Eaumont le fiert par tel sanblant
+            R li rois .e. lou fiert par tel samblant
+            W Li rois Eaumons le fiert par tel sanlant-->
+            
+            <l xml:id="l-12" part="N"> li rois
+               <app type="graphemic" xml:id="l-12_1">
+                  <rdg wit="#B">Hiamon</rdg>
+                  <rdg wit="#P1">Eaumont</rdg>
+                  <rdg wit="#R">.e.</rdg>
+                  <rdg wit="#W">Eaumons</rdg>
+               </app>
+               <app type="semantic" xml:id="l-12_2">
+                  <rdg wit="#B #P1 #W">le</rdg>
+                  <rdg wit="#R">lou</rdg>
+               </app> fiert par tel
+               <app type="graphemic" xml:id="l-12_4">
+                  <rdg wit="#B">semblant</rdg>
+                  <rdg wit="#P1">sanblant</rdg>
+                  <rdg wit="#R">samblant</rdg>
+                  <rdg wit="#W">sanlant</rdg>
+               </app>
+            </l>
+            
+        <!--    B onques de l'iaume ne pout auoir garant;
+            P1 onques del elme ne pot avoir Garant
+            R onques de leaume ne pout avoir garrant
+            W Onques del hialme ne pot avoir garant,
+            M Dat hi sinen helm cliven dede-->
+            
+            <l xml:id="l-13" part="N">onques del
+               <app type="ERROR" xml:id="l-13_1">
+                  <rdg wit="#B #P1 #R #W">
+                     <app type="graphemic" xml:id="l-13_2">
+                        <rdg wit="#B">iaume</rdg>
+                        <rdg wit="#P1">elme</rdg>
+                        <rdg wit="#R">eaume</rdg>
+                        <rdg wit="#W">hialme</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#M">helm</rdg>
+               </app> ne
+               <app type="graphemic" xml:id="l-13_3">
+                  <rdg wit="#B #R">pout</rdg>
+                  <rdg wit="#P1 #W">pot</rdg>
+               </app> avoir
+               <app type="graphemic" xml:id="l-13_4">
+                  <rdg wit="#B #P1 #W">garant</rdg>
+                  <rdg wit="#R">garrant</rdg>
+               </app>
+            </l>
+            
+      <!--      B coife de fer ne li valut un gant.
+            P1 coife de fer ni valut .i. besant
+            R coiffe de fer ne si valut .i. gant
+            W Coife de fer n'i contrevalt un gant;
+            M Die coufie en stoet hem nit in staden-->
+            
+            <l xml:id="l-14" part="N">
+               <app type="ERROR" xml:id="l-14_1">
+                  <rdg wit="#B #P1 #R #W">
+                     <app type="graphemic" xml:id="l-14_2">
+                        <rdg wit="#B #P1 #W">coife</rdg>
+                        <rdg wit="#R">coiffe</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#M">coufie</rdg>
+               </app> de fer
+               <app type="graphemic" xml:id="l-14_3">
+                  <rdg wit="#B #R">ne li</rdg>
+                  <rdg wit="#P1 #W">n'i</rdg>
+               </app>
+               <app type="semantic" xml:id="l-14_4">
+                  <rdg wit="#B #P1 #R">valut</rdg>
+                  <rdg wit="#W">contrevalt</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-14_5">
+                  <rdg wit="#B #W">un</rdg>
+                  <rdg wit="#P1 #R">.i.</rdg>
+               </app>
+               <app type="semantic" xml:id="l-14_6">
+                  <rdg wit="#B #R #W">gant</rdg>
+                  <rdg wit="#P1">besant</rdg>
+               </app>
+            </l>
+            
+        <!--    B iuqu'as espaules le vet tot porfendant.
+            P1 jusqu’a ses paules le vait tot portandant
+            R jusques espaules lou va tot porfandant
+            W Dusqu'es espaules le va tot porfendant.
+            M Toten scoudren dedi tsuert baden-->
+            
+            <l xml:id="l-15" part="N">
+               <app type="ERROR" xml:id="l-15_1">
+                  <rdg wit="#B #P1 #R #W">
+                     <app type="graphemic" xml:id="l-15_2">
+                        <rdg wit="#B #P1">iusq'as</rdg>
+                        <rdg wit="#R">jusques</rdg>
+                        <rdg wit="#W">dusqu'es</rdg>
+                     </app> espaules
+                  </rdg>
+                  <rdg wit="#M">toten scoudren</rdg>
+               </app> 
+               <app type="graphemic" xml:id="l-15_3">
+                  <rdg wit="#B #P1 #W">le</rdg>
+                  <rdg wit="#R">lou</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-15_4">
+                  <rdg wit="#B">vet</rdg>
+                  <rdg wit="#P1">vait</rdg>
+                  <rdg wit="#R #W">va</rdg>
+               </app> tot
+               <app type="graphemic" xml:id="l-15_5">
+                  <rdg wit="#B #W">porfendant</rdg>
+                  <rdg wit="#P1 #R">porfandant</rdg>
+               </app>
+            </l>
+            
+         <!--   B oez merueille por dieu le roi amant. 
+            P1 oiez merveille por deu oinpotant
+            R oiez mervoilles por deu lou roi aumant
+            W Oiés mervelle, por Deu le raemant:
+            M Nv hort dor gode wonder groet-->
+            
+            <l xml:id="l-16" part="N">
+               <app type="ERROR" xml:id="l-16_1">
+                  <rdg wit="#B #P1 #R #W">
+                     <app type="graphemic" xml:id="l-16_2">
+                        <rdg wit="#B">oez</rdg>
+                        <rdg wit="#P1 #R">oiez</rdg>
+                        <rdg wit="#W">oiés</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-16_3">
+                        <rdg wit="#B #P1">merueille</rdg>
+                        <rdg wit="#R">mervoilles</rdg>
+                        <rdg wit="#W">mervelle</rdg>
+                     </app> por
+                     <app type="graphemic" xml:id="l-16_4">
+                        <rdg wit="#B">dieu</rdg>
+                        <rdg wit="#P1 #R #W">deu</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#M">hort dor gode wonder groet</rdg>
+               </app>
+               <app type="semantic" xml:id="l-16_5">
+                  <rdg wit="#B #R">le roi amant</rdg>
+                  <rdg wit="#P1">oinpotant</rdg>
+                  <rdg wit="#W">le raemant</rdg>
+               </app>
+            </l>
+            
+       <!--     B li cors chai; taut ala tornoiant 
+            P1 tant a ale li cors de li [tronant]
+            R li corps [chei] tant a la tornoiant
+            W Li cors caï, tant ala tornïant-->
+            
+            <l xml:id="l-17" part="N">
+               <app type="sequence" xml:id="l-17_1"><!-- type="addition">-->
+                  <rdg wit="#P1">tant a ale</rdg>
+                  <rdg wit="#B #R #W"/>
+               </app> li
+               <app type="graphemic" xml:id="l-17_2">
+                  <rdg wit="#B #P1 #W">cors</rdg>
+                  <rdg wit="#R">corps</rdg>
+               </app>
+               <app type="sequence" xml:id="l-17_3"><!--type="absence">-->
+                  <rdg wit="#B #R #W">
+                     <app type="graphemic" xml:id="l-17_4">
+                        <rdg wit="#B">chai</rdg>
+                        <rdg wit="#R">chei</rdg>
+                        <rdg wit="#W">cai</rdg>
+                     </app> tant
+                  </rdg>
+                  <rdg wit="#P1"/> 
+               </app>
+               <app type="semantic" xml:id="l-17_5">
+                  <rdg wit="#B #R #W">a la</rdg>
+                  <rdg wit="#P1">de li</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-17_6">
+                  <rdg wit="#B #R">tornoiant</rdg>
+                  <rdg wit="#P1">tronant</rdg>
+                  <rdg wit="#W">torniant</rdg>
+               </app>
+            </l>
+            
+            
+     <!--       B que il reuint ariere en son soiant, 
+            P1 p/ … petit […] en estant              
+            R q’il revint arriers an son seant
+            W Que il revint a tere en son seant,
+            M Hi viel neder wel na doet-->
+            
+            <l xml:id="l-18" part="N">
+               <app type="semantic" xml:id="l-18_2">
+                  <rdg wit="#B #R #W">
+                     <app type="graphemic" xml:id="l-18_3">
+                        <rdg wit="#B #W">que il</rdg>
+                        <rdg wit="#R">q'il</rdg>
+                     </app> revint
+                     <app type="semantic" xml:id="l-18_4">
+                        <rdg wit="#B #R">
+                           <app type="graphemic" xml:id="l-18_5">
+                              <rdg wit="B">ariere</rdg>
+                              <rdg wit="#R">arriers</rdg>
+                           </app>
+                        </rdg>
+                        <rdg wit="#W">a tere</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-18_6">
+                        <rdg wit="#B #W">en</rdg>
+                        <rdg wit="#R">an</rdg>
+                     </app> son
+                     <app type="graphemic" xml:id="l-18_7">
+                        <rdg wit="#B">soiant</rdg>
+                        <rdg wit="#R #W">seant</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1">que petit [...] en estant</rdg>
+               </app>
+            </l>
+            
+            
+            
+      <!--      B ses mains tendues au ciel vers oriant. 
+            P1 ses mains tendues vers le ciel decenant
+            R ses mains tandues au ciel vers oriant
+            W Ses mains tenduës al ciel vers Eurïant;
+            M Sine hande leide hi te gader-->
+            
+            <l xml:id="l-19" part="N"> 
+               <app type="ERROR" xml:id="l-19_1">
+                  <rdg wit="#B #P1 #R #W">ses mains</rdg>
+                  <rdg wit="#M">sine handen</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-19_2">
+                  <rdg wit="#B #P1 #W">tendues</rdg>
+                  <rdg wit="#R">tandues</rdg>
+               </app>
+               <app type="grammatical" xml:id="l-19_3" subtype="gramm"><!-- Okay, but both grammeme and order -->
+                  <rdg wit="#B #R #W">au ciel vers</rdg>
+                  <rdg wit="#P1">vers le ciel</rdg>
+               </app>
+               <app type="semantic" xml:id="l-19_4">
+                  <rdg wit="#B #R #W">
+                     <app type="graphemic" xml:id="l-19_5">
+                        <rdg wit="#B #R">oriant</rdg>
+                        <rdg wit="#W">Euriant</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1">decenant</rdg>
+               </app>
+            </l>
+            
+            
+           <!-- P1 ainsis ne vint li ber en son seant-->
+            
+            <l xml:id="l-20" part="N">
+               <app type="sequence" xml:id="l-20_1"><!-- type="addition">-->
+                  <rdg wit="#P1">ainsis ne vint li bex en son seant</rdg>
+                  <rdg wit="#B #R #W #M"/>
+               </app>
+            </l>
+            
+            
+           <!-- B l'ame emporterent li ange en chantant. 
+            P1 l’arme en portent li angle tot chantant
+            R lame amportarent li ange tot chantant
+            W L'arme enporterent li angele tot cantant.-->
+            
+            <l xml:id="l-21" part="N">
+               <app type="graphemic" xml:id="l-21_1">
+                  <rdg wit="#B #R">l'ame</rdg>
+                  <rdg wit="#P1 #W">l'arme</rdg>
+               </app>
+               <app type="grammatical" xml:id="l-21_2">
+                  <rdg wit="#P1">enportent</rdg>
+                  <rdg wit="#B #R #W">
+                     <app type="graphemic" xml:id="l-21_3">
+                        <rdg wit="#B">emporterent</rdg>
+                        <rdg wit="#R">amportarent</rdg>
+                        <rdg wit="#W">enporterent</rdg>
+                     </app>
+                  </rdg>
+               </app> li
+               <app type="graphemic" xml:id="l-21_4">
+                  <rdg wit="#B #R">ange</rdg>
+                  <rdg wit="#P1">angle</rdg>
+                  <rdg wit="#W">angele</rdg>
+               </app>
+               <app type="semantic" xml:id="l-21_5">
+                  <rdg wit="#B">en</rdg>
+                  <rdg wit="#P1 #R #W">tot</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-21_6">
+                  <rdg wit="#B #P1 #R">chantant</rdg>
+                  <rdg wit="#W">cantant</rdg>
+               </app>
+            </l>
+            
+            
+          <!--  
+            B Karles le voit, qui bien fu dieu creant. 
+            P1 K. le voit si ut le cuer dolant
+            R K. lou voit qui bien fist deu creant
+            W Karles le vit, qui bien ert Deu creant,-->
+            
+            <l xml:id="l-22" part="N">
+               <app type="graphemic" xml:id="l-22_1">
+                  <rdg wit="#B #W">Karles</rdg>
+                  <rdg wit="#P1 #R">K.</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-22_2">
+                  <rdg wit="#B #P1 #W">le</rdg>
+                  <rdg wit="#R">lou</rdg>
+               </app>
+               <app type="semantic" xml:id="l-22_3">
+                  <rdg wit="#B #P1 #R">voit</rdg>
+                  <rdg wit="#W">vit</rdg>
+               </app>
+               <app type="semantic" xml:id="l-22_4">
+                  <rdg wit="#B #R #W"> qui bien
+                     <app type="grammatical" xml:id="l-22_5">
+                        <rdg wit="#B">fu</rdg>
+                        <rdg wit="#R">fist</rdg>
+                        <rdg wit="#W">ert</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-22_6">
+                        <rdg wit="#B">dieu</rdg>
+                        <rdg wit="#R #W">deu</rdg>
+                     </app>creant
+                  </rdg>
+                  <rdg wit="#P1">si ut le cuer dolant</rdg>
+               </app>
+            </l>
+            
+          <!--  B hé diex, que duel il en voit demenant.
+            P1 he dex qu’il duel il en va demenant
+            R he dex qu’il duel il an va demenant 
+            W Et, Dex, quel duel il en va demenant!-->
+            
+            
+            <l xml:id="l-23" part="N">
+               <app type="semantic" xml:id="l-23_1">
+                  <rdg wit="#B #P1 #R">he</rdg>
+                  <rdg wit="#W">et</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-23_2">
+                  <rdg wit="#B">diex</rdg>
+                  <rdg wit="#P1 #R #W">dex</rdg>
+               </app>
+               <app type="grammatical" xml:id="l-23_3">
+                  <rdg wit="#B">que</rdg>
+                  <rdg wit="#P1 #R">qu'il</rdg>
+                  <rdg wit="#W">quel</rdg>
+               </app> duel il
+               <app type="graphemic" xml:id="l-23_4">
+                  <rdg wit="#B #P1 #W">en</rdg>
+                  <rdg wit="#R">an</rdg>
+               </app>
+               <app type="grammatical" xml:id="l-23_5">
+                  <rdg wit="#B">voit</rdg>
+                  <rdg wit="#P1 #R #W">va</rdg>
+               </app> demenant               
+            </l>
+  
+
+          <!--  M Nochtan addi so grote machte
+            M Dat hi weder op stoet met crachte
+
+            M Ende pensde (-)[-\-\-\-\-\-\-\-\-\-]-->
+            
+            
+          <!--  PART 2
+            
+            B
+            B Grant fu l'estor, moult fist à vesoignier. 
+            P1 Granz fu lestors moult fist a resoignier
+            R Granz fut l’estor moult fit a resoignier
+            W Grans fu l'estors, molt fist a resognier.-->
+            
+            <l xml:id="l-24" part="N">
+               <app type="graphemic" xml:id="l-24_1">
+                  <rdg wit="#B">grant</rdg>
+                  <rdg wit="#P1 #R">granz</rdg>
+                  <rdg wit="#W">grans</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-24_2">
+                  <rdg wit="#B #P1 #W">fu</rdg>
+                  <rdg wit="#R">fut</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-24_3">
+                  <rdg wit="#B #R">l'estor</rdg>
+                  <rdg wit="#P1 #W">l'estors</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-24_4">
+                  <rdg wit="#B #P1 #R">moult</rdg>
+                  <rdg wit="#W">molt</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-24_5">
+                  <rdg wit="#B #P1 #W">fist</rdg>
+                  <rdg wit="#R">fit</rdg>
+               </app>a
+               <app type="graphemic" xml:id="l-24_6">
+                  <rdg wit="#B #P1 #R">resoignier</rdg>
+                  <rdg wit="#W">resognier</rdg>
+               </app>
+            </l>
+            
+            
+          <!--  B mes des messages vos redoi acomtier, 
+            P1 or vos vuel je des message noncier
+            R oyes de messaiges vos doi ore esquoitier
+            W Or des mesages vos vuel jo acointier-->
+            
+            <l xml:id="l-25" part="N">
+               <app type="semantic" xml:id="l-25_1">
+                  <rdg wit="#B #R #W">
+                     <app type="semantic" xml:id="l-25_2">
+                        <rdg wit="#B">mes</rdg>
+                        <rdg wit="#R">oyes</rdg>
+                        <rdg wit="#W">or</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-25_3">
+                        <rdg wit="#B #W">des</rdg>
+                        <rdg wit="#R">de</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-25_4">
+                        <rdg wit="#B">messages</rdg>
+                        <rdg wit="#R">messaiges</rdg>
+                        <rdg wit="#W">mesages</rdg>
+                     </app>vos
+                     <app type="semantic" xml:id="l-25_5">
+                        <rdg wit="#B">redoi</rdg>
+                        <rdg wit="#R">doi ore</rdg>
+                        <rdg wit="#W">vuel jo</rdg>
+                     </app>
+                     <app type="semantic" xml:id="l-25_6">
+                        <rdg wit="#B #W">
+                           <app type="graphemic" xml:id="l-25_7">
+                              <rdg wit="#B">acomtier</rdg>
+                              <rdg wit="#W">acointier</rdg>
+                           </app>
+                        </rdg>
+                        <rdg wit="#R">esquoitier</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="P1">or vos vuel je des message noncier</rdg>
+               </app>
+            </l>
+            
+       <!--     
+            B qui sunt alé lor message noncier. 
+            P1 qui s’en alerent as trez en mesagier
+            R Qui sont ale leur messaige noncier
+            W Qui vont as tres le mesage nonchier.-->
+            
+            <l xml:id="l-26" part="N">qui
+               <app type="grammatical" xml:id="l-26_1">
+                  <rdg wit="#B #R">
+                     <app type="graphemic" xml:id="l-26_2">
+                        <rdg wit="#B">sunt alé</rdg>
+                        <rdg wit="#R">sont alé</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1">s'en alerent</rdg>
+                  <rdg wit="#W">vont</rdg>
+               </app>
+               <app type="semantic" xml:id="l-26_3">
+                  <rdg wit="#B #R #W">
+                     <app type="sequence" xml:id="l-26_4"><!-- type="insertion">-->
+                        <rdg wit="#B #R"/>
+                        <rdg wit="#W">tres</rdg>
+                     </app>
+                     <app type="semantic" xml:id="l-26_5">
+                        <rdg wit="#B #R">
+                           <app type="graphemic" xml:id="l-26_6">
+                              <rdg wit="#B">lor</rdg>
+                              <rdg wit="#R">leur</rdg>
+                           </app>
+                        </rdg>
+                        <rdg wit="#W">le</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-26_7">
+                        <rdg wit="#B">message</rdg>
+                        <rdg wit="#R">messaige</rdg>
+                        <rdg wit="#W">mesage</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-26_8">
+                        <rdg wit="#B #R">noncier</rdg>
+                        <rdg wit="#W">nonchier</rdg>
+                     </app>
+                  </rdg>     
+                  <rdg wit="#P1">as trez en mesagier</rdg>
+               </app>
+            </l>
+            
+            
+           <!-- B vienent as tres, commencent à noncier. 
+            P1 as tantes vienent si prennent a huicher
+            R vienent estez/ si prannent a huichier
+            W Vienent as tentes, si pensent del hucier:-->
+            
+            
+            <l xml:id="l-27" part="N">
+               <app type="sequence" xml:id="l-27_1">
+                  <rdg wit="#B #R #W"/>
+                  <rdg wit="#P1" xml:id="l-27_order">as tantes</rdg>
+               </app> vienent
+               <app type="sequence" xml:id="l-27_2">
+                  <rdg wit="#B #R #W">
+                     <app type="semantic" xml:id="l-27_3">
+                        <rdg wit="#B">as tres</rdg>
+                        <rdg wit="#R">estez</rdg>
+                        <rdg wit="#W" corresp="l-27_order">as tentes</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1"/>
+               </app>
+               <app type="semantic" xml:id="l-27_4">
+                  <rdg wit="#B">commencent à noncier</rdg>
+                  <rdg wit="#P1 #R #W"> si
+                     <app type="semantic" xml:id="l-27_5">
+                        <rdg wit="#P1 #R">
+                           <app type="graphemic" xml:id="l-27_6">
+                              <rdg wit="#P1">prennent</rdg>
+                              <rdg wit="#R">prannent</rdg>
+                           </app> a
+                        </rdg>
+                        <rdg wit="#W">pensent del</rdg>
+                     </app> 
+                     <app type="graphemic" xml:id="l-27_7">
+                        <rdg wit="#P1">huicher</rdg>
+                        <rdg wit="#R">huichier</rdg>
+                        <rdg wit="#W">hucier</rdg>
+                     </app>
+                  </rdg>
+               </app>
+            </l>
+            
+            
+        <!--    B "or tost, seignor, venez Karlon aidier. 
+            P1 or tost baron venez K. aidier
+            R or tost soignor venez .K. Aidier
+            W Or tost, baron, venés Karlon aidier,-->
+            
+            <l xml:id="l-28" part="N">or tost
+               <app type="semantic" xml:id="l-28_1">
+                  <rdg wit="#B #R">
+                     <app type="graphemic" xml:id="l-28_2">
+                        <rdg wit="#B">seignor</rdg>
+                        <rdg wit="#R">soignor</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1 #W">baron</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-28_3">
+                  <rdg wit="#B #P1 #R">venez</rdg>
+                  <rdg wit="#W">vené</rdg>
+               </app> Karlon aidier
+            </l>
+            
+            
+         <!--   B soz Aspremont est en grant destorbier. 
+            P1 Souz aspremont est en tot en conbrier
+            R voz apremont est a grant anconbrier
+            W Sos Aspremont est a tel enconbrier,-->
+            
+            <l xml:id="l-29" part="N">
+               <app type="semantic" xml:id="l-29_1">
+                  <rdg wit="#B #P1 #W">
+                     <app type="graphemic" xml:id="l-29_2">
+                        <rdg wit="#B">soz</rdg>
+                        <rdg wit="#P1">souz</rdg>
+                        <rdg wit="#W">sos</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#R">voz</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-29_3">
+                  <rdg wit="#B #P1 #W">aspremont</rdg>
+                  <rdg wit="#R">apremont</rdg>
+               </app>est
+               <app type="grammatical" xml:id="l-29_4" subtype="gramm">
+                  <rdg wit="#B #P1">en</rdg>
+                  <rdg wit="#R #W">a</rdg>
+               </app>
+               <app type="semantic" xml:id="l-29_5">
+                  <rdg wit="#B #R">grant</rdg>
+                  <rdg wit="#P1">tot</rdg>
+                  <rdg wit="#W">tel</rdg>
+               </app>
+               <app type="semantic" xml:id="l-29_6">
+                  <rdg wit="#B">destorbier</rdg>
+                  <rdg wit="#P1 #R #W">
+                     <app type="graphemic" xml:id="l-29_7">
+                        <rdg wit="#P1 #W">enconbrier</rdg>
+                        <rdg wit="#R">anconbrier</rdg>
+                     </app>
+                  </rdg>
+               </app>
+            </l>
+            
+            
+         <!--   B et vostre ami en ont si grant mestier: 
+            P1 et votre ami .i en ont grant mestier
+            R et votre ami an ont si grant mestier
+            W Et vos amis qui en ont grant mestier;-->
+            
+            <l xml:id="l-30" part="N">et
+               <app type="grammatical" xml:id="l-30_1">
+                  <rdg wit="#B #P1 #R">
+                     <app type="graphemic" xml:id="l-30_2">
+                        <rdg wit="#B">vostre</rdg>
+                        <rdg wit="#P1 #R">votre</rdg>
+                     </app> ami
+                  </rdg>
+                  <rdg wit="#W">vos amis</rdg>
+               </app>
+               <app type="sequence" xml:id="l-30_3"><!-- type="insertion">-->
+                  <rdg wit="#B #R"/>
+                  <rdg wit="#P1">.i</rdg>
+                  <rdg wit="#W">qui</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-30_4">
+                  <rdg wit="#B #P1 #W">en</rdg>
+                  <rdg wit="#R">an</rdg>
+               </app>ont
+               <app type="sequence" xml:id="l-30_5"><!-- type="insertion">-->
+                  <rdg wit="#B #R">si</rdg>
+                  <rdg wit="#P1 #W"/>
+               </app> grant mestier
+            </l>
+            
+            
+         <!--   B se tost ne fetes, nient est du reperier.
+            P1 se tost nel faites nel varrez repairier
+            R se tost nou faites nou varroiz repairier
+            W Se tost nel faites, nes verrés repairier.-->
+            
+            <l xml:id="l-31" part="N">se tost
+               <app type="grammatical" xml:id="l-31_1">
+                  <rdg wit="#B">ne</rdg>
+                  <rdg wit="#P1 #W">nel</rdg>
+                  <rdg wit="#R">nou</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-31_2">
+                  <rdg wit="#B">fetes</rdg>
+                  <rdg wit="#P1 #R #W">faites</rdg>
+               </app>
+               <app type="semantic" xml:id="l-31_3">
+                  <rdg wit="#B">nient</rdg>
+                  <rdg wit="#P1 #R #W">
+                     <app type="grammatical" xml:id="l-31_4">
+                        <rdg wit="#P1">nel</rdg>
+                        <rdg wit="#R">nou</rdg>
+                        <rdg wit="#W">nes</rdg>
+                     </app>
+                  </rdg>
+               </app>
+               <app type="semantic" xml:id="l-31_5">
+                  <rdg wit="#B">est du</rdg>
+                  <rdg wit="#P1 #R #W">
+                     <app type="grammatical" xml:id="l-31_6">
+                        <rdg wit="#P1 #W">
+                           <app type="graphemic" xml:id="l-31_7">
+                              <rdg wit="#P1">varrez</rdg>
+                              <rdg wit="#W">verrés</rdg>
+                           </app>
+                        </rdg>
+                        <rdg wit="#R">varroiz</rdg>
+                     </app>
+                  </rdg>
+               </app>
+               <app type="graphemic" xml:id="l-31_8">
+                  <rdg wit="#B">reperier</rdg>
+                  <rdg wit="#P1 #R #W">repairierś</rdg>
+               </app>
+            </l>
+            
+            
+         <!--   B qui au besoign ne li uiendra edier, 
+            P1 qui au besoing ne loz ira aidier
+            R qui au besoig I demorra errier
+            W Qui al besoing demoërra arrier,-->
+            
+            <l xml:id="l-32" part="N">qui
+               <app type="semantic" xml:id="l-32_1">
+                  <rdg wit="#B #P1 #R">au</rdg>
+                  <rdg wit="#W">al</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-32_2">
+                  <rdg wit="#B">besoign</rdg>
+                  <rdg wit="#P1 #W">besoing</rdg>
+                  <rdg wit="#R">besoig</rdg>
+               </app>
+               <app type="semantic" xml:id="l-32_3">
+                  <rdg wit="#B #P1">ne
+                     <app type="grammatical" xml:id="l-32_4">
+                        <rdg wit="#B">li</rdg>
+                        <rdg wit="#P1">loz</rdg>
+                     </app>
+                     <app type="semantic" xml:id="l-32_5">
+                        <rdg wit="#B">uiendra</rdg>
+                        <rdg wit="#P1">ira</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-32_6">
+                        <rdg wit="#B">edier</rdg>
+                        <rdg wit="#P1">aidier</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#R #W">
+                     <app type="sequence" xml:id="l-32_7"><!-- type="insertion">-->
+                        <rdg wit="#R">I</rdg>
+                        <rdg wit="#W"/>
+                     </app>
+                     <app type="graphemic" xml:id="l-32_8">
+                        <rdg wit="#R">demorra</rdg>
+                        <rdg wit="#W">demoërra</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-32_9">
+                        <rdg wit="#R">errier</rdg>
+                        <rdg wit="#W">arrier</rdg>
+                     </app>
+                  </rdg>
+               </app>
+            </l>
+            
+         <!--   B Karles li rois le fera detrenchier."
+            P1 K. li rois le fera de tauchier
+            R K. li rois lou fera dettoinchier
+            W Karles, nos rois, le fera detrenchier.∞»-->
+            
+            <l xml:id="l-33" part="N">Karles
+               <app type="semantic" xml:id="l-33_1">
+                  <rdg wit="#B #P1 #R">li</rdg>
+                  <rdg wit="#W">nos</rdg>
+               </app> rois
+               <app type="graphemic" xml:id="l-33_2">
+                  <rdg wit="#B #P1 #W">le</rdg>
+                  <rdg wit="#R">lou</rdg>
+               </app> fera
+               <app type="graphemic" xml:id="l-33_3">
+                  <rdg wit="#B #W">detrenchier</rdg>
+                  <rdg wit="#P1">detauchier</rdg>
+                  <rdg wit="#R">dettoinchier</rdg>
+               </app>
+            </l>
+            
+            
+          <!--  B quant cil l'oirent, n'i voudrent atargier. 
+            P1 quant cil loirent not en elsquier
+            R quant cil loierent ne veule estrargier
+            W Qant cil l'oïrent, or n'i a q'aïrier.-->
+            
+            <l xml:id="l-34" part="N">
+               <app type="graphemic" xml:id="l-34_1">
+                  <rdg wit="#B #P1 #R">quant</rdg>
+                  <rdg wit="#W">qant</rdg>
+               </app> cil
+               <app type="graphemic" xml:id="l-34_2">
+                  <rdg wit="#B #P1 #W">l'oirent</rdg>
+                  <rdg wit="#R">loierent</rdg>
+               </app>
+               <app type="sequence" xml:id="l-34_3"><!-- type="insertion">-->
+                  <rdg wit="#B #P1 #R"/>
+                  <rdg wit="#W">or</rdg>
+               </app>
+               <app type="grammatical" xml:id="l-34_4">
+                  <rdg wit="#B #W">n'i</rdg>
+                  <rdg wit="#P1">not en</rdg>
+                  <rdg wit="#R">ne</rdg>
+               </app>
+               <app type="semantic" xml:id="l-34_5">
+                  <rdg wit="#B">atargier</rdg>
+                  <rdg wit="#P1">elsquier</rdg>
+                  <rdg wit="#R">estrargier</rdg>
+                  <rdg wit="#W">a q'aïrierï</rdg>
+               </app>
+            </l>
+            
+            
+       <!--     B as armes cuerent seriant et escuier, 
+            P1 as armes corent sergant et escuier
+            R es armes corrent sergent et escuier
+            W As armes corent serjant et escuier-->
+            
+            <l xml:id="l-35" part="N">
+               <app type="graphemic" xml:id="l-35_1">
+                  <rdg wit="#B P1 #W">as</rdg>
+                  <rdg wit="#R">es</rdg>
+               </app> armes
+               <app type="graphemic" xml:id="l-35_2">
+                  <rdg wit="#B">cuerent</rdg>
+                  <rdg wit="#P1 #W">corent</rdg>
+                  <rdg wit="#R">corrent</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-35_3">
+                  <rdg wit="#B">seriant</rdg>
+                  <rdg wit="#P1">sergant</rdg>
+                  <rdg wit="#R">sergent</rdg>
+                  <rdg wit="#W">serjant</rdg>
+               </app> et escuier
+            </l>
+            
+            
+         <!--   P1 et chanbellam et [que] et botillier
+            W Et canberlenc et keu et boutellier-->
+            
+            <l xml:id="l-36" part="N">
+               <app type="sequence" xml:id="l-36_1"><!-- type="addition">-->
+                  <rdg wit="#B #R"/>
+                  <rdg wit="#P1 #W">et
+                     <app type="graphemic" xml:id="l-36_2">
+                        <rdg wit="#P1">chanbellam</rdg>
+                        <rdg wit="#W">chanberlenc</rdg>
+                     </app>et
+                     <app type="graphemic" xml:id="l-36_3">
+                        <rdg wit="#P1">que</rdg>
+                        <rdg wit="#W">keu</rdg>
+                     </app>et
+                     <app type="graphemic" xml:id="l-36_4">
+                        <rdg wit="#P1">botillier</rdg>
+                        <rdg wit="#W">boutellier</rdg>
+                     </app>
+                  </rdg>
+               </app>
+            </l>
+            
+            
+        <!--    B / grant et petit, et vallet et huissier. 
+            P1 et esfecan et varlet et huissier
+            R grant et petit et vallet et huissier
+            W Et escançon et vallet et huissier;-->
+            
+            <l xml:id="l-37" part="N">
+               <app type="semantic" xml:id="l-37_1">
+                  <rdg wit="#B #R">grant et petit</rdg>
+                  <rdg wit="#P1 #W">et
+                     <app type="semantic" xml:id="l-37_2">
+                        <rdg wit="#P1">esfecan</rdg>
+                        <rdg wit="#W"> escançon</rdg>
+                     </app>
+                  </rdg>
+               </app>et
+               <app type="graphemic" xml:id="l-37_3">
+                  <rdg wit="#B #R #W">vallet</rdg>
+                  <rdg wit="#P1">varlet</rdg>
+               </app> et huissier
+            </l>
+            
+         <!--   
+            B nes li nauré vont lor plaies lier. 
+            P1 nes li naure vont lor plaies loier
+            R des li naure vont lor plaies lier
+            W Nis li navré vont lor plaies loier;ć-->
+            
+            <l xml:id="l-38" part="N">
+               <app type="semantic" xml:id="l-38_1">
+                  <rdg wit="#B #P1 #W">
+                     <app type="graphemic" xml:id="l-38_2">
+                        <rdg wit="#B #P1">nes</rdg>
+                        <rdg wit="#W">nis</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#R">des</rdg>
+               </app> li
+               <app type="semantic" xml:id="l-38_3">
+                  <rdg wit="#B #P1 #R">naure</rdg>
+                  <rdg wit="#W" cert="low" cause="paleo">navre</rdg>
+               </app> vont lor plaies
+               <app type="graphemic" xml:id="l-38_4">
+                  <rdg wit="#B #R">lier</rdg>
+                  <rdg wit="#P1 #W">loier</rdg>
+               </app>
+            </l>
+            
+            
+         <!--   B es palefroi monta qui n'out destrier 
+            P1 el palefroi monta qui not destier
+            R an palefroi monta qu’il nout destrier
+            W El palefroi monta qui n'a destrier:-->
+            
+            <l xml:id="l-39" part="N">
+               <app type="semantic" xml:id="l-39_1">
+                  <rdg wit="#B">es</rdg>
+                  <rdg wit="#P1 #W">el</rdg>
+                  <rdg wit="#R">an</rdg>
+               </app> palefroi monta
+               <app type="grammatical" xml:id="l-39_2">
+                  <rdg wit="#B #P1 #W">qui</rdg>
+                  <rdg wit="#R">qu'il</rdg>
+               </app>
+               <app type="semantic" xml:id="l-39_3">
+                  <rdg wit="#B #P1 #R">
+                     <app type="graphemic" xml:id="l-39_4">
+                        <rdg wit="#B #R">n'out</rdg>
+                        <rdg wit="#P1">n'ot</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#W">n'a</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-39_5">
+                  <rdg wit="#B #R #W">destrier</rdg>
+                  <rdg wit="#P1">destier</rdg>
+               </app>
+            </l>
+            
+            
+         <!--   B <chascun s'arma qui miuz poist esploitier. >
+            P1 chasques sarma tant consepot aidier
+            R chascuns [sa…] con muiz pour esploitier-->
+            
+            <l xml:id="l-40" part="N">
+               <app type="sequence" xml:id="l-40_1"><!--  type="deletion">-->
+                  <rdg wit="#B #P1 #R">
+                     <app type="semantic" xml:id="l-40_2">
+                        <rdg wit="#B #R">
+                           <app type="graphemic" xml:id="l-40_3">
+                              <rdg wit="#B">chascun</rdg>
+                              <rdg wit="#R">chascuns</rdg>
+                           </app>
+                        </rdg>
+                        <rdg wit="#P1">chasques</rdg>
+                     </app> s'arma
+                     <app type="semantic" xml:id="l-40_4">
+                        <rdg wit="#B #R">
+                           <app type="semantic" xml:id="l-40_5">
+                              <rdg wit="#B">qui</rdg>
+                              <rdg wit="#R">con</rdg>
+                           </app>
+                           <app type="graphemic" xml:id="l-40_6">
+                              <rdg wit="#B">miuz</rdg>
+                              <rdg wit="#R">muiz</rdg>
+                           </app>
+                           <app type="semantic" xml:id="l-40_7">
+                              <rdg wit="#B">poist</rdg>
+                              <rdg wit="#R">pour</rdg>
+                           </app> esploitier
+                        </rdg>
+                        <rdg wit="#P1">tant consepot aidier</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#W"/>
+               </app>
+            </l>
+               
+               
+          <!--  B qui n'a espee, baston quiert ou leuier, 
+            P1 qui not espee si fasit .i. levrer
+            R qu’il n'a espee baston quier ou levier
+            W Qui n'a espee, baston quiert ou levier;-->
+            
+            <l xml:id="l-41" part="N">
+               <app type="grammatical" xml:id="l-41_1">
+                  <rdg wit="#B #P1 #W">qui</rdg>
+                  <rdg wit="#R">qu'il</rdg>
+               </app>
+               <app type="semantic" xml:id="l-41_2">
+                  <rdg wit="#B #R #W">n'a</rdg>
+                  <rdg wit="#P1">n'ot</rdg>
+               </app> espee
+               <app type="semantic" xml:id="l-41_3">
+                  <rdg wit="#B #R #W">baston
+                     <app type="graphemic" xml:id="l-41_4">
+                        <rdg wit="#B #W">quiert</rdg>
+                        <rdg wit="#R">quier</rdg>
+                     </app> ou levier
+                  </rdg>
+                  <rdg wit="#P1">si fasit .i. levrer</rdg>
+               </app>
+            </l>
+            
+            
+         <!--   B pesant machue ou grant d'acier, 
+            P1 ou grant macue ou grant coutel d’ac[ier]
+            R pesant macue ou grant coutel dacier
+            W Portent maçuës et grans cotials d'achier;-->
+            
+            <l xml:id="l-42" part="N">
+               <app type="semantic" xml:id="l-42_1">
+                  <rdg wit="#B #R">pesant</rdg>
+                  <rdg wit="#P1">ou grant</rdg>
+                  <rdg wit="#W">portent</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-42_2">
+                  <rdg wit="#B">machue</rdg>
+                  <rdg wit="#P1 #R">macue</rdg>
+                  <rdg wit="#W">maçuës</rdg>
+               </app>
+               <app type="semantic" xml:id="l-42_3">
+                  <rdg wit="#B #P1 #R">ou</rdg>
+                  <rdg wit="#W">et</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-42_4">
+                  <rdg wit="#B #P1 #R">grant</rdg>
+                  <rdg wit="#W">grans</rdg>
+               </app>
+               <app type="sequence" xml:id="l-42_5"><!--  type="deletion">-->
+                  <rdg wit="#B"/>
+                  <rdg wit="#P1 #R #W">
+                     <app type="grammatical" xml:id="l-42_6">
+                        <rdg wit="#P1 #R">coutel</rdg>
+                        <rdg wit="#W">cotials</rdg>
+                     </app>
+                  </rdg>
+               </app>
+               <app type="graphemic" xml:id="l-42_7">
+                  <rdg wit="#B #P1 #R">d'acier</rdg>
+                  <rdg wit="#W">d'achier</rdg>
+               </app>
+            </l>
+            
+            
+          <!--  P1 et mainte perche et firent aguisier
+            R par ches de chaigne corrurent agusier
+            W Perces de caisne corurent aguissier;
+            M Ei(ke) (p)[-\-]ten g[-\-\-\-\-\-\-\-\-\-]-->
+            
+            <l xml:id="l-43" part="N">
+               <app type="sequence" xml:id="l-43_1"><!--  type="deletion">-->
+                  <rdg wit="#B"/>
+                  <rdg wit="#P1 #R #W">
+                     <app type="semantic" xml:id="l-43_2">
+                        <rdg wit="#P1" xml:id="l-43_P1">et mainte perche et firent</rdg>
+                        <rdg wit="#R #W #M">
+                           <app type="graphemic" xml:id="l-43_3" corresp="l-43_P1">
+                              <rdg wit="#R">par ches</rdg>
+                              <rdg wit="#W">perces</rdg>
+                           </app> de
+                           <app type="ERROR" xml:id="l-43_4">
+                              <rdg wit="#R #W">
+                                 <app type="graphemic" xml:id="l-43_5">
+                                    <rdg wit="#R">chaigne</rdg>
+                                    <rdg wit="#W">caisne</rdg>
+                                 </app> 
+                              </rdg>
+                              <rdg wit="#M">Ei(ke)</rdg>
+                           </app>
+                           <app type="graphemic" xml:id="l-43_6">
+                              <rdg wit="#R">corrurent agusier</rdg>
+                              <rdg wit="#W">corurent aguissier</rdg>
+                           </app>
+                        </rdg>
+                     </app>
+                  </rdg>
+               </app>
+            </l>
+            
+            
+          <!--  B perches de coupent et tendent isier doblier
+            P1 et si de piecent tovalies et doubliers
+            R coupent et fandent tovailles et doublier
+            W Colpent et fendent toalles et doblier-->
+            
+            <l xml:id="l-44" part="N">
+               <app type="semantic" xml:id="l-44_1">
+                  <rdg wit="#B" corresp="l-43_P1" xml:id="l-44_B">perches de coupent</rdg>
+                  <rdg wit="#P1">et si de piecent</rdg>
+                  <rdg wit="#R #W">
+                     <app type="graphemic" xml:id="l-44_2" corresp="l-44_B">
+                        <rdg wit="#R">coupent</rdg>
+                        <rdg wit="#W">colpent</rdg>
+                     </app> et
+                     <app type="graphemic" xml:id="l-44_3">
+                        <rdg wit="#R">fandent</rdg>
+                        <rdg wit="#W">fendent</rdg>
+                     </app>
+                  </rdg>
+               </app>
+               <app type="semantic" xml:id="l-44_4">
+                  <rdg wit="#B"> et tendent isier</rdg>
+                  <rdg wit="#P1 #R #W #M">
+                     <app type="ERROR" xml:id="l-44_5">
+                        <rdg wit="#P1 #R #W">
+                           <app type="graphemic" xml:id="l-44_6">
+                              <rdg wit="#P1">tovalies</rdg>
+                              <rdg wit="#R">tovailles</rdg>
+                              <rdg wit="#W">toalles</rdg>
+                           </app> 
+                        </rdg>
+                        <rdg wit="#M">amalak[ene</rdg>
+                     </app> et
+                  </rdg>
+               </app>
+               <app type="graphemic" xml:id="l-44_7">
+                  <rdg wit="#B #W">doblier</rdg>
+                  <rdg wit="#P1">doubliers</rdg>
+                  <rdg wit="#R">doublier</rdg>
+               </app>
+            </l>
+            
+            
+          <!--  B goffanon font por paien esmaier. 
+            P1 confanons font por paiens esmaier
+            R con fanons font por paiens esmaier
+            W Cofanons font por paiens esmaier.-->
+            
+            <l xml:id="l-45" part="N">
+               <app type="graphemic" xml:id="l-45_1">
+                  <rdg wit="#B">goffanon</rdg>
+                  <rdg wit="#P1 #R #W">confanons</rdg>
+               </app> font por
+               <app type="graphemic" xml:id="l-45_2">
+                  <rdg wit="#B">paien</rdg>
+                  <rdg wit="#P1 #R #W">paiens</rdg>
+               </app> esmaier
+            </l>
+            
+            
+          <!--  B en Rollandin ne fu 
+            P1 en rollandin ne not que a trier
+            R an rolandin ne out que cortocier
+            W En Rollandin n'en ot que aïrier.-->
+            
+            <l xml:id="l-46" part="N">
+               <app type="graphemic" xml:id="l-46_1">
+                  <rdg wit="#B #P1 #W">en</rdg>
+                  <rdg wit="#R">an</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-46_2">
+                  <rdg wit="#B #P1 #W">rollandin</rdg>
+                  <rdg wit="#R">rolandin</rdg>
+               </app> ne
+               <app type="semantic" xml:id="l-46_3">
+                  <rdg wit="#B">fu</rdg>
+                  <rdg wit="#P1 #R #W">
+                     <app type="grammatical" xml:id="l-46_4">
+                        <rdg wit="#P1 #R">
+                           <app type="graphemic" xml:id="l-46_5">
+                              <rdg wit="#P1">n'ot</rdg>
+                              <rdg wit="R">ne out</rdg>
+                           </app>
+                        </rdg>
+                        <rdg wit="#W">n'en ot</rdg>
+                     </app> que
+                     <app type="semantic" xml:id="l-46_6">
+                        <rdg wit="#P1">a trier</rdg>
+                        <rdg wit="#W">aïrier</rdg>
+                        <rdg wit="#R">cortocier</rdg>
+                     </app>
+                  </rdg>
+               </app>
+            </l>
+            
+            
+         <!--   B Haton apele G et Berengier 
+            P1 il apela haton et barengier
+            R haton apale givon et baraingier
+            W 4965 Haton apele, Guion et Berengier.-->
+            
+            <l xml:id="l-47" part="N">
+               <app type="grammatical" xml:id="l-47_1">
+                  <rdg wit="#B #R #W">haton apele</rdg>
+                  <rdg wit="#P1">il apela haton</rdg>
+               </app>
+               <app type="sequence" xml:id="l-47_2"><!--  type="deletion">-->
+                  <rdg wit="#B #R #W">
+                     <app type="graphemic" xml:id="l-47_3">
+                        <rdg wit="#B">G</rdg>
+                        <rdg wit="#R">givon</rdg>
+                        <rdg wit="#W">Guion</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1"/>
+               </app>et
+               <app type="graphemic" xml:id="l-47_4">
+                  <rdg wit="#B #W">Berengier</rdg>   
+                  <rdg wit="#P1">barengier</rdg>
+                  <rdg wit="#R">baraingier</rdg>
+               </app>
+            </l>
+               
+    
+             <!--  M
+               M Doen vwen[-\-\-\-\-\-\-\-\-\-]
+               M Die karel nit[-\-\-\-\-\-\-\-\-\-]
+               M Hi sal v[r]ese(l)[ike -\-\-\-\-\-\-\-\-\-]
+               M Doe si verhorden[-\-\-\-\-\-\-\-\-\-]
+               M Elc liep ten (w)[apenen -\-\-\-\-\-\-\-\-\-]
+               M Die men dar g(-)[-\-\-\-\-\-\-\-\-\-]
+               M Die gewonde [-\-\-\-\-\-\-\-\-\-]
+               M Selc nam een [-\-\-\-\-\-\-\-\-\-]
+               M Elc wapenden ge[-\-\-\-\-\-\-\-\-\-]
+               M Die een suert add[-\-\-\-\-\-\-\-\-\-]
+               M Selc en antdax[-\-\-\-\-\-\-\-\-\-]
+               M Ei(ke) (p)[-\-]ten g[-\-\-\-\-\-\-\-\-\-]
+               M Si scorden amelak[ene -\-\-\-\-\-\-\-\-\-]
+               M Ende maecten dar af (-)[-\-\-\-\-\-\-\-\-\-]
+               M [Ende] rolant hi ginc (-)[-\-\-\-\-\-\-\-\-\-]-->
+               
+              <!-- PART 3
+               
+               B
+               B Or fetes pes, seignor, por dieu amor: 
+               P1 Or faites pais li grant et li menor
+               R Or faites pais soignor por deu amor
+               W Or faites pais, por Deu le creator.-->
+               
+            <l xml:id="l-48" part="N">or
+               <app type="graphemic" xml:id="l-48_1">
+                  <rdg wit="#B">fetes pes</rdg>
+                  <rdg wit="#P1 #R #W">faites pais</rdg>
+               </app>
+               <app type="semantic" xml:id="l-48_2">
+                  <rdg wit="#B #R">
+                     <app type="graphemic" xml:id="l-48_3">
+                        <rdg wit="#B">seignor</rdg>
+                        <rdg wit="#R">soignor</rdg>
+                     </app> por
+                     <app type="graphemic" xml:id="l-48_4">
+                        <rdg wit="#B">dieu</rdg>
+                        <rdg wit="#R">deu</rdg>
+                     </app> amor
+                  </rdg>
+                  <rdg wit="#P1">li grant et li menor</rdg>
+                  <rdg wit="#W" corresp="l-48_4">por Deu le creator</rdg>
+               </app>
+            </l>
+               
+               
+             <!--  B de dan Girart dirai, le poignoior, 
+               P1 dedant Girant dirai le poigneor
+               R dedan Girart dira lou poignaor
+               W De dant Girart dirai, le pogneor,-->
+               
+            <l xml:id="l-49" part="N">
+               <app type="graphemic" xml:id="l-49_1">
+                  <rdg wit="#B #R">dedan</rdg>
+                  <rdg wit="#P1 #W">dedant</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-49_2">
+                  <rdg wit="#B #R #W">Girart</rdg>
+                  <rdg wit="#P1">Girant</rdg>
+               </app>
+               <app type="grammatical" xml:id="l-49_3">
+                  <rdg wit="#B #P1 #W">dirai</rdg>
+                  <rdg wit="#R">dira</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-49_4">
+                  <rdg wit="#B #P1 #W">le</rdg>
+                  <rdg wit="#R">lou</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-49_5">
+                  <rdg wit="#B">poignoior</rdg>
+                  <rdg wit="#P1">poigneor</rdg>
+                  <rdg wit="#R">poignaor</rdg>
+                  <rdg wit="#W">pogneor</rdg>
+               </app>
+            </l>
+               
+               
+             <!--  B celui du Frate, le bon tornoior. 
+               P1 celui [do] fraite le ton conbateor
+               R celu dou fraite lou bon tornoieor
+               W Celui d'Eufrate, le bon tornoieor;-->
+               
+            <l xml:id="l-50" part="N">
+               <app type="graphemic" xml:id="l-50_1">
+                  <rdg wit="#B #P1 #W">celui</rdg>
+                  <rdg wit="#R">celu</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-50_2">
+                  <rdg wit="#B">du Frate</rdg>
+                  <rdg wit="#P1">do fraite</rdg>
+                  <rdg wit="#R">dou fraite</rdg>
+                  <rdg wit="#W">d'Eufrate</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-50_3">
+                  <rdg wit="#B #P1 #W">le</rdg>
+                  <rdg wit="#R">lou</rdg>
+               </app>
+               <app type="semantic" xml:id="l-50_4">
+                  <rdg wit="#B #R #W"> bon
+                     <app type="graphemic" xml:id="l-50_5">
+                        <rdg wit="#B">tornoior</rdg>
+                        <rdg wit="#R #W">tornoieor</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1">ton conbateor</rdg>
+               </app>
+            </l>
+               
+               
+             <!--  B n'asembla mie as gens l'empereor; 
+               P1 n’a senbla mie as grenz l’empereor
+               R ne sambla mie es genz lampeor
+               W N'asambla mie as jens l'empereor;-->
+               
+            <l xml:id="l-51" part="N">
+               <app type="graphemic" xml:id="l-51_1">
+                  <rdg wit="#B">n'asembla</rdg>
+                  <rdg wit="#P1">n'asenbla</rdg>
+                  <rdg wit="#R">ne sambla</rdg>
+                  <rdg wit="#W">n'asambla</rdg>
+               </app> mie
+               <app type="graphemic" xml:id="l-51_2">
+                  <rdg wit="#B #P1 #W">as</rdg>
+                  <rdg wit="#R">es</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-51_3">
+                  <rdg wit="#B">gens</rdg>
+                  <rdg wit="#P1">grenz</rdg>
+                  <rdg wit="#R">genz</rdg>
+                  <rdg wit="#W">jenz</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-51_4">
+                  <rdg wit="#B #P1 #W">l'empereor</rdg>
+                  <rdg wit="#R">lampeor</rdg>
+               </app>
+            </l>
+               
+               
+              <!-- B mes où Hiamont fist tenir s'oriflor,
+               P1 l’a ou Eaumont filt tenir soriflor
+               R mas la ou E. fit tenir soriflor
+               W 4995 Mais ou Aumons fait tenir s'orieflor-->
+               
+            <l xml:id="l-52" part="N">
+               <app type="sequence" xml:id="l-52_1"><!--  type="deletion">-->
+                  <rdg wit="#B #R #W">
+                     <app type="graphemic" xml:id="l-52_2">
+                        <rdg wit="#B">mes</rdg>
+                        <rdg wit="#R">mas</rdg>
+                        <rdg wit="#W">mais</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1"/>
+               </app>
+               <app type="sequence" xml:id="l-52_3"><!-- type="insertion">-->
+                  <rdg wit="#B #W"/>
+                  <rdg wit="#P1 #R">l'a</rdg>
+               </app>ou
+               <app type="graphemic" xml:id="l-52_4">
+                  <rdg wit="#B">Hiamont</rdg>
+                  <rdg wit="#P1">Eaumont</rdg>
+                  <rdg wit="#R">E.</rdg>
+                  <rdg wit="#W">Aumons</rdg>
+               </app>
+               <app type="semantic" xml:id="l-52_5">
+                  <rdg wit="#B #P1 #R">
+                     <app type="ERROR" xml:id="l-52_6">
+                        <rdg wit="#B #P1">fist</rdg>
+                        <rdg wit="#R">fit</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#W">fait</rdg>
+               </app>tenir
+               <app type="graphemic" xml:id="l-52_7">
+                  <rdg wit="#B #P1 #R">s'oriflor</rdg>
+                  <rdg wit="#W">s'orieflor</rdg>
+               </app>
+            </l>
+               
+               
+             <!--  B là vint Girart; o lui maint poignoior.
+               P1 [la?] oy furent tuit d’un ator
+               R la vint Girart ou lui maint poignaor
+               W La vint Girars et tot si fereor;-->
+               
+            <l xml:id="l-53" part="N">la
+               <app type="semantic" xml:id="l-53_1">
+                  <rdg wit="#B #R #W"> vint
+                     <app type="graphemic" xml:id="l-53_2">
+                        <rdg wit="#B #R">Girart</rdg>
+                        <rdg wit="#W">Girars</rdg>
+                     </app>
+                     <app type="semantic" xml:id="l-53_3">
+                        <rdg wit="#B #R">
+                           <app type="graphemic" xml:id="l-53_4">
+                              <rdg wit="#B">o</rdg>
+                              <rdg wit="#R">ou</rdg>
+                           </app> lui maint
+                           <app type="graphemic" xml:id="l-53_5">
+                              <rdg wit="#B">poignoior</rdg>
+                              <rdg wit="#R">poignaor</rdg>
+                           </app>
+                        </rdg>
+                        <rdg wit="#W">et tot si fereor</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1" xml:id="l-53_P1">oy furent tuit d’un ator</rdg>
+               </app>
+            </l>
+               
+               
+              <!-- B / cinc mil estoient ensemble d'un ator.
+               P1 et bien .c. oy. De la gent paienor
+               R L nule estoient d’un estor
+               W Cinqante mile furent tot d'un ator;-->
+            
+            <l xml:id="l-54" part="N">
+               <app type="semantic" xml:id="l-54_1">
+                  <rdg wit="#B #W" corresp="l-53_P1">
+                     <app type="semantic" xml:id="l-54_2">
+                        <rdg wit="#B">cinq</rdg>
+                        <rdg wit="#W">cinquante</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-54_3">
+                        <rdg wit="#B">mil</rdg>
+                        <rdg wit="#W">mile</rdg>
+                     </app>
+                     <app type="grammatical" xml:id="l-54_4">
+                        <rdg wit="#B">estoient</rdg>
+                        <rdg wit="#W" corresp="l-53_P1">furent</rdg>
+                     </app>
+                     <app type="semantic" xml:id="l-54_5">
+                        <rdg wit="#B">ensemble</rdg>
+                        <rdg wit="#W">tot</rdg>
+                     </app> d'un ator
+                  </rdg>
+                  <rdg wit="#P1" xml:id="l-54_P1">et bien .c. oy. De la gent paienor</rdg>
+                  <rdg wit="#R">L nule estoient d’un estor</rdg>
+               </app>
+            </l>
+               
+               
+              <!-- B / 180 dix mil estoient de la gent paienor.
+               P1 li d’ Girart les a sailli cel jor
+               R .c. mile furent de la gent paenor
+               W Cent mile i sont de la jent paienor.-->
+            
+            <l xml:id="l-55" part="N">
+               <app type="semantic" xml:id="l-55_1">
+                  <rdg wit="#B #R #W" corresp="l-54_P1">
+                     <app type="semantic" xml:id="l-55_2">
+                        <rdg wit="#B">dix</rdg>
+                        <rdg wit="#R #W" corresp="l-54_P1">cent</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-55_3">
+                        <rdg wit="#B">mil</rdg>
+                        <rdg wit="#R #W">mile</rdg>
+                     </app>
+                     <app type="sequence" xml:id="l-55_4"><!-- type="insertion">-->
+                        <rdg wit="#B #R"/>
+                        <rdg wit="#W">i</rdg>
+                     </app>
+                     <app type="grammatical" xml:id="l-55_5">
+                        <rdg wit="#B">estoient</rdg>
+                        <rdg wit="#R">furent</rdg>
+                        <rdg wit="#W">sont</rdg>
+                     </app> de la
+                     <app type="graphemic" xml:id="l-55_6">
+                        <rdg wit="#B #R" corresp="l-54_P1">gent</rdg>
+                        <rdg wit="#W">jent</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-55_7">
+                        <rdg wit="#B #W" corresp="l-54_P1">paienor</rdg>
+                        <rdg wit="#R">paenor</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1" xml:id="l-55_P1">li d’ Girart les a sailli cel jor</rdg>
+               </app>
+            </l>
+               
+               
+              <!-- B li dus Girart les assalli le ior.
+               P1 dey le Garisse lumainne creator
+               R Li dus Gir. les assailli lou ior
+               W Li dus Girars les asalli cel jor.-->
+               
+            <l xml:id="l-56" part="N">
+               <app type="semantic" xml:id="l-56_1">
+                  <rdg wit="#B #R #W" corresp="l-55_P1"> li dus
+                     <app type="graphemic" xml:id="l-56_2">
+                        <rdg wit="#B #R">Girart</rdg>
+                        <rdg wit="#W">Girars</rdg>
+                     </app> les
+                     <app type="graphemic" xml:id="l-56_3">
+                        <rdg wit="#B">assalli</rdg>
+                        <rdg wit="#R" corresp="l-55_P1">assailli</rdg>
+                        <rdg wit="#W">asalli</rdg>
+                     </app>
+                     <app type="semantic" xml:id="l-56_4">
+                        <rdg wit="#B #R">
+                           <app type="graphemic" xml:id="l-56_5">
+                              <rdg wit="#B">le</rdg>
+                              <rdg wit="#R">lou</rdg>
+                           </app>
+                        </rdg>
+                        <rdg wit="#W" corresp="l-55_P1">cel</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-56_6">
+                        <rdg wit="#B #R">ior</rdg>
+                        <rdg wit="#W" corresp="l-55_P1">jor</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1" xml:id="l-56_P1">dey le Garisse lumainne creator</rdg>
+               </app>
+            </l>
+            
+            
+            
+             <!--  B diex le maintiengne, le pere criator,
+               R de lou mainteigne lou pere creator
+               W 5000 Dex le maintiegne, li pere creator.-->
+            
+            <l xml:id="l-57" part="N">
+               <app type="sequence" xml:id="l-57_1"><!--  type="deletion">-->
+                  <rdg wit="#B #R #W">
+                     <app type="semantic" xml:id="l-57_2">
+                        <rdg wit="#B #W">
+                           <app type="graphemic" xml:id="l-57_3">
+                              <rdg wit="#B">diex</rdg>
+                              <rdg wit="#W">dex</rdg>
+                           </app>
+                        </rdg>
+                        <rdg wit="#R">de</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-57_4">
+                        <rdg wit="#B #W">le</rdg>
+                        <rdg wit="#R">lou</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-57_5">
+                        <rdg wit="#B">maintiengne</rdg>
+                        <rdg wit="#R">mainteigne</rdg>
+                        <rdg wit="#W">maintiegne</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-57_6">
+                        <rdg wit="#B">le</rdg>
+                        <rdg wit="#R">lou</rdg>
+                        <rdg wit="#W">li</rdg>
+                     </app> pere
+                     <app type="graphemic" xml:id="l-57_7">
+                        <rdg wit="#B">criator</rdg>
+                        <rdg wit="#R #W" corresp="l-56_P1">creator</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1"/>
+               </app>
+            </l>
+               
+<!--               P1 hui mais orres del gentil poigneor-->
+               <!--W Huimais orés del jentil pogneor-->
+           
+           <l xml:id="l-58" part="N">
+              <app type="sequence" xml:id="l-58_1"><!--  type="deletion">-->
+                 <rdg wit="#B #R"/>
+                 <rdg wit="#P1 #W"> huimais
+                    <app type="graphemic" xml:id="l-58_2">
+                       <rdg wit="#P1">orres</rdg>
+                       <rdg wit="#R">orés</rdg>
+                    </app> del
+                    <app type="graphemic" xml:id="l-58_3">
+                       <rdg wit="#P1">gentil poigneor</rdg>
+                       <rdg wit="#W">jentil pogneor</rdg>
+                    </app>
+                 </rdg>
+              </app>
+           </l>
+           
+           
+               
+              <!-- B que l'estandart conquist par sa valor.
+               P1 qui l’ estendart conquist par sa valor
+               R qui l’estandart conquist par sa vigor
+               W Qui l'estandart conquist par sa valor.-->
+
+           <l xml:id="l-59" part="N">
+              <app type="semantic" xml:id="l-59_1">
+                 <rdg wit="#B">que</rdg>
+                 <rdg wit="#P1 #R #W">qui</rdg>
+              </app>
+              <app type="graphemic" xml:id="l-59_2">
+                 <rdg wit="#B #R #W">l'estandart</rdg>
+                 <rdg wit="#P1">l'estendart</rdg>
+              </app> conquist par sa
+              <app type="semantic" xml:id="l-59_3">
+                 <rdg wit="#B #P1 #W">valor</rdg>
+                 <rdg wit="#R">vigor</rdg>
+              </app>
+           </l>
+           
+           
+               
+              <!-- M
+               [-\-\-\-\-\-\-\-\-\-](-t) lesen
+               [-\-\-\-\-\-\-\-\-\-](-\-) desen
+               [-\-\-\-\-\-\-\-\-\-]heide
+               [-\-\-\-\-\-\-\-\-\-]wareide
+               [-\-\-\-\-\-\-\-\-\-]te mi so goet
+               [-\-\-\-\-\-\-\-\-\-]inen moet
+               [-\-\-\-\-\-\-\-\-\-](-)etsche maken
+               [-\-\-\-\-\-\-\-\-\-](e) geraken
+               [-\-\-\-\-\-\-\-\-\-](-el) ane name
+               [-\-\-\-\-\-\-\-\-\-](-)asinen quame
+               [-\-\-\-\-\-\-\-\-\-](-\-\-)se [-](a)ken woude
+               [-\-\-\-\-\-\-\-\-\-] (l)one[n] soude
+               [-\-\-\-\-\-\-\-\-\-](o)ren lesen
+               [-\-\-\-\-\-\-\-\-\-](e)nre wesen
+               [-\-\-\-\-\-\-\-\-\-](-)aer(t)-->
+               
+               <!--PART 4
+               
+               B
+               B s'un mien uoisin mouoit vers moi tencon, 
+               P1 Se mes voisins meriast vers moi tencon
+               R s’un mien voisins movoit vers tancon
+               W Se mes voisins movoit vers moi tençon,-->
+           
+           <l xml:id="l-60" part="N">
+              <app type="semantic" xml:id="l-60_1">
+                 <rdg wit="#B #R">s'un mien</rdg>
+                 <rdg wit="#P1 #W">se mes</rdg>
+              </app>
+              <app type="grammatical" xml:id="l-60_2">
+                 <rdg wit="#B">voisin</rdg>
+                 <rdg wit="#P1 #R #W">voisins</rdg>
+              </app>
+              <app type="semantic" xml:id="l-60_3">
+                 <rdg wit="#B #R #W">movoit</rdg>
+                 <rdg wit="#P1">meriast</rdg>
+              </app> vers
+              <app type="sequence" xml:id="l-60_4"><!--  type="deletion">-->
+                 <rdg wit="#B #P1 #W">moi</rdg>
+                 <rdg wit="#R"/>
+              </app>
+              <app type="graphemic" xml:id="l-60_5">
+                 <rdg wit="#B #P1 #W">tencon</rdg>
+                 <rdg wit="#R">tancon</rdg>
+              </app>
+           </l>
+           
+           
+               <!--P1 ardoit maitre en feu et en charbon
+               W Ardoit ma tere a fu et a carbon-->
+            
+            <l xml:id="l-61" part="N">
+               <app type="sequence" xml:id="l-61_1"><!--  type="deletion">-->
+                  <rdg wit="#B #R"/>
+                  <rdg wit="#P1 #W"> ardoit
+                     <app type="semantic" xml:id="l-61_2">
+                        <rdg wit="#P1">maitre</rdg>
+                        <rdg wit="#W">ma tere</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-61_3">
+                        <rdg wit="#P1">en feu</rdg>
+                        <rdg wit="#W">a fu</rdg>
+                     </app> et
+                     <app type="graphemic" xml:id="l-61_4">
+                        <rdg wit="#P1">en charbon</rdg>
+                        <rdg wit="#W">a carbon</rdg>
+                     </app>
+                  </rdg>
+               </app>
+            </l>
+               
+               <!--P1 et ie la soe entar et environ
+               W Et je la soie entor et environ,-->
+            
+            <l xml:id="l-62" part="N">
+               <app type="sequence" xml:id="l-62_1"><!--  type="deletion">-->
+                  <rdg wit="#B #R"/>
+                  <rdg wit="#P1 #W"> et je la
+                     <app type="graphemic" xml:id="l-62_2">
+                        <rdg wit="#P1">soe entar</rdg>
+                        <rdg wit="#W">soie entor</rdg>
+                     </app> et environ                     
+                  </rdg>
+               </app>
+            </l>
+               
+               <!--P1 s’il me raloit ou chastel ou donjon
+               W 5015 S'il me toloit o castel o dognon,-->
+            
+            <l xml:id="l-63" part="N">
+               <app type="sequence" xml:id="l-63_1"><!--  type="deletion">-->
+                  <rdg wit="#B #R"/>
+                  <rdg wit="#P1 #W">s'il me
+                     <app type="semantic" xml:id="l-63_2">
+                        <rdg wit="#P1">raloit</rdg>
+                        <rdg wit="#W">toloit</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-63_3">
+                        <rdg wit="#P1">ou chastel ou donjon</rdg>
+                        <rdg wit="#W">o castel o dognon</rdg>
+                     </app>
+                  </rdg>
+               </app>
+            </l>
+               
+               
+               <!--B tant aloit l'eure que nos racordion, 
+               P1 tant aloit lueure que nos racordoions
+               R tant aloit lueure que nos acordion
+               W Tant aloit l'uevre que nos racordïon,-->
+            
+            <l xml:id="l-64" part="N">tant aloit
+               <app type="graphemic" xml:id="l-64_1">
+                  <rdg wit="#B">l'eure</rdg>
+                  <rdg wit="#P1 #R #W">l'ueure</rdg>
+               </app> que nos
+               <app type="semantic" xml:id="l-64_2">
+                  <rdg wit="#B #P1 #W">
+                     <app type="graphemic" xml:id="l-64_3">
+                        <rdg wit="#B #W">racordion</rdg>
+                        <rdg wit="#P1">racordoions</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#R">acordion</rdg>
+               </app>
+            </l>
+               
+               
+               <!--B ou geu metoie, ou il moi, em prison. 
+               P1 de guel pernoie Gelmetoie en prison
+               R qu iou metoie ou il moi an prison
+               W Ou jel metoie ou il moi en prisson;-->
+            
+            <l xml:id="l-65" part="N">
+               <app type="semantic" xml:id="l-65_1">
+                  <rdg wit="#B #W">ou</rdg>
+                  <rdg wit="#P1">de</rdg>
+                  <rdg wit="#R">qu</rdg>
+               </app>   
+               <app type="graphemic" xml:id="l-65_2">
+                  <rdg wit="#B">geu</rdg>
+                  <rdg wit="#P1">guel</rdg>
+                  <rdg wit="#R">iou</rdg>
+                  <rdg wit="#W">jel</rdg>
+               </app>
+               <app type="semantic" xml:id="l-65_3">
+                  <rdg wit="#B #R #W" xml:id="l-65_BRW">metoie</rdg>
+                  <rdg wit="#P1">pernoie</rdg>
+               </app>
+               <app type="semantic" xml:id="l-65_4">
+                  <rdg wit="#B #R #W">ou il moi</rdg>
+                  <rdg wit="#P1" corresp="l-65_BRW">Gel metoie</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-65_5">
+                  <rdg wit="#B">em</rdg>
+                  <rdg wit="#P1 #W">en</rdg>
+                  <rdg wit="#R">an</rdg>
+               </app>
+            </l>
+               
+               
+               <!--B si m'achacoit à coite d'esperon, 
+               P1 s’il me chacoit a coite desperon
+               R s’il me chacoit a quotte desperon
+               W S'il me caçoit a coite d'esperon,-->
+            
+            <l xml:id="l-66" part="N">
+               <app type="grammatical" xml:id="l-66_1">
+                  <rdg wit="#B">si</rdg>
+                  <rdg wit="#P1 #R #W">s'il</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-66_2">
+                  <rdg wit="#B">m'</rdg>
+                  <rdg wit="#P1 #R #W">me</rdg>
+               </app>
+               <app type="semantic" xml:id="l-66_3">
+                  <rdg wit="#B">achacoit</rdg>
+                  <rdg wit="#P1 #R #W">
+                     <app type="graphemic" xml:id="l-66_4">
+                        <rdg wit="#P1 #R">chacoit</rdg>
+                        <rdg wit="#W">caçoit</rdg>
+                     </app>
+                  </rdg>
+               </app> a
+               <app type="semantic" xml:id="l-66_5">
+                  <rdg wit="#B #P1 #W">coite</rdg>
+                  <rdg wit="#R">quotte</rdg>
+               </app> d'esperon
+            </l>
+               
+               
+              <!-- B ge reuenoie la nuit à ma meson.
+               P1 je revenoie la nuit en ma maison
+               R Je revenoie la nuit an ma maison
+               W Jo revenoie la nuit a ma maizon;
+               M Ende ic soude gesont wederkeren-->
+            
+            <l xml:id="l-67" part="N">
+               <app type="ERROR" xml:id="l-67_1">
+                  <rdg wit="#B #P1 #R #W">
+                     <app type="graphemic" xml:id="l-67_2">
+                        <rdg wit="#B">ge</rdg>
+                        <rdg wit="#P1 #R">je</rdg>
+                        <rdg wit="#W">jo</rdg>
+                     </app> revenoie 
+                  </rdg>
+                  <rdg wit="#M">Ende ic soude gesont wederkeren</rdg>
+               </app> la nuit
+               <app type="graphemic" xml:id="l-67_3">
+                  <rdg wit="#B #W">a</rdg>
+                  <rdg wit="#P1">en</rdg>
+                  <rdg wit="#R">an</rdg>
+               </app> ma
+               <app type="graphemic" xml:id="l-67_4">
+                  <rdg wit="#B">meson</rdg>
+                  <rdg wit="#P1 #R">maison</rdg>
+                  <rdg wit="#W">maizon</rdg>
+               </app>
+            </l>               
+               
+               
+               <!--B mes ci paien où nos nos conbaton, 
+               P1 mais cist paien ou nos nos conbatons
+               R mas cil paien ou nos nos conbaton
+               W 5020 Mais cist paien, ou nos nos conbaton,
+               M Mar ocht ons die heidine ...-->
+            
+            <l xml:id="l-68" part="N">
+               <app type="ERROR" xml:id="l-68_1">
+                  <rdg wit="#B #P1 #R #W">
+                     <app type="graphemic" xml:id="l-68_2">
+                        <rdg wit="#B">mes</rdg>
+                        <rdg wit="#P1 #W">mais</rdg>
+                        <rdg wit="#R">mas</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#M">Mar</rdg>
+               </app>
+               <app type="semantic" xml:id="l-68_3">
+                  <rdg wit="#B">ci</rdg>
+                  <rdg wit="#P1 #W">cist</rdg>
+                  <rdg wit="#R">cil</rdg>
+               </app> 
+               <app type="ERROR" xml:id="l-68_4">
+                  <rdg wit="#B #P1 #R #W">paien ou nos nos</rdg>
+                  <rdg wit="#M">ocht ons die heidine</rdg>
+               </app>
+               <app type="grammatical" xml:id="l-68_5" subtype="gramm">
+                  <rdg wit="#B #R #W">conbaton</rdg>
+                  <rdg wit="#P1">conbatons</rdg>
+               </app>
+            </l>
+               
+               
+               <!--B se il nos chacent, dites où nos fuiron.
+               P1 se il nos chacent dites ou nos fuirons
+               R se il nos chacent dites ou nos furon
+               W Se il nos cacent, dites ou nos fuiron.
+               M vaen, Segt mi hoe mogewi hem ontgaen-->
+            
+            <l xml:id="l-69" part="N">se il nos
+               <app type="ERROR" xml:id="l-69_1">
+                  <rdg wit="#B #P1 #R #W">
+                     <app type="graphemic" xml:id="l-69_2">
+                        <rdg wit="#B #P1 #R">chacent</rdg>
+                        <rdg wit="#W">cacent</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#M">vaen</rdg>
+               </app>
+               <app type="ERROR" xml:id="l-69_3">
+                  <rdg wit="#B #P1 #R #W">dites ou nos</rdg>
+                  <rdg wit="#M">Segt mi hoe mogewi</rdg>
+               </app>
+               <app type="grammatical" xml:id="l-69_4">
+                  <rdg wit="#B #R #W">
+                     <app type="graphemic" xml:id="l-69_5">
+                        <rdg wit="#B #W">fuiron</rdg>
+                        <rdg wit="#R">furon</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1">fuirons</rdg>
+               </app>
+            </l>
+               
+               
+               <!--B nos sommes pris quel part que nos tornon. 
+               R nos sumes pris q'l par que nos tornon
+               W Nos somes pris, quel part que nos tornon.
+               M Gi siet wel hoet met ons staet-->
+            
+            <l xml:id="l-70" part="N">
+               <app type="sequence" xml:id="l-70_1"><!--  type="deletion">-->
+                  <rdg wit="#B #R #W">nos
+                     <app type="graphemic" xml:id="l-70_2">
+                        <rdg wit="#B">sommes</rdg>
+                        <rdg wit="#R">sumes</rdg>
+                        <rdg wit="#W">somes</rdg>
+                     </app> pris quel
+                     <app type="graphemic" xml:id="l-70_3">
+                        <rdg wit="#B #W">part</rdg>
+                        <rdg wit="#R">par</rdg>
+                     </app> que nos tornon
+                  </rdg>
+                  <rdg wit="#P1"/>
+               </app>
+            </l>            
+               
+               <!--B / il n'i a plus, mes or nos commandon 
+               P1 il nia plus a deu nos commandons
+               R il ni’a plus mas or nos commandon
+               W Il n'i a plus a Deu nos comandon,
+               M Dat dinct mi de beste raet
+-->
+            
+            <l xml:id="l-71" part="N">il n'i a plus
+               <app type="semantic" xml:id="l-71_1">
+                  <rdg wit="#B #R">
+                     <app type="graphemic" xml:id="l-71_2">
+                        <rdg wit="#B">mes</rdg>
+                        <rdg wit="#R">mas</rdg>
+                     </app> or
+                  </rdg>
+                  <rdg wit="#P1 #W">a deu</rdg>
+               </app> nos
+               <app type="ERROR" xml:id="l-71_3">
+                  <rdg wit="#B #P1 #R #W">
+                     <app type="grammatical" xml:id="l-71_4">
+                        <rdg wit="#B #R #W">
+                           <app type="graphemic" xml:id="l-71_5">
+                              <rdg wit="#B #R">commandon</rdg>
+                              <rdg wit="#W">comandon</rdg>
+                           </app>
+                        </rdg>
+                        <rdg wit="#P1">commandons</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#M">raet</rdg>
+               </app>
+
+            </l>
+               
+               
+               <!--B < à ceu seignor cui baptesme tenon, >
+               R a ce soignor cui baptisme tenon
+               
+               M Dat wi ons beuelen gemenlike
+               M Onsen here van hemelrike-->
+            
+            <l xml:id="l-72" part="N">
+               <app type="sequence" xml:id="l-72_1"><!--  type="deletion">-->
+                  <rdg wit="#B #R #M">
+                     <app type="ERROR" xml:id="l-72_2" subtype="non-literal">
+                        <rdg wit="#B #R">a
+                           <app type="graphemic" xml:id="l-72_3">
+                              <rdg wit="#B">ceu seignor</rdg>
+                              <rdg wit="#R">ce soignor</rdg>
+                           </app> cui
+                           <app type="graphemic" xml:id="l-72_4">
+                              <rdg wit="#B">baptesme</rdg>
+                              <rdg wit="#R">baptisme</rdg>
+                           </app> tenon
+                        </rdg>
+                        <rdg wit="#M">Dat wi ons beuelen gemenlike Onsen here van hemelrike</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1 #W"/>
+               </app>
+            </l>
+               
+               
+               <!--B qui toz nos fist quant encor n'estion. 
+               P1 qui toz nos fist quant nos pas n'estorons
+               R a toz nos fit quant unques n'estion
+               W Qui nos forma, qant nos nen estïon. »-->
+            
+            <l xml:id="l-73" part="N">
+               <app type="semantic" xml:id="l-73_1">
+                  <rdg wit="#B #P1 #W">qui</rdg>
+                  <rdg wit="#R">a</rdg>
+               </app>
+               <app type="sequence" xml:id="l-73_2"><!--  type="deletion">-->
+                  <rdg wit="#B #P1 #R">toz</rdg>
+                  <rdg wit="#W"/>
+               </app> nos
+               <app type="semantic" xml:id="l-73_3">
+                  <rdg wit="#B #P1 #R">
+                     <app type="graphemic" xml:id="l-73_4">
+                        <rdg wit="#B #P1">fist</rdg>
+                        <rdg wit="#R">fit</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#W">forma</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-73_5">
+                  <rdg wit="#B #P1 #R">quant</rdg>
+                  <rdg wit="#W">qant</rdg>
+               </app>
+               <app type="semantic" xml:id="l-73_6">
+                  <rdg wit="#B">encor</rdg>
+                  <rdg wit="#P1 #W"> nos
+                     <app type="semantic" xml:id="l-73_7">
+                        <rdg wit="#P1">pas</rdg>
+                        <rdg wit="#W">ne</rdg>
+                     </app>
+                  </rdg>
+               </app> n'
+               <app type="semantic" xml:id="l-73_8">
+                  <rdg wit="#B #R #W">estion</rdg>
+                  <rdg wit="#P1">estorons</rdg>
+               </app>
+            </l>
+               
+               
+              <!-- B < si vraiement con soffri passion, >
+               R si voiremant con soffri passion-->
+            
+            <l xml:id="l-74" part="N">
+               <app type="sequence" xml:id="l-74_1"><!--  type="deletion">-->
+                  <rdg wit="#B #R">si
+                     <app type="semantic" xml:id="l-74_2">
+                        <rdg wit="#B">vraiement</rdg>
+                        <rdg wit="#R">voiremant</rdg>
+                     </app> con soffri passion
+                  </rdg>
+                  <rdg wit="#P1 #W"/>
+               </app>
+            </l>
+               
+               
+               <!--B nos defen hui de mort et de prison." 
+               R nos desfandil de mort et de prison
+               
+               M Dat hi ons hoede van der doet
+               M Ende verlose vte derre noet-->
+            
+            <l xml:id="l-75" part="N">
+               <app type="sequence" xml:id="l-75_1"><!--  type="deletion">-->
+                  <rdg wit="#B #R">nos
+                     <app type="semantic" xml:id="l-75_2">
+                        <rdg wit="#B" cert="low" cause="paleographic">defen hui</rdg>
+                        <rdg wit="#R">desfandil</rdg>
+                     </app> 
+                     <app type="ERROR" xml:id="l-75_3">
+                        <rdg wit="#B #R">de mort et de prison</rdg>
+                        <rdg wit="#M">Dat hi ons hoede van der doet Ende verlose vte derre noet-</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1 #W"/>
+               </app>
+            </l>
+               
+               
+               <!--B à ice mot que ci nos vos dison, 
+               R a ice mot que nos ci vos dison
+               W 5025 A icest mot que nos ci vos disson,
+               -->
+            
+            <l xml:id="l-76" part="N">
+               <app type="sequence" xml:id="l-76_1"><!--  type="deletion">-->
+                  <rdg wit="#B #R #W">a
+                     <app type="grammatical" xml:id="l-76_2">
+                        <rdg wit="#B #R">ice</rdg>
+                        <rdg wit="#W">icest</rdg>
+                     </app> mot que
+                     <app type="ERROR" xml:id="l-76_3">
+                        <rdg wit="#B">ci nos vos</rdg>
+                        <rdg wit="#R #W">nos si vos</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-76_4">
+                        <rdg wit="#B #R">dison</rdg>
+                        <rdg wit="#W">disson</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1"/>
+               </app>
+            </l>
+            
+            
+            <!--M # I don't think this corresponds to any of the French
+               
+            M Also gewaerlike dinc
+            M Alse hi die doet dor ons ontfinc-->
+            
+            <!--
+                   
+               
+               B li dus Girart a brochié l'Aragon, 
+               P1 ai cel mot broche mate felon
+               R li dux girart a broichie sartagon
+               W Li viels Girars broce Matefelon,
+               M G(era)rt die hertoge vercoren M Nopede sin ors metten sporen-->
+            
+            <l xml:id="l-77" part="N">
+               <app type="semantic" xml:id="l-77_1">
+                  <rdg wit="#B #R #W">li
+                     <app type="semantic" xml:id="l-77_2">
+                        <rdg wit="#B #R #M">
+                           <app type="ERROR" xml:id="l-77_3">
+                              <rdg wit="#B #R">
+                                 <app type="graphemic" xml:id="l-77_4">
+                                    <rdg wit="#B">dus</rdg>
+                                    <rdg wit="#R">dux</rdg>
+                                 </app>
+                              </rdg>
+                              <rdg wit="#M">hertoge</rdg>
+                           </app>
+                        </rdg>
+                        <rdg wit="#W">viels</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-77_5">
+                        <rdg wit="#B #R">Girart</rdg>
+                        <rdg wit="#W">Girars</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1">ai cel mot</rdg>
+               </app>
+               <app type="sequence" xml:id="l-77_6"><!-- type="insertion">-->
+                  <rdg wit="#B #R">a</rdg>
+                  <rdg wit="#P1 #W"/>
+               </app>
+               <app type="graphemic" xml:id="l-77_7">
+                  <rdg wit="#B">brochié</rdg>
+                  <rdg wit="#P1">broche</rdg>
+                  <rdg wit="#R">broichie</rdg>
+                  <rdg wit="#W">broce</rdg>
+               </app>
+               <app type="semantic" xml:id="l-77_8">
+                  <rdg wit="#B #M">
+                     <app type="ERROR" xml:id="l-77_9">
+                        <rdg wit="#B">l'Aragon</rdg>
+                        <rdg wit="#M">ors</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1 #W">matefelon</rdg>
+                  <rdg wit="#R" cert="low" cause="paleographic">sartagon</rdg>
+               </app>
+            </l>
+               
+               
+               <!--B brandist la lance destor le gonfanon, 
+               P1 brandit l’espie destort le confanon
+               R vrandit la hante destort lou confanon
+               W Brandist le hanste, destort le cofanon;
+               M Ende quekede sin spere
+               -->
+            
+            <l xml:id="l-78" part="N">
+               <app type="graphemic" xml:id="l-78_1">
+                  <rdg wit="#B #W">brandist</rdg>
+                  <rdg wit="#P1 #R">brandit</rdg>
+               </app>
+               <app type="semantic" xml:id="l-78_2">
+                  <rdg wit="#B">la lance</rdg>
+                  <rdg wit="#P1">l'espie</rdg>
+                  <rdg wit="#R #W">
+                     <app type="graphemic" xml:id="l-78_3">
+                        <rdg wit="#R">hante</rdg>
+                        <rdg wit="#W">hanste</rdg>
+                     </app>
+                  </rdg>
+               </app>
+               <app type="graphemic" xml:id="l-78_4">
+                  <rdg wit="#B">destor</rdg>
+                  <rdg wit="#P1 #R #W">destort</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-78_5">
+                  <rdg wit="#B #P1 #W">le</rdg>
+                  <rdg wit="#R">lou</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-78_6">
+                  <rdg wit="#B">gonfanon</rdg>
+                  <rdg wit="#P1 #R">confanon</rdg>
+                  <rdg wit="#W">cofanon</rdg>
+               </app>
+            </l>
+               
+               <!--B fiert un paien qui Maucabré out non. 
+               P1 fiers .i. paien qui malcabre ot non
+               R fiert .i. paien qui macabrez out non
+               W Fiert un paien qui Macabrés ot non,
+               M Ende vor steken makabere
+               -->
+            
+            <l xml:id="l-79" part="N">
+               <app type="graphemic" xml:id="l-79_1">
+                  <rdg wit="#B #R #W">fiert</rdg>
+                  <rdg wit="#P1">fiers</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-79_2">
+                  <rdg wit="#B #W">un</rdg>
+                  <rdg wit="#P1 #R">.i.</rdg>
+               </app> paien qui
+               <app type="graphemic" xml:id="l-79_3">
+                  <rdg wit="#B">Maucabré</rdg>
+                  <rdg wit="#P1">malcabre</rdg>
+                  <rdg wit="#R">macabrez</rdg>
+                  <rdg wit="#W">Macabrés</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-79_4">
+                  <rdg wit="#B #R">out</rdg>
+                  <rdg wit="#P1 #W">ot</rdg>
+               </app> non
+            </l>
+               
+               <!--B l'escu li perce et l'auberc fremillon; 
+               P1 l'escu li perce et l’auberc fremeillon
+               R l escu li perce et lauber fremillon
+               W L'escut li perce et l'oberc fremellon,
+               M So dat hi sine wapene brac-->
+            
+            <l xml:id="l-80" part="N">
+               <app type="graphemic" xml:id="l-80_1">
+                  <rdg wit="#B #P1 #R">l'escu</rdg>
+                  <rdg wit="#W">l'escut</rdg>
+               </app> li perce et
+               <app type="graphemic" xml:id="l-80_2">
+                  <rdg wit="#B #P1">l'auberc</rdg>
+                  <rdg wit="#R">l'auber</rdg>
+                  <rdg wit="#W">l'oberc</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-80_3">
+                  <rdg wit="#B #R">fremillon</rdg>
+                  <rdg wit="#P1">fremeillon</rdg>
+                  <rdg wit="#W">fremellon</rdg>
+               </app>
+            </l>
+               
+               
+               <!--B < en deus li part le foie et le poumon. >
+               P1 par mi lecors li niet confanon
+               R an .ii. Li part lou foie et lou pormon
+               W 5030 Qu'il li perça le foie et le polmon;
+               M [-\-\-\-\-\-\-\-\-\-] buec stac-->
+            
+            <l xml:id="l-81" part="N">
+               <app type="semantic" xml:id="l-81_1">
+                  <rdg wit="#B #R #W">
+                     <app type="semantic" xml:id="l-81_2">
+                        <rdg wit="#B #R">
+                           <app type="graphemic" xml:id="l-81_3">
+                              <rdg wit="#B">en deus</rdg>
+                              <rdg wit="#R">an .ii.</rdg>
+                           </app>
+                        </rdg>
+                        <rdg wit="#W">qu'il</rdg>
+                     </app> li
+                     <app type="semantic" xml:id="l-81_4">
+                        <rdg wit="#B #R">part</rdg>
+                        <rdg wit="#W #M">
+                           <app type="ERROR" xml:id="l-81_5">
+                              <rdg wit="#W">perça</rdg>
+                              <rdg wit="#M">stac</rdg>
+                           </app>
+                        </rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-81_6">
+                        <rdg wit="#B #W">le</rdg>
+                        <rdg wit="#R">lou</rdg>
+                     </app> foie et
+                     <app type="graphemic" xml:id="l-81_7">
+                        <rdg wit="#B #W">le</rdg>
+                        <rdg wit="#R">lou</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-81_8">
+                        <rdg wit="#B">poumon</rdg>
+                        <rdg wit="#R">pormon</rdg>
+                        <rdg wit="#W">polmon</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1">par mi lecors li niet confanon</rdg>
+               </app>
+            </l>
+               
+               
+               <!--B entre paien l'abat mort de l'arcon. 
+               P1 entre .p. la bat mort el sablon
+               R antre paiens labat mort ou sablon
+               W Entre paiens l'abat mort de l'arçon.-->
+            
+            <l xml:id="l-82" part="N">
+               <app type="graphemic" xml:id="l-82_1">
+                  <rdg wit="#B #P1 #W">entre</rdg>
+                  <rdg wit="#R">antre</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-82_2">
+                  <rdg wit="#B">paien</rdg>
+                  <rdg wit="#P1">.p.</rdg>
+                  <rdg wit="#R #W">paiens</rdg>
+               </app> l'abat mort
+               <app type="semantic" xml:id="l-82_3">
+                  <rdg wit="#B #W">de</rdg>
+                  <rdg wit="#P1">el</rdg>
+                  <rdg wit="#R">ou</rdg>
+               </app>
+               <app type="semantic" xml:id="l-82_4">
+                  <rdg wit="#B #W">l'arcon</rdg>
+                  <rdg wit="#P1 #R">sablon</rdg>
+               </app>
+            </l>
+               
+               
+               <!--B "Eufrate" crie, "or i ferez, baron. 
+               P1 "s’enseigne" escrie tuit conferez baron
+               R lou fraite crie or I ferez baron
+               W Crie: « Vïene! or i ferés, baron.-->
+            
+            <l xml:id="l-83" part="N">
+               <app type="ERROR" xml:id="l-83_1">
+                  <rdg wit="#B #R">
+                     <app type="graphemic" xml:id="l-83_2">
+                        <rdg wit="#B">"Eufrate"</rdg>
+                        <rdg wit="#R">l'oufraite</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1">s'enseigne</rdg>
+                  <rdg wit="#W"/>
+               </app>
+               <app type="graphemic" xml:id="l-83_3">
+                  <rdg wit="#B #R #W">crie</rdg>
+                  <rdg wit="#P1">escrie</rdg>
+               </app>
+               <app type="sequence" xml:id="l-83_4">
+                  <rdg wit="#B #P1 #R"/>
+                  <rdg wit="#W">"Viene"</rdg>
+               </app>
+               <app type="semantic" xml:id="l-83_5">
+                  <rdg wit="#B #R #W">or i</rdg>
+                  <rdg wit="#P1">tuit</rdg>
+               </app>
+               <app type="semantic" xml:id="l-83_6">
+                  <rdg wit="#B #R #W">
+                     <app type="graphemic" xml:id="l-83_7">
+                        <rdg wit="#B #R">ferez</rdg>
+                        <rdg wit="#W">feré</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#P1">conferez</rdg>
+               </app> baron
+            </l>
+               
+               
+               <!--B li droiz est nostre: se diex plest, si veintron." 
+               P1 li droiz est nostre se deu plaist si vaintrons              
+               R li droiz est nostre se deu plait se laron             
+               W Li drois est nostre: se Deu plaist, si vaintron.∞»-->
+            
+            <l xml:id="l-84" part="N">li
+               <app type="graphemic" xml:id="l-84_1">
+                  <rdg wit="#B #P1 #R">droiz</rdg>
+                  <rdg wit="#W">drois</rdg>
+               </app> est nostre se
+               <app type="graphemic" xml:id="l-84_2">
+                  <rdg wit="#B">diex</rdg>
+                  <rdg wit="#P1 #R #W">deu</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-84_3">
+                  <rdg wit="#B">plest</rdg>
+                  <rdg wit="#P1 #W">plaist</rdg>
+                  <rdg wit="#R">plait</rdg>
+               </app>
+               <app type="semantic" xml:id="l-84_4">
+                  <rdg wit="#B #P1 #W"> si
+                     <app type="graphemic" xml:id="l-84_5">
+                        <rdg wit="#B">veintron</rdg>
+                        <rdg wit="#P1">vaintrons</rdg>
+                        <rdg wit="#W">vaintron</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#R">se laron</rdg>
+               </app>
+            </l>
+               
+
+               
+               <!--PART 5 (NB! No P1, text is defective)
+               
+               B
+               B dient Francois "dex, soiez nos aidant. 
+               R Dient francois dex soiez nos aidant
+               W Dïent François: « Dex, soiés nos aidant.-->
+            
+            <l xml:id="l-85" part="N">Dïent François: « Dex,
+               <app type="graphemic" xml:id="l-85_1">
+                  <rdg wit="#B #R">soiez</rdg>
+                  <rdg wit="#W">soié</rdg>
+               </app> nos aidant
+            </l>
+               
+               
+               <!--B qui cest riche homme auroit en son commant,
+               R qui ce riche home auroit an son commant 
+               W 5380 Qui cest rice home aroit en son comant-->
+            
+            <l xml:id="l-86" part="N">qui
+               <app type="graphemic" xml:id="l-86_1">
+                  <rdg wit="#B #W">cest</rdg>
+                  <rdg wit="#R">ce</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-86_2">
+                  <rdg wit="#B #R">riche</rdg>
+                  <rdg wit="#W">rice</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-86_3">
+                  <rdg wit="#B">homme</rdg>
+                  <rdg wit="#R #W">home</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-86_4">
+                  <rdg wit="#B #R">auroit</rdg>
+                  <rdg wit="#W">aroit</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-86_5">
+                  <rdg wit="#B #W">en</rdg>
+                  <rdg wit="#R">an</rdg>
+               </app> son
+               <app type="graphemic" xml:id="l-86_6">
+                  <rdg wit="#B #R">commant</rdg>
+                  <rdg wit="#W">comant</rdg>
+               </app>
+            </l>
+               
+               
+               <!--B bien en poroit Karlon fere present; 
+               R et ni porroit Karlon Fere pensant
+               W Et a Karlon peüst faire presant-->
+            
+            <l xml:id="l-87" part="N">
+               <app type="semantic" xml:id="l-87_1">
+                  <rdg wit="#B">bien en</rdg>
+                  <rdg wit="#R">et ni</rdg>
+                  <rdg wit="#W">et a</rdg>
+               </app>
+               <app type="grammatical" xml:id="l-87_2">
+                  <rdg wit="#B #R">
+                     <app type="graphemic" xml:id="l-87_3">
+                        <rdg wit="#B">poroit</rdg>
+                        <rdg wit="#R">porroit</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#W" xml:id="l-87_order"/>
+               </app> Karlon
+               <app type="sequence" xml:id="l-87_4">
+                  <rdg wit="#B #R"/>
+                  <rdg wit="#W" corresp="l-87_order">peüst</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-87_5">
+                  <rdg wit="#B #R">fere</rdg>
+                  <rdg wit="#W">faire</rdg>
+               </app>
+               <app type="semantic" xml:id="l-87_6">
+                  <rdg wit="#B #W">
+                     <app type="graphemic" xml:id="l-87_7">
+                        <rdg wit="#B">present</rdg>
+                        <rdg wit="#W">presant</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#R">pensant</rdg>
+               </app>
+            </l>
+               
+               <!--B n'estroit nul ior que n'en fussons auant." 
+               R a toz iorz mais an seriens proisant
+               W N'estroit mais eure que il n'en fust joiant.∞»-->
+            
+            <l xml:id="l-88" part="N">
+               <app type="semantic" xml:id="l-88_1">
+                  <rdg wit="#B #W">n'estroit
+                     <app type="semantic" xml:id="l-88_2">
+                        <rdg wit="#B">nul</rdg>
+                        <rdg wit="#W" corresp="l-88_R">mais</rdg>
+                     </app>
+                     <app type="semantic" xml:id="l-88_3">
+                        <rdg wit="#B" corresp="l-88_R">ior</rdg>
+                        <rdg wit="#W">eure</rdg>
+                     </app> que
+                     <app type="grammatical" xml:id="l-88_4">
+                        <rdg wit="#B"/>
+                        <rdg wit="#W">il</rdg>
+                     </app> n'en
+                     <app type="grammatical" xml:id="l-88_5">
+                        <rdg wit="#B">fussons</rdg>
+                        <rdg wit="#W">fust</rdg>
+                     </app>
+                     <app type="semantic" xml:id="l-88_6">
+                        <rdg wit="#B">avant</rdg>
+                        <rdg wit="#W">joiant</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#R" xml:id="l-88_R">a toz iorz mais an seriens proisant</rdg>
+               </app>
+            </l>
+               
+               
+               <!--B < à ice mot leissent lor parlement.  >
+               R ai ce mot laissent lor parlemant-->
+            
+            <l xml:id="l-89" part="N">ai ce mot
+               <app type="graphemic" xml:id="l-89_1">
+                  <rdg wit="#B">leissent</rdg>
+                  <rdg wit="#R">laissent</rdg>
+               </app> lor
+               <app type="graphemic" xml:id="l-89_2">
+                  <rdg wit="#B">parlement</rdg>
+                  <rdg wit="#R">parlemant</rdg>
+               </app>
+            </l>
+               
+               
+               <!--B Hiamont assaillent et deriere et deuant.
+               R E. essaillent et derrier et davant
+               W Aumon asalent et derriere et devant.
+               -->
+            
+            <l xml:id="l-90" part="N">
+               <app type="graphemic" xml:id="l-90_1">
+                  <rdg wit="#B">Hiamont</rdg>
+                  <rdg wit="#R">E.</rdg>
+                  <rdg wit="#W">Aumon</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-90_2">
+                  <rdg wit="#B">assaillent</rdg>
+                  <rdg wit="#R">essaillent</rdg>
+                  <rdg wit="#W">asalent</rdg>
+               </app> et
+               <app type="graphemic" xml:id="l-90_3">
+                  <rdg wit="#B">deriere</rdg>
+                  <rdg wit="#R">derrier</rdg>
+                  <rdg wit="#W">derriere</rdg>
+               </app> et
+               <app type="graphemic" xml:id="l-90_4">
+                  <rdg wit="#B #W">devant</rdg>
+                  <rdg wit="#R">davant</rdg>
+               </app>
+            </l>
+               
+               <!--B mes li paien a moult le cors puissant. 
+               R mas li paiens et moult lou cuer puissant
+               W Et li paiens fu fors et sorpoant,-->
+            
+            <l xml:id="l-91" part="N">
+               <app type="semantic" xml:id="l-91_1">
+                  <rdg wit="#B #R">
+                     <app type="graphemic" xml:id="l-91_2">
+                        <rdg wit="#B">mes</rdg>
+                        <rdg wit="#R">mas</rdg>
+                     </app> li
+                     <app type="graphemic" xml:id="l-91_3" corresp="l-91_R">
+                        <rdg wit="#B">paien</rdg>
+                        <rdg wit="#R">paiens</rdg>
+                     </app>
+                     <app type="semantic" xml:id="l-91_4">
+                        <rdg wit="#B">a</rdg>
+                        <rdg wit="#R">et</rdg>
+                     </app> moult
+                     <app type="graphemic" xml:id="l-91_5">
+                        <rdg wit="#B">le cors</rdg>
+                        <rdg wit="#R">lou cuer</rdg>
+                     </app> puissant
+                  </rdg>
+                  <rdg wit="#W" xml:id="l-91_R">Et li paiens fu fors et sorpoant</rdg>
+               </app>
+            </l>
+               
+               
+               <!--B entre ij euz pleine paume tenant
+               R antre .ii. Euiz plainne paume devant
+               W 5385 Entre dos iels plainne palme tenant.
+               M Ene palm[-\-\-\-\-\-\-\-\-\-]-->
+            
+            <l xml:id="l-92" part="N">
+               <app type="graphemic" xml:id="l-92_1">
+                  <rdg wit="#B #W">entre</rdg>
+                  <rdg wit="#R">antre</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-92_2">
+                  <rdg wit="#B #R">ii</rdg>
+                  <rdg wit="#W">dos</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-92_3">
+                  <rdg wit="#B">euz</rdg>
+                  <rdg wit="#R">euiz</rdg>
+                  <rdg wit="#W">iels</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-92_4">
+                  <rdg wit="#B">pleine</rdg>
+                  <rdg wit="#R #W">plainne</rdg>
+               </app>
+               <app type="ERROR" xml:id="l-92_5">
+                  <rdg wit="#B #R #W">
+                     <app type="graphemic" xml:id="l-92_6">
+                        <rdg wit="#B #R">paume</rdg>
+                        <rdg wit="#W">palme</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#M">palm</rdg>
+               </app>
+               <app type="semantic" xml:id="l-92_7">
+                  <rdg wit="#B #W">tenant</rdg>
+                  <rdg wit="#R">devant</rdg>
+               </app>
+            </l>
+               
+               
+               <!--B tret Durendart don bien trenche li brant. 
+               R tint durendart donc bien troiche le brant
+               W Tient Durendal, dont bien trencent li brant;
+               M Met dure[ndale -\-\-\-\-\-\-\-\-\-]-->
+            
+            <l xml:id="l-93" part="N">
+               <app type="semantic" xml:id="l-93_1">
+                  <rdg wit="#B">tret</rdg>
+                  <rdg wit="#R #W">
+                     <app type="graphemic" xml:id="l-93_2">
+                        <rdg wit="#R">tint</rdg>
+                        <rdg wit="#W">tient</rdg>
+                     </app>
+                  </rdg>
+               </app>
+               <app type="graphemic" xml:id="l-93_3">
+                  <rdg wit="#B #R">Durendart</rdg>
+                  <rdg wit="#W #M">
+                     <app type="ERROR" xml:id="l-93_4">
+                        <rdg wit="#W">Durendal</rdg>
+                        <rdg wit="#M">Durendale</rdg>
+                     </app>
+                  </rdg>
+               </app>
+               <app type="graphemic" xml:id="l-93_5">
+                  <rdg wit="#B">don</rdg>
+                  <rdg wit="#R">donc</rdg>
+                  <rdg wit="#W">dont</rdg>
+               </app> bien
+               <app type="graphemic" xml:id="l-93_6">
+                  <rdg wit="#B">trenche</rdg>
+                  <rdg wit="#R">troiche</rdg>
+                  <rdg wit="#W">trencent</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-93_7">
+                  <rdg wit="#B #W">li</rdg>
+                  <rdg wit="#R">le</rdg>
+               </app> brant
+            </l>
+               
+               
+               <!--B cui il consuit, ne puet aler auant. 
+               R cui il consuit ne pout avoir garant
+               W Cui il consiut ne puet aler avant-->
+            
+            <l xml:id="l-94" part="N">cui il consuit ne
+               <app type="graphemic" xml:id="l-94_1">
+                  <rdg wit="#B #W">puet</rdg>
+                  <rdg wit="#R">pout</rdg>
+               </app>
+               <app type="semantic" xml:id="l-94_2">
+                  <rdg wit="#B #W" xml:id="l-94_end">aler avant</rdg>
+                  <rdg wit="#R"> avoir garant</rdg>
+               </app>
+            </l>
+               
+               
+               <!--B et ne porquant ne li vausist naient, 
+               R et ne porquant ne pout aler avant
+               W Et neporqant ne li valist nïant,-->
+            
+            <l xml:id="l-95" part="N">et ne
+               <app type="graphemic" xml:id="l-95_1">
+                  <rdg wit="#B #R">porquant</rdg>
+                  <rdg wit="#W">porqant</rdg>
+               </app> ne
+               <app type="semantic" xml:id="l-95_2">
+                  <rdg wit="#B #W"> li
+                     <app type="graphemic" xml:id="l-95_3">
+                        <rdg wit="#B">vausist</rdg>
+                        <rdg wit="#W">valist</rdg>
+                     </app>
+                     <app type="graphemic" xml:id="l-95_4">
+                        <rdg wit="#B">naient</rdg>
+                        <rdg wit="#W">niant</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#R" corresp="l-94_end">pout aler avant</rdg>
+               </app>
+            </l>
+               
+               
+              <!-- B ne fust Aufrique qu'il va escriant.
+               R ne fut aufrique que il va escriant
+               W Ne fust « Aufrique! » que il vait escrïant.-->
+            
+            <l xml:id="l-96" part="N">ne
+               <app type="graphemic" xml:id="l-96_1">
+                  <rdg wit="#B #W">fust</rdg>
+                  <rdg wit="#R">fut</rdg>
+               </app> Aufrique
+               <app type="graphemic" xml:id="l-96_2">
+                  <rdg wit="#B">qu'il</rdg>
+                  <rdg wit="#R #W">que il</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-96_3">
+                  <rdg wit="#B #R">va</rdg>
+                  <rdg wit="#W">vait</rdg>
+               </app> escriant
+            </l>
+               
+               
+              <!-- B / auant i uint roi Moisant poignant, 
+               R a tant I vint rois moysant poignant
+               W 5390 A tant i vint pognant rois Moysant,-->
+            
+            <l xml:id="l-97" part="N">
+               <app type="semantic" xml:id="l-97_1">
+                  <rdg wit="#B">avant</rdg>
+                  <rdg wit="#R #W">a tant</rdg>
+               </app> i vint
+               <app type="sequence" xml:id="l-97_2">
+                  <rdg wit="#B #R">
+                     <app type="graphemic" xml:id="l-97_3">
+                        <rdg wit="#B">roi Moisant</rdg>
+                        <rdg wit="#R" xml:id="l-97_R">rois moysant</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#W"/>
+               </app>
+               <app type="graphemic" xml:id="l-97_4">
+                  <rdg wit="#B #R">poignant</rdg>
+                  <rdg wit="#W">pognant</rdg>
+               </app>
+               <app type="sequence" xml:id="l-97_5"> <!--type="order">-->
+                  <rdg wit="#B #R"/>
+                  <rdg wit="#W" corresp="l-97_R">rois Moysant</rdg>
+               </app>
+            </l>
+               
+               
+               <!--B Salatiel un moult riche amirant, 
+               R Salathyel .i. moult riche amirant
+               W Salatïel, un molt rice amirant,-->
+            
+            <l xml:id="l-98" part="N">
+               <app type="graphemic" xml:id="l-98_1">
+                  <rdg wit="#B #W">Salatiel un</rdg>
+                  <rdg wit="#R">Salathyel .i.</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-98_2">
+                  <rdg wit="#B #R">moult riche</rdg>
+                  <rdg wit="#W">molt rice</rdg>
+               </app> amirant
+            </l>
+               
+               
+               <!--B / Cador d'Egypte li percreuz li grant,
+               R Cador d’egypte lou pereu lou grant
+               W Trïamodés le parcreü, le grant,-->
+            
+            <l xml:id="l-99" part="N">
+               <app type="semantic" xml:id="l-99_1">
+                  <rdg wit="#B #R" xml:id="l-99_BR">
+                     <app type="ERROR" xml:id="l-99_2">
+                        <rdg wit="#B #R">Cador d'Egypte</rdg>
+                        <rdg wit="M">Cador (v)[an</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#W" xml:id="l-99_W">Triomadés</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-99_3">
+                  <rdg wit="#B">li percreuz li</rdg>
+                  <rdg wit="#R">lou pereu lou</rdg>
+                  <rdg wit="#W">le parcreü le</rdg>
+               </app> grant
+            </l>
+               
+               
+              <!-- B / Triamodes et li forz roi Balant, 
+               R tryamodes et lou fort roi balant
+               W Cador d'Egypte et li fors roi Balant-->
+            
+            <l xml:id="l-100" part="N">
+               <app type="semantic" xml:id="l-100_1">
+                  <rdg wit="#B #R" corresp="l-99_W">
+                     <app type="ERROR" xml:id="l-100_2">
+                        <rdg wit="#B #R">
+                           <app type="graphemic" xml:id="l-100_3">
+                              <rdg wit="#B">Triamodes</rdg>
+                              <rdg wit="#R">Tryamodes</rdg>
+                           </app>
+                        </rdg>
+                        <rdg wit="#M">Triam[odes</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#W" corresp="l-99_BR">Cador d'Egypte</rdg>
+               </app> et
+               <app type="graphemic" xml:id="l-100_4">
+                  <rdg wit="#B #W">li</rdg>
+                  <rdg wit="#R">lou</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-100_5">
+                  <rdg wit="#B">forz</rdg>
+                  <rdg wit="#R">fort</rdg>
+                  <rdg wit="#W">fors</rdg>
+               </app> roi Balant
+            </l>
+               
+               
+               <!--B et Sarrazin plus de mil et sept cent. 
+               R et sarraz plus de mil et vii cent
+               W Et Sarrasin plus de mile et set çant.-->
+            
+            <l xml:id="l-101" part="N">et
+               <app type="graphemic" xml:id="l-101_1">
+                  <rdg wit="#B">Sarrazin</rdg>
+                  <rdg wit="#R">sarraz</rdg>
+                  <rdg wit="#W">Sarrasin</rdg>
+               </app> plus de
+               <app type="graphemic" xml:id="l-101_2">
+                  <rdg wit="#B #R">mil</rdg>
+                  <rdg wit="#W">mile</rdg>
+               </app> et
+               <app type="graphemic" xml:id="l-101_3">
+                  <rdg wit="#B">sept</rdg>
+                  <rdg wit="#R">vii</rdg>
+                  <rdg wit="#W">set</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-101_4">
+                  <rdg wit="#B #R">cent</rdg>
+                  <rdg wit="#W">çant</rdg>
+               </app>
+            </l>
+               
+               
+              <!-- B là veissiez un estor moult pesant. 
+               R la veusrez .i. estor moult pesant 
+               W 5395 La veïssiés un estor molt pesant.-->
+            
+            <l xml:id="l-102" part="N">la
+               <app type="graphemic" xml:id="l-102_1">
+                  <rdg wit="#B">veissiez</rdg>
+                  <rdg wit="#R">veusrez</rdg>
+                  <rdg wit="#W">veïssiés</rdg>
+               </app> un estor
+               <app type="graphemic" xml:id="l-102_2">
+                  <rdg wit="#B #R">moult</rdg>
+                  <rdg wit="#W">molt</rdg>
+               </app> pesant
+            </l>
+               
+               
+               <!--B Hiamont rescostrent: car il en i out tant.
+               R E. requeurent qar/ il an iout tant
+               W Aumon rescossent, car il en i ot tant,-->
+            
+            <l xml:id="l-103" part="N">
+               <app type="graphemic" xml:id="l-103_1">
+                  <rdg wit="#B">Hiamont</rdg>
+                  <rdg wit="#R">E.</rdg>
+                  <rdg wit="#W">Aumon</rdg>
+               </app>
+               <app type="semantic" xml:id="l-103_2">
+                  <rdg wit="#B #W">
+                     <app type="graphemic" xml:id="l-103_3">
+                        <rdg wit="#B">rescostrent</rdg>
+                        <rdg wit="#W">recossent</rdg>
+                     </app>
+                  </rdg>
+                  <rdg wit="#R">requeurent</rdg>
+               </app>
+               <app type="graphemic" xml:id="l-103_4">
+                  <rdg wit="#B #W">car</rdg>
+                  <rdg wit="#R">qar</rdg>
+               </app> il
+               <app type="graphemic" xml:id="l-103_5">
+                  <rdg wit="#B #W">en</rdg>
+                  <rdg wit="#R">an</rdg>
+               </app> i
+               <app type="graphemic" xml:id="l-103_6">
+                  <rdg wit="#B #R">out</rdg>
+                  <rdg wit="#W">ot</rdg>
+               </app> tant
+            </l>
+               
+               
+               <!--B et son destrier li liurent maintenant.
+               R et son destrier li randent maintenant                         
+               W Et son destrier li rendent maintenant.-->
+            
+            <l xml:id="l-104" part="N">et son destrier li
+               <app type="semantic" xml:id="l-104_1">
+                  <rdg wit="#B">liurent</rdg>
+                  <rdg wit="#R #W">
+                     <app type="graphemic" xml:id="l-104_2">
+                        <rdg wit="#R">randent</rdg>
+                        <rdg wit="#W">rendent</rdg>
+                     </app>
+                  </rdg>
+               </app> maintenant
+            </l>
+               
+               <!--M
+               M D[-\-\-\-\-\-\-\-\-\-]
+               M Ende b(e)g[-\-\-\-\-\-\-\-\-\-]
+               M Mar h(i) (-\-\-)[-\-\-\-\-\-\-\-\-\-]
+               M Ene palm[-\-\-\-\-\-\-\-\-\-]
+               M Met dure[ndale -\-\-\-\-\-\-\-\-\-]
+               M Wien hi g[-\-\-\-\-\-\-\-\-\-]
+               M Nochtan (-)[-\-\-\-\-\-\-\-\-\-]
+               M Hine ha[dde -\-\-\-\-\-\-\-\-\-]
+               M Sin tek[en -\-\-\-\-\-\-\-\-\-]
+               M Salaty[l -\-\-\-\-\-\-\-\-\-]
+               M Cador (v)[an -\-\-\-\-\-\-\-\-\-]
+               M Triam[odes -\-\-\-\-\-\-\-\-\-]
+               M Si d(-\-)[-\-\-\-\-\-\-\-\-\-]
+               M Nv a(d)[-\-\-\-\-\-\-\-\-\-]
+               M Si (m)[-\-\-\-\-\-\-\-\-\-]
+               M Doe [-\-\-\-\-\-\-\-\-\-]-->
+               
+              
+         </div>
+      </body>
+   </text>
+</TEI>

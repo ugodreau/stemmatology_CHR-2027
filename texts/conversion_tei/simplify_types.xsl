@@ -56,8 +56,16 @@
                     <xsl:when test="(@type = ('flex', 'morsynt')) or (@type = 'semlex:minor' and @subtype = 'gramm')">
                         <xsl:text>grammatical</xsl:text>
                     </xsl:when>
-                    <xsl:when test="(@type = 'semlex:minor' and not(@subtype = 'gramm')) or @type=('semlex:major')">
+                    <xsl:when test="(@type = 'semlex:minor' and not(@subtype = 'gramm')) 
+                        or @type=('semlex:major')
+                        or @type=('semlex')
+                        or @type=('nonsense')
+                        ">
                         <xsl:text>semantic</xsl:text>
+                    </xsl:when>
+                    <xsl:when test="@type='macro'
+                        ">
+                        <xsl:text>macro</xsl:text>
                     </xsl:when>
                     <xsl:otherwise>
                         <xsl:text>ERROR</xsl:text>

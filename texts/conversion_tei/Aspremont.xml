@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
-	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="odd/out/OpenCollate.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="odd/out/OpenCollate.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
       <fileDesc>
@@ -79,28 +78,28 @@
             W Dusq'a Aumon s'enfuient tel set cent-->
             
             <l xml:id="l-1">
-               <app xml:id="l-1_1" type="morphologic" subtype="grammeme">
-                  <!-- or maybe lexsem:weak -->
+               <app xml:id="l-1_1" type="semlex:minor" subtype="gramm">
+                  <!-- or maybe semlex:minor -->
                   <rdg wit="#R #P1 #B">Jusqu'a</rdg>
                   <rdg wit="#W">Dusq'a</rdg>
                </app>
-               <app xml:id="l-1_2" type="graphemic">
+               <app xml:id="l-1_2" type="graph">
                   <rdg wit="#W">Aumon</rdg>
                   <rdg wit="#R">E.</rdg>
                   <rdg wit="#P1">Eaumont</rdg>
                   <rdg wit="#B">Hiamont</rdg>
                   <rdg wit="#M" xml:lang="dum" type="adaptation"> hyamont </rdg>
                </app>
-               <app xml:id="l-1_3" type="graphemic">
+               <app xml:id="l-1_3" type="graph">
                   <rdg wit="#W #B">s'enfuient</rdg>
                   <rdg wit="#R">s'anfuient</rdg>
                   <rdg wit="#P1">s'enfurent</rdg>
                </app>
-               <app type="lexsem:weak" subtype="grammeme">
+               <app type="semlex:minor" subtype="gramm">
                   <rdg wit="#W #P1 #B">tel</rdg>
                   <rdg wit="#R">bien</rdg>
                </app>
-               <app type="graphemic">
+               <app type="graph">
                   <rdg wit="#W">set</rdg>
                   <rdg wit="#R">vii</rdg>
                   <rdg wit="#P1 #B">sept</rdg>
@@ -114,13 +113,13 @@
            W Li plus en vont lor boiax traïnant:-->
                                                                       
             <l xml:id="l-2"> 
-               <app xml:id="l-2_1" type="rewrite">
+               <app xml:id="l-2_1" type="semlex:major">
                   <rdg wit="#B #R #W">li plus 
-                     <app xml:id="l-2_2" type="rewrite">
+                     <app xml:id="l-2_2" type="semlex:major">
                         <rdg wit="#B #W">en vont</rdg>
                         <rdg wit="R">heur votre</rdg>
                      </app> lor 
-                     <app xml:id="l-2_3" type="semlex:strong">
+                     <app xml:id="l-2_3" type="semlex:major">
                         <rdg wit="#W #B">boiaus</rdg>
                         <rdg wit="#R">voigx</rdg>
                      </app> trainant</rdg> 
@@ -132,9 +131,9 @@
             R lor soignor voient sih votre esetiant-->
             
             <l xml:id="l-3">
-               <app xml:id="l-3_1" type="deletion">
+               <app xml:id="l-3_1" ><!--  type="deletion">-->
                   <rdg wit="B R">lor 
-                     <app xml:id="l-3_2" type="graphemic">
+                     <app xml:id="l-3_2" type="graph">
                         <rdg wit="#B">seignor</rdg>
                         <rdg wit="#R">soignor</rdg>
                      </app> voient si li votre escriant</rdg>
@@ -148,26 +147,26 @@
             W «∞Hé! Aumes, sire, ves ci no finemant.-->
             
             <l xml:id="l-4">he
-               <app xml:id="l-4_1" type="graphemic">
+               <app xml:id="l-4_1" type="graph">
                   <rdg wit="#B">Hiamont</rdg>
                   <rdg wit="#P1">Eaumont</rdg>
                   <rdg wit="#R">E.</rdg>
                   <rdg wit="#W">Aumes</rdg>
                </app> sire
-               <app xml:id="l-4_2" type="graphemic"> 
+               <app xml:id="l-4_2" type="graph"> 
                   <rdg wit="P1 R">vez ci</rdg>
                   <rdg wit="B">veci</rdg> 
                   <rdg wit="W">ves ci</rdg>
                </app>
-               <app xml:id="l-4_3" type="lexsem:weak"> 
+               <app xml:id="l-4_3" type="semlex:minor"> 
                   <rdg wit="W P1 B">no</rdg>
                   <rdg wit="R" cert="low">voz</rdg> 
                </app>
-               <app xml:id="l-4_4" type="graphemic"> 
+               <app xml:id="l-4_4" type="graph"> 
                   <rdg wit="#B">finement</rdg>
                   <rdg wit="#P1 #R #W">finemant</rdg> 
                </app>
-               <app xml:id="l-4_5" type="addition">
+               <app xml:id="l-4_5" ><!-- type="addition">-->
                   <rdg wit="#B #R #W"></rdg>
                   <rdg wit="#P1">li plusor vont lor boiax finant</rdg>
 <!--                  I have added this here cause I forgot to save space for the extra line-->
@@ -183,29 +182,29 @@
             W A toi fuions que nos soies garant.∞»-->
             
             <l xml:id="l-5">a toi
-               <app xml:id="l-5_1" type="lexsem:weak">
+               <app xml:id="l-5_1" type="semlex:minor">
                   <rdg wit="#B #P1">
-                     <app xml:id="l-5_2" type="morphologic">
+                     <app xml:id="l-5_2" type="flex">
                         <rdg wit="#B">venons</rdg>
                         <rdg wit="#P1">venas</rdg>
                      </app> 
                   </rdg>
                   <rdg wit="#R #W">
-                     <app xml:id="l-5_3" type="graphemic">
+                     <app xml:id="l-5_3" type="graph">
                         <rdg wit="#R">fuons</rdg>
                         <rdg wit="W">fuions</rdg>
                      </app> 
                   </rdg>
                </app>
-               <app xml:id="l-5_4" type="lexsem:weak">
+               <app xml:id="l-5_4" type="semlex:minor">
                   <rdg wit="#B #R">car</rdg>
                   <rdg wit="#P1 #W">que</rdg>
                </app> nos
-               <app xml:id="l-5_5" type="graphemic">
+               <app xml:id="l-5_5" type="graph">
                   <rdg wit="#B #R">soiez</rdg>
                   <rdg wit="#P1 #W">soies</rdg>
                </app>
-               <app xml:id="l-5_6" type="graphemic">
+               <app xml:id="l-5_6" type="graph">
                   <rdg wit="#B #P1 #W">garant</rdg>
                   <rdg wit="#R">garrant</rdg>
                </app>                 
@@ -217,21 +216,21 @@
             W Aumes l'entent; a poi d'ire ne fant.-->
             
             <l xml:id="l-6">
-               <app xml:id="l-6_1" type="graphemic">
+               <app xml:id="l-6_1" type="graph">
                   <rdg wit="#B">Hiamon</rdg>
                   <rdg wit="#P1">Eaumont</rdg>
                   <rdg wit="#R">Heaumionz</rdg>
                   <rdg wit="W">Aumes</rdg>
                </app>
-               <app xml:id="l-6_2" type="graphemic">
+               <app xml:id="l-6_2" type="graph">
                   <rdg wit="#B #P1 #W">l'entent</rdg>
                   <rdg wit="#R">l'antant</rdg>
                </app> a
-               <app xml:id="l-6_3" type="graphemic">
+               <app xml:id="l-6_3" type="graph">
                   <rdg wit="#B #P1 #W">poi</rdg>
                   <rdg wit="R">pou</rdg>
                </app> d'ire ne
-               <app xml:id="l-6_4" type="graphemic">
+               <app xml:id="l-6_4" type="graph">
                   <rdg wit="#B #P1">fent</rdg>
                   <rdg wit="#R #W">fant</rdg>
                </app>
@@ -244,21 +243,21 @@
             M Hi hilt den scarpen durendale-->
             
             <l xml:id="l-7">
-               <app xml:id="l-7_1" type="morphosyntactic">
+               <app xml:id="l-7_1" type="morsynt">
                   <rdg wit="#B #P1 #W">tint</rdg>
                   <rdg wit="#R">tin</rdg>
                </app>
-               <app xml:id="l-7_2" type="graphemic">
+               <app xml:id="l-7_2" type="graph">
                   <rdg wit="#B #P1 #R">durendart</rdg>
                   <rdg wit="#W #M">durendal</rdg>
                </app>
-               <app xml:id="l-7_3" type="rewrite">
+               <app xml:id="l-7_3" type="semlex:major">
                   <rdg wit="#B #R #W">
-                     <app xml:id="l-7_4" type="morphosyntactic">
+                     <app xml:id="l-7_4" type="morsynt">
                         <rdg wit="#B #W">s'a</rdg>
                         <rdg wit="#R">si</rdg>
                      </app>
-                     <app xml:id="l-7_5" type="graphemic">
+                     <app xml:id="l-7_5" type="graph">
                         <rdg wit="#B #W">entese le brant</rdg>
                         <rdg wit="#P1">antoise loubranc</rdg>
                      </app>
@@ -274,48 +273,48 @@
             M Die bebloet was altemale-->
             
             <l xml:id="l-8">
-               <app xml:id="l-8_1" type="absence">
+               <app xml:id="l-8_1" ><!--type="absence">-->
                   <rdg wit="#P1"></rdg>
                   <rdg wit="#B #R #W #M">   
-                     <app xml:id="l-8_2" type="lexsem:weak">
+                     <app xml:id="l-8_2" type="semlex:minor">
                         <rdg wit="#B #W">
-                           <app xml:id="l-8_3" type="graphemic">
+                           <app xml:id="l-8_3" type="graph">
                               <rdg wit="#B">tote</rdg>
                               <rdg wit="W">tot</rdg>
                            </app>
                         </rdg>
                         <rdg wit="#R">touz</rdg>
                      </app>
-                     <app xml:id="l-8_4" type="lexsem:weak">
+                     <app xml:id="l-8_4" type="semlex:minor">
                         <rdg wit="#B #R">
-                           <app xml:id="l-8_5" type="graphemic">
+                           <app xml:id="l-8_5" type="graph">
                               <rdg wit="#B">mollie</rdg>
                               <rdg wit="#R">moilliez</rdg>
                            </app>
                         </rdg>
                         <rdg wit="W">mailenté</rdg>
                      </app>
-                     <app xml:id="l-8_6" type="absence">
+                     <app xml:id="l-8_6" ><!--type="absence">-->
                         <rdg wit="#R">iert</rdg>
                         <rdg wit="#B #W"></rdg>
                      </app>
-                     <app xml:id="l-8_7" type="graphemic">
+                     <app xml:id="l-8_7" type="graph">
                         <rdg wit="#B">de si</rdg>
                         <rdg wit="#R">de ci</rdg>
                         <rdg wit="#W">desci</rdg>
                      </app>
-                     <app xml:id="l-8_8" type="lexsem:weak">
+                     <app xml:id="l-8_8" type="semlex:minor">
                         <rdg wit="#B #R">au</rdg>
                         <rdg wit="#W">es</rdg>
                      </app>
-                     <app xml:id="l-8_9" type="graphemic">
+                     <app xml:id="l-8_9" type="graph">
                         <rdg wit="#B">poign</rdg>
                         <rdg wit="#R">poig</rdg>
                         <rdg wit="#W">poins</rdg>
                      </app>
                      <app xml:id="l-8_10" type="translation">
                         <rdg wit="#B #R #W">
-                           <app xml:id="l-8_11" type="morphosyntactic">
+                           <app xml:id="l-8_11" type="morsynt">
                               <rdg wit="#B #R">de sanc</rdg>
                               <rdg wit="#W">sanglant</rdg>
                            </app>
@@ -333,32 +332,32 @@
             M Dor die battaelge smet hi met sporen-->
             
             <l xml:id="l-9">
-               <app xml:id="l-9-1" type="rewrite">
+               <app xml:id="l-9-1" type="semlex:major">
                   <rdg wit="#B #R #M">par la
                      <app xml:id="l-9_2" type="translation">
                         <rdg wit="#B #R">
-                           <app xml:id="l-9_3" type="graphemic">
+                           <app xml:id="l-9_3" type="graph">
                               <rdg wit="#B">batalle</rdg>
                               <rdg wit="R">bataille</rdg>
                            </app>
                         </rdg>
                         <rdg wit="#M">battaelge</rdg>
                      </app>
-                     <app xml:id="l-9_4" type="graphemic">
+                     <app xml:id="l-9_4" type="graph">
                         <rdg wit="#B">vet</rdg>
                         <rdg wit="#R">va</rdg>
                      </app> tost
-                     <app xml:id="l-9_5" type="lexsem:weak">
+                     <app xml:id="l-9_5" type="semlex:minor">
                         <rdg wit="#B">esperonnant</rdg>
                         <rdg wit="#R">aperoimant</rdg>
                      </app>
                   </rdg>
                   <rdg wit="#P1 #W">
-                     <app xml:id="l-9_6" type="graphemic">
+                     <app xml:id="l-9_6" type="graph">
                         <rdg wit="#P1">Jusqu'a</rdg>
                         <rdg wit="W">Dusqu'a</rdg>
                      </app> petit fera
-                     <app xml:id="l-9_7" type="graphemic">
+                     <app xml:id="l-9_7" type="graph">
                         <rdg wit="#P1">K.</rdg>
                         <rdg wit="#W">Karlon</rdg>
                      </app> dolant
@@ -373,14 +372,14 @@
             M Antquintine den hertoge vercoren-->
             
             <l xml:id="l-10"> fiert
-               <app xml:id="l-10_1" type="graphemic">
+               <app xml:id="l-10_1" type="graph">
                   <rdg wit="#B">anquetin</rdg>
                   <rdg wit="P1 #R">anquitin</rdg>
                   <rdg wit="#W">Ansquetin</rdg>
                </app>
-               <app xml:id="l-10_2" type="lexsem:weak">
+               <app xml:id="l-10_2" type="semlex:minor">
                   <rdg wit="#B #R #W">
-                     <app xml:id="l-10_3" type="graphemic">
+                     <app xml:id="l-10_3" type="graph">
                         <rdg wit="#B #W">un</rdg>
                         <rdg wit="#R">.i.</rdg>
                      </app>
@@ -392,9 +391,9 @@
                      </app>
                   </rdg>
                </app>
-               <app xml:id="l-10_5" type="lexsem:strong">
+               <app xml:id="l-10_5" type="semlex:major">
                   <rdg wit="#B #R #M">
-                     <app xml:id="l-10_6" type="graphemic">
+                     <app xml:id="l-10_6" type="graph">
                         <rdg wit="#B">preu</rdg>
                         <rdg wit="#R">prou</rdg>
                      </app> 
@@ -404,17 +403,17 @@
                      </app>
                   </rdg>
                   <rdg wit="#P1 #W">
-                     <app xml:id="l-10_8" type="absence">
+                     <app xml:id="l-10_8" ><!--type="absence">-->
                         <rdg wit="#W">tel</rdg>
                         <rdg wit="#P1"></rdg>
                      </app> prince
                   </rdg>
                </app>
-               <app xml:id="l-10_9" type="absence">
+               <app xml:id="l-10_9" ><!--type="absence">-->
                   <rdg wit="#P1">et le</rdg>
                   <rdg wit="#B #R #W #M"></rdg>
                </app>
-               <app xml:id="l-10_10" type="graphemic">
+               <app xml:id="l-10_10" type="graph">
                   <rdg wit="#B">vallian</rdg>
                   <rdg wit="#P1 #R">vaillant</rdg>
                   <rdg wit="#W">vallant</rdg>
@@ -427,34 +426,34 @@
             W Karles n'ot ome gaires mels conbatant.-->
             
             <l xml:id="l-11">
-               <app xml:id="l-11_1" type="graphemic">
+               <app xml:id="l-11_1" type="graph">
                   <rdg wit="#B #W">Karles</rdg>
                   <rdg wit="#P1 #R">K.</rdg>
                </app>
-               <app xml:id="l-11_2" type="lexsem:weak">
+               <app xml:id="l-11_2" type="semlex:minor">
                   <rdg wit="#B #R #W">
-                     <app xml:id="l-11_3" type="graphemic">
+                     <app xml:id="l-11_3" type="graph">
                         <rdg wit="#B #W">n'ot</rdg>
                         <rdg wit="#R">nout</rdg>
                      </app>
                   </rdg>
                   <rdg wit="#P1">navoit</rdg>
                </app>
-               <app xml:id="l-11_4" type="graphemic">
+               <app xml:id="l-11_4" type="graph">
                   <rdg wit="#B">homme</rdg>
                   <rdg wit="#P1 #R">home</rdg>
                   <rdg wit="#W">ome</rdg>
                </app>
-               <app xml:id="l-11_5" type="absence">
+               <app xml:id="l-11_5" ><!--type="absence">-->
                   <rdg wit="#B #R #W">
-                     <app xml:id="l-11_6" type="graphemic">
+                     <app xml:id="l-11_6" type="graph">
                         <rdg wit="#B">gueres</rdg>
                         <rdg wit="#R #W">gaires</rdg>
                      </app>
                   </rdg>
                   <rdg wit="#P1"></rdg>
                </app>
-               <app xml:id="l-11_8" type="graphemic">
+               <app xml:id="l-11_8" type="graph">
                   <rdg wit="#B #R">muiz</rdg>
                   <rdg wit="#P1 W">mels</rdg>
                </app> conbatant
@@ -466,17 +465,17 @@
             W Li rois Eaumons le fiert par tel sanlant-->
             
             <l xml:id="l-12"> li rois
-               <app xml:id="l-12_1" type="graphemic">
+               <app xml:id="l-12_1" type="graph">
                   <rdg wit="#B">Hiamon</rdg>
                   <rdg wit="#P1">Eaumont</rdg>
                   <rdg wit="#R">.e.</rdg>
                   <rdg wit="#W">Eaumons</rdg>
                </app>
-               <app xml:id="l-12_2" type="lexsem:weak">
+               <app xml:id="l-12_2" type="semlex:minor">
                   <rdg wit="#B #P1 #W">le</rdg>
                   <rdg wit="#R">lou</rdg>
                </app> fiert par tel
-               <app xml:id="l-12_4" type="graphemic">
+               <app xml:id="l-12_4" type="graph">
                   <rdg wit="#B">semblant</rdg>
                   <rdg wit="#P1">sanblant</rdg>
                   <rdg wit="#R">samblant</rdg>
@@ -493,7 +492,7 @@
             <l xml:id="l-13">onques del
                <app xml:id="l-13_1" type="translation">
                   <rdg wit="#B #P1 #R #W">
-                     <app xml:id="l-13_2" type="graphemic">
+                     <app xml:id="l-13_2" type="graph">
                         <rdg wit="#B">iaume</rdg>
                         <rdg wit="#P1">elme</rdg>
                         <rdg wit="#R">eaume</rdg>
@@ -502,11 +501,11 @@
                   </rdg>
                   <rdg wit="#M">helm</rdg>
                </app> ne
-               <app xml:id="l-13_3" type="graphemic">
+               <app xml:id="l-13_3" type="graph">
                   <rdg wit="#B #R">pout</rdg>
                   <rdg wit="#P1 #W">pot</rdg>
                </app> avoir
-               <app xml:id="l-13_4" type="graphemic">
+               <app xml:id="l-13_4" type="graph">
                   <rdg wit="#B #P1 #W">garant</rdg>
                   <rdg wit="#R">garrant</rdg>
                </app>
@@ -521,26 +520,26 @@
             <l xml:id="l-14">
                <app xml:id="l-14_1" type="translation">
                   <rdg wit="#B #P1 #R #W">
-                     <app xml:id="l-14_2" type="graphemic">
+                     <app xml:id="l-14_2" type="graph">
                         <rdg wit="#B #P1 #W">coife</rdg>
                         <rdg wit="#R">coiffe</rdg>
                      </app>
                   </rdg>
                   <rdg wit="#M">coufie</rdg>
                </app> de fer
-               <app xml:id="l-14_3" type="graphemic">
+               <app xml:id="l-14_3" type="graph">
                   <rdg wit="#B #R">ne li</rdg>
                   <rdg wit="#P1 #W">n'i</rdg>
                </app>
-               <app xml:id="l-14_4" type="lexsem:strong">
+               <app xml:id="l-14_4" type="semlex:major">
                   <rdg wit="#B #P1 #R">valut</rdg>
                   <rdg wit="#W">contrevalt</rdg>
                </app>
-               <app xml:id="l-14_5" type="graphemic">
+               <app xml:id="l-14_5" type="graph">
                   <rdg wit="#B #W">un</rdg>
                   <rdg wit="#P1 #R">.i.</rdg>
                </app>
-               <app xml:id="l-14_6" type="lexsem:strong">
+               <app xml:id="l-14_6" type="semlex:major">
                   <rdg wit="#B #R #W">gant</rdg>
                   <rdg wit="#P1">besant</rdg>
                </app>
@@ -555,7 +554,7 @@
             <l xml:id="l-15">
                <app xml:id="l-15_1" type="translation">
                   <rdg wit="#B #P1 #R #W">
-                     <app xml:id="l-15_2" type="graphemic">
+                     <app xml:id="l-15_2" type="graph">
                         <rdg wit="#B #P1">iusq'as</rdg>
                         <rdg wit="#R">jusques</rdg>
                         <rdg wit="#W">dusqu'es</rdg>
@@ -563,16 +562,16 @@
                   </rdg>
                   <rdg wit="#M">toten scoudren</rdg>
                </app> 
-               <app xml:id="l-15_3" type="graphemic">
+               <app xml:id="l-15_3" type="graph">
                   <rdg wit="#B #P1 #W">le</rdg>
                   <rdg wit="#R">lou</rdg>
                </app>
-               <app xml:id="l-15_4" type="graphemic">
+               <app xml:id="l-15_4" type="graph">
                   <rdg wit="#B">vet</rdg>
                   <rdg wit="#P1">vait</rdg>
                   <rdg wit="#R #W">va</rdg>
                </app> tot
-               <app xml:id="l-15_5" type="graphemic">
+               <app xml:id="l-15_5" type="graph">
                   <rdg wit="#B #W">porfendant</rdg>
                   <rdg wit="#P1 #R">porfandant</rdg>
                </app>
@@ -587,24 +586,24 @@
             <l xml:id="l-16">
                <app xml:id="l-16_1" type="translation">
                   <rdg wit="#B #P1 #R #W">
-                     <app xml:id="l-16_2" type="graphemic">
+                     <app xml:id="l-16_2" type="graph">
                         <rdg wit="#B">oez</rdg>
                         <rdg wit="#P1 #R">oiez</rdg>
                         <rdg wit="#W">oiés</rdg>
                      </app>
-                     <app xml:id="l-16_3" type="graphemic">
+                     <app xml:id="l-16_3" type="graph">
                         <rdg wit="#B #P1">merueille</rdg>
                         <rdg wit="#R">mervoilles</rdg>
                         <rdg wit="#W">mervelle</rdg>
                      </app> por
-                     <app xml:id="l-16_4" type="graphemic">
+                     <app xml:id="l-16_4" type="graph">
                         <rdg wit="#B">dieu</rdg>
                         <rdg wit="#P1 #R #W">deu</rdg>
                      </app>
                   </rdg>
                   <rdg wit="#M">hort dor gode wonder groet</rdg>
                </app>
-               <app xml:id="l-16_5" type="rewrite">
+               <app xml:id="l-16_5" type="semlex:major">
                   <rdg wit="#B #R">le roi amant</rdg>
                   <rdg wit="#P1">oinpotant</rdg>
                   <rdg wit="#W">le raemant</rdg>
@@ -617,17 +616,17 @@
             W Li cors caï, tant ala tornïant-->
             
             <l xml:id="l-17">
-               <app xml:id="l-17_1" type="addition">
+               <app xml:id="l-17_1" ><!-- type="addition">-->
                   <rdg wit="#P1">tant a ale</rdg>
                   <rdg wit="#B #R #W"></rdg>
                </app> li
-               <app xml:id="l-17_2" type="graphemic">
+               <app xml:id="l-17_2" type="graph">
                   <rdg wit="#B #P1 #W">cors</rdg>
                   <rdg wit="#R">corps</rdg>
                </app>
-               <app xml:id="l-17_3" type="absence">
+               <app xml:id="l-17_3" ><!--type="absence">-->
                   <rdg wit="#B #R #W">
-                     <app xml:id="l-17_4" type="graphemic">
+                     <app xml:id="l-17_4" type="graph">
                         <rdg wit="#B">chai</rdg>
                         <rdg wit="#R">chei</rdg>
                         <rdg wit="#W">cai</rdg>
@@ -635,11 +634,11 @@
                   </rdg>
                   <rdg wit="#P1"></rdg> 
                </app>
-               <app xml:id="l-17_5" type="rewrite">
+               <app xml:id="l-17_5" type="semlex:major">
                   <rdg wit="#B #R #W">a la</rdg>
                   <rdg wit="#P1">de li</rdg>
                </app>
-               <app xml:id="l-17_6" type="graphemic">
+               <app xml:id="l-17_6" type="graph">
                   <rdg wit="#B #R">tornoiant</rdg>
                   <rdg wit="#P1">tronant</rdg>
                   <rdg wit="#W">torniant</rdg>
@@ -654,26 +653,26 @@
             M Hi viel neder wel na doet-->
             
             <l xml:id="l-18">
-               <app xml:id="l-18_2" type="rewrite">
+               <app xml:id="l-18_2" type="semlex:major">
                   <rdg wit="#B #R #W">
-                     <app xml:id="l-18_3" type="graphemic">
+                     <app xml:id="l-18_3" type="graph">
                         <rdg wit="#B #W">que il</rdg>
                         <rdg wit="#R">q'il</rdg>
                      </app> revint
-                     <app xml:id="l-18_4" type="lexsem:strong">
+                     <app xml:id="l-18_4" type="semlex:major">
                         <rdg wit="#B #R">
-                           <app xml:id="l-18_5" type="graphemic">
+                           <app xml:id="l-18_5" type="graph">
                               <rdg wit="B">ariere</rdg>
                               <rdg wit="#R">arriers</rdg>
                            </app>
                         </rdg>
                         <rdg wit="#W">a tere</rdg>
                      </app>
-                     <app xml:id="l-18_6" type="#graphemic">
+                     <app xml:id="l-18_6" type="graph">
                         <rdg wit="#B #W">en</rdg>
                         <rdg wit="#R">an</rdg>
                      </app> son
-                     <app xml:id="l-18_7" type="graphemic">
+                     <app xml:id="l-18_7" type="graph">
                         <rdg wit="#B">soiant</rdg>
                         <rdg wit="#R #W">seant</rdg>
                      </app>
@@ -695,17 +694,17 @@
                   <rdg wit="#B #P1 #R #W">ses mains</rdg>
                   <rdg wit="#M">sine handen</rdg>
                </app>
-               <app xml:id="l-19_2" type="graphemic">
+               <app xml:id="l-19_2" type="graph">
                   <rdg wit="#B #P1 #W">tendues</rdg>
                   <rdg wit="#R">tandues</rdg>
                </app>
-               <app xml:id="l-19_3" type="order">
+               <app xml:id="l-19_3" type="semlex:minor" subtype="gramm"><!-- Okay, but both grammeme and order -->
                   <rdg wit="#B #R #W">au ciel vers</rdg>
                   <rdg wit="#P1">vers le ciel</rdg>
                </app>
-               <app xml:id="l-19_4" type="lexsem:strong">
+               <app xml:id="l-19_4" type="semlex:major">
                   <rdg wit="#B #R #W">
-                     <app xml:id="l-19_5" type="graphemic">
+                     <app xml:id="l-19_5" type="graph">
                         <rdg wit="#B #R">oriant</rdg>
                         <rdg wit="#W">Euriant</rdg>
                      </app>
@@ -718,7 +717,7 @@
            <!-- P1 ainsis ne vint li ber en son seant-->
             
             <l xml:id="l-20">
-               <app xml:id="l-20_1" type="addition">
+               <app xml:id="l-20_1" ><!-- type="addition">-->
                   <rdg wit="#P1">ainsis ne vint li bex en son seant</rdg>
                   <rdg wit="#B #R #W #M"></rdg>
                </app>
@@ -731,30 +730,30 @@
             W L'arme enporterent li angele tot cantant.-->
             
             <l xml:id="l-21">
-               <app xml:id="l-21_1" type="graphemic">
+               <app xml:id="l-21_1" type="graph">
                   <rdg wit="#B #R">l'ame</rdg>
                   <rdg wit="#P1 #W">l'arme</rdg>
                </app>
-               <app xml:id="l-21_2" type="morphosyntactic">
+               <app xml:id="l-21_2" type="morsynt">
                   <rdg wit="#P1">enportent</rdg>
                   <rdg wit="#B #R #W">
-                     <app xml:id="l-21_3" type="graphemic">
+                     <app xml:id="l-21_3" type="graph">
                         <rdg wit="#B">emporterent</rdg>
                         <rdg wit="#R">amportarent</rdg>
                         <rdg wit="#W">enporterent</rdg>
                      </app>
                   </rdg>
                </app> li
-               <app xml:id="l-21_4" type="graphemic">
+               <app xml:id="l-21_4" type="graph">
                   <rdg wit="#B #R">ange</rdg>
                   <rdg wit="#P1">angle</rdg>
                   <rdg wit="#W">angele</rdg>
                </app>
-               <app xml:id="l-21_5" type="lexsem:weak">
+               <app xml:id="l-21_5" type="semlex:minor">
                   <rdg wit="#B">en</rdg>
                   <rdg wit="#P1 #R #W">tot</rdg>
                </app>
-               <app xml:id="l-21_6" type="graphemic">
+               <app xml:id="l-21_6" type="graph">
                   <rdg wit="#B #P1 #R">chantant</rdg>
                   <rdg wit="#W">cantant</rdg>
                </app>
@@ -768,26 +767,26 @@
             W Karles le vit, qui bien ert Deu creant,-->
             
             <l xml:id="l-22">
-               <app xml:id="l-22_1" type="graphemic">
+               <app xml:id="l-22_1" type="graph">
                   <rdg wit="#B #W">Karles</rdg>
                   <rdg wit="#P1 #R">K.</rdg>
                </app>
-               <app xml:id="l-22_2" type="graphemic">
+               <app xml:id="l-22_2" type="graph">
                   <rdg wit="#B #P1 #W">le</rdg>
                   <rdg wit="#R">lou</rdg>
                </app>
-               <app xml:id="l-22_3" type="lexsem:weak">
+               <app xml:id="l-22_3" type="semlex:minor">
                   <rdg wit="#B #P1 #R">voit</rdg>
                   <rdg wit="#W">vit</rdg>
                </app>
-               <app xml:id="l-22_4" type="rewrite">
+               <app xml:id="l-22_4" type="semlex:major">
                   <rdg wit="#B #R #W"> qui bien
-                     <app xml:id="l-22_5" type="morphosyntactic">
+                     <app xml:id="l-22_5" type="morsynt">
                         <rdg wit="#B">fu</rdg>
                         <rdg wit="#R">fist</rdg>
                         <rdg wit="#W">ert</rdg>
                      </app>
-                     <app xml:id="l-22_6" type="graphemic">
+                     <app xml:id="l-22_6" type="graph">
                         <rdg wit="#B">dieu</rdg>
                         <rdg wit="#R #W">deu</rdg>
                      </app>creant
@@ -803,24 +802,24 @@
             
             
             <l xml:id="l-23">
-               <app xml:id="l-23_1" type="lexsem:weak">
+               <app xml:id="l-23_1" type="semlex:minor">
                   <rdg wit="#B #P1 #R">he</rdg>
                   <rdg wit="#W">et</rdg>
                </app>
-               <app xml:id="l-23_2" type="graphemic">
+               <app xml:id="l-23_2" type="graph">
                   <rdg wit="#B">diex</rdg>
                   <rdg wit="#P1 #R #W">dex</rdg>
                </app>
-               <app xml:id="l-23_3" type="morphosyntactic">
+               <app xml:id="l-23_3" type="morsynt">
                   <rdg wit="#B">que</rdg>
                   <rdg wit="#P1 #R">qu'il</rdg>
                   <rdg wit="#W">quel</rdg>
                </app> duel il
-               <app xml:id="l-23_4" type="graphemic">
+               <app xml:id="l-23_4" type="graph">
                   <rdg wit="#B #P1 #W">en</rdg>
                   <rdg wit="#R">an</rdg>
                </app>
-               <app xml:id="l-23_5" type="morphosyntactic">
+               <app xml:id="l-23_5" type="morsynt">
                   <rdg wit="#B">voit</rdg>
                   <rdg wit="#P1 #R #W">va</rdg>
                </app> demenant               
@@ -842,28 +841,28 @@
             W Grans fu l'estors, molt fist a resognier.-->
             
             <l xml:id="l-24">
-               <app xml:id="l-24_1" type="graphemic">
+               <app xml:id="l-24_1" type="graph">
                   <rdg wit="#B">grant</rdg>
                   <rdg wit="#P1 #R">granz</rdg>
                   <rdg wit="#W">grans</rdg>
                </app>
-               <app xml:id="l-24_2" type="graphemic">
+               <app xml:id="l-24_2" type="graph">
                   <rdg wit="#B #P1 #W">fu</rdg>
                   <rdg wit="#R">fut</rdg>
                </app>
-               <app xml:id="l-24_3" type="graphemic">
+               <app xml:id="l-24_3" type="graph">
                   <rdg wit="#B #R">l'estor</rdg>
                   <rdg wit="#P1 #W">l'estors</rdg>
                </app>
-               <app xml:id="l-24_4" type="graphemic">
+               <app xml:id="l-24_4" type="graph">
                   <rdg wit="#B #P1 #R">moult</rdg>
                   <rdg wit="#W">molt</rdg>
                </app>
-               <app xml:id="l-24_5" type="graphemic">
+               <app xml:id="l-24_5" type="graph">
                   <rdg wit="#B #P1 #W">fist</rdg>
                   <rdg wit="#R">fit</rdg>
                </app>a
-               <app xml:id="l-24_6" type="graphemic">
+               <app xml:id="l-24_6" type="graph">
                   <rdg wit="#B #P1 #R">resoignier</rdg>
                   <rdg wit="#W">resognier</rdg>
                </app>
@@ -876,30 +875,30 @@
             W Or des mesages vos vuel jo acointier-->
             
             <l xml:id="l-25">
-               <app xml:id="l-25_1" type="rewrite">
+               <app xml:id="l-25_1" type="semlex:major">
                   <rdg wit="#B #R #W">
-                     <app xml:id="l-25_2" type="lexsem:weak">
+                     <app xml:id="l-25_2" type="semlex:minor">
                         <rdg wit="#B">mes</rdg>
                         <rdg wit="#R">oyes</rdg>
                         <rdg wit="#W">or</rdg>
                      </app>
-                     <app xml:id="l-25_3" type="graphemic">
+                     <app xml:id="l-25_3" type="graph">
                         <rdg wit="#B #W">des</rdg>
                         <rdg wit="#R">de</rdg>
                      </app>
-                     <app xml:id="l-25_4" type="graphemic">
+                     <app xml:id="l-25_4" type="graph">
                         <rdg wit="#B">messages</rdg>
                         <rdg wit="#R">messaiges</rdg>
                         <rdg wit="#W">mesages</rdg>
                      </app>vos
-                     <app xml:id="l-25_5" type="lexsem:strong">
+                     <app xml:id="l-25_5" type="semlex:major">
                         <rdg wit="#B">redoi</rdg>
                         <rdg wit="#R">doi ore</rdg>
                         <rdg wit="#W">vuel jo</rdg>
                      </app>
-                     <app xml:id="l-25_6" type="lexsem:strong">
+                     <app xml:id="l-25_6" type="semlex:major">
                         <rdg wit="#B #W">
-                           <app xml:id="l-25_7" type="graphemic">
+                           <app xml:id="l-25_7" type="graph">
                               <rdg wit="#B">acomtier</rdg>
                               <rdg wit="#W">acointier</rdg>
                            </app>
@@ -918,9 +917,9 @@
             W Qui vont as tres le mesage nonchier.-->
             
             <l xml:id="l-26">qui
-               <app xml:id="l-26_1" type="morphosyntactic">
+               <app xml:id="l-26_1" type="morsynt">
                   <rdg wit="#B #R">
-                     <app xml:id="l-26_2" type="graphemic">
+                     <app xml:id="l-26_2" type="graph">
                         <rdg wit="#B">sunt alé</rdg>
                         <rdg wit="#R">sont alé</rdg>
                      </app>
@@ -928,27 +927,27 @@
                   <rdg wit="#P1">s'en alerent</rdg>
                   <rdg wit="#W">vont</rdg>
                </app>
-               <app xml:id="l-26_3" type="rewrite">
+               <app xml:id="l-26_3" type="semlex:major">
                   <rdg wit="#B #R #W">
-                     <app xml:id="l-26_4" type="insertion">
+                     <app xml:id="l-26_4"><!-- type="insertion">-->
                         <rdg wit="#B #R"></rdg>
                         <rdg wit="#W">tres</rdg>
                      </app>
-                     <app xml:id="l-26_5" type="lexsem:weak">
+                     <app xml:id="l-26_5" type="semlex:minor">
                         <rdg wit="#B #R">
-                           <app xml:id="l-26_6" type="graphemic">
+                           <app xml:id="l-26_6" type="graph">
                               <rdg wit="#B">lor</rdg>
                               <rdg wit="#R">leur</rdg>
                            </app>
                         </rdg>
                         <rdg wit="#W">le</rdg>
                      </app>
-                     <app xml:id="l-26_7" type="graphemic">
+                     <app xml:id="l-26_7" type="graph">
                         <rdg wit="#B">message</rdg>
                         <rdg wit="#R">messaige</rdg>
                         <rdg wit="#W">mesage</rdg>
                      </app>
-                     <app xml:id="l-26_8" type="graphemic">
+                     <app xml:id="l-26_8" type="graph">
                         <rdg wit="#B #R">noncier</rdg>
                         <rdg wit="#W">nonchier</rdg>
                      </app>
@@ -965,13 +964,13 @@
             
             
             <l xml:id="l-27">
-               <app xml:id="l-27_1" type="order">
+               <app xml:id="l-27_1">
                   <rdg wit="#B #R #W"></rdg>
                   <rdg wit="#P1" xml:id="l-27_order">as tantes</rdg>
                </app> vienent
-               <app xml:id="l-27_2" type="order">
+               <app xml:id="l-27_2">
                   <rdg wit="#B #R #W">
-                     <app xml:id="l-27_3" type="lexsem:strong">
+                     <app xml:id="l-27_3" type="semlex:major">
                         <rdg wit="#B">as tres</rdg>
                         <rdg wit="#R">estez</rdg>
                         <rdg wit="#W" corresp="l-27_order">as tentes</rdg>
@@ -979,19 +978,19 @@
                   </rdg>
                   <rdg wit="#P1"></rdg>
                </app>
-               <app xml:id="l-27_4" type="rewrite">
+               <app xml:id="l-27_4" type="semlex:major">
                   <rdg wit="#B">commencent à noncier</rdg>
                   <rdg wit="#P1 #R #W"> si
-                     <app xml:id="l-27_5" type="lexsem:weak">
+                     <app xml:id="l-27_5" type="semlex:minor">
                         <rdg wit="#P1 #R">
-                           <app xml:id="l-27_6" type="graphemic">
+                           <app xml:id="l-27_6" type="graph">
                               <rdg wit="#P1">prennent</rdg>
                               <rdg wit="#R">prannent</rdg>
                            </app> a
                         </rdg>
                         <rdg wit="#W">pensent del</rdg>
                      </app> 
-                     <app xml:id="l-27_7" type="graphemic">
+                     <app xml:id="l-27_7" type="graph">
                         <rdg wit="#P1">huicher</rdg>
                         <rdg wit="#R">huichier</rdg>
                         <rdg wit="#W">hucier</rdg>
@@ -1007,16 +1006,16 @@
             W Or tost, baron, venés Karlon aidier,-->
             
             <l xml:id="l-28">or tost
-               <app xml:id="l-28_1" type="lexsem:strong">
+               <app xml:id="l-28_1" type="semlex:major">
                   <rdg wit="#B #R">
-                     <app xml:id="l-28_2" type="graphemic">
+                     <app xml:id="l-28_2" type="graph">
                         <rdg wit="#B">seignor</rdg>
                         <rdg wit="#R">soignor</rdg>
                      </app>
                   </rdg>
                   <rdg wit="#P1 #W">baron</rdg>
                </app>
-               <app xml:id="l-28_3" type="graphemic">
+               <app xml:id="l-28_3" type="graph">
                   <rdg wit="#B #P1 #R">venez</rdg>
                   <rdg wit="#W">vené</rdg>
                </app> Karlon aidier
@@ -1029,9 +1028,9 @@
             W Sos Aspremont est a tel enconbrier,-->
             
             <l xml:id="l-29">
-               <app xml:id="l-29_1" type="lexsem:weak">
+               <app xml:id="l-29_1" type="semlex:minor">
                   <rdg wit="#B #P1 #W">
-                     <app xml:id="l-29_2" type="graphemic">
+                     <app xml:id="l-29_2" type="graph">
                         <rdg wit="#B">soz</rdg>
                         <rdg wit="#P1">souz</rdg>
                         <rdg wit="#W">sos</rdg>
@@ -1039,23 +1038,23 @@
                   </rdg>
                   <rdg wit="#R">voz</rdg>
                </app>
-               <app xml:id="l-29_3" type="graphemic">
+               <app xml:id="l-29_3" type="graph">
                   <rdg wit="#B #P1 #W">aspremont</rdg>
                   <rdg wit="#R">apremont</rdg>
                </app>est
-               <app xml:id="l-29_4" type="morphological">
+               <app xml:id="l-29_4" type="semlex:minor" subtype="gramm">
                   <rdg wit="#B #P1">en</rdg>
                   <rdg wit="#R #W">a</rdg>
                </app>
-               <app xml:id="l-29_5" type="lexsem:weak">
+               <app xml:id="l-29_5" type="semlex:minor">
                   <rdg wit="#B #R">grant</rdg>
                   <rdg wit="#P1">tot</rdg>
                   <rdg wit="#W">tel</rdg>
                </app>
-               <app xml:id="l-29_6" type="lexsem:strong">
+               <app xml:id="l-29_6" type="semlex:major">
                   <rdg wit="#B">destorbier</rdg>
                   <rdg wit="#P1 #R #W">
-                     <app xml:id="l-29_7" type="graphemic">
+                     <app xml:id="l-29_7" type="graph">
                         <rdg wit="#P1 #W">enconbrier</rdg>
                         <rdg wit="#R">anconbrier</rdg>
                      </app>
@@ -1070,25 +1069,25 @@
             W Et vos amis qui en ont grant mestier;-->
             
             <l xml:id="l-30">et
-               <app xml:id="l-30_1" type="morphosyntactic">
+               <app xml:id="l-30_1" type="morsynt">
                   <rdg wit="#B #P1 #R">
-                     <app xml:id="l-30_2" type="graphemic">
+                     <app xml:id="l-30_2" type="graph">
                         <rdg wit="#B">vostre</rdg>
                         <rdg wit="#P1 #R">votre</rdg>
                      </app> ami
                   </rdg>
                   <rdg wit="#W">vos amis</rdg>
                </app>
-               <app xml:id="l-30_3" type="insertion">
+               <app xml:id="l-30_3"><!-- type="insertion">-->
                   <rdg wit="#B #R"></rdg>
                   <rdg wit="#P1">.i</rdg>
                   <rdg wit="#W">qui</rdg>
                </app>
-               <app xml:id="l-30_4" type="graphemic">
+               <app xml:id="l-30_4" type="graph">
                   <rdg wit="#B #P1 #W">en</rdg>
                   <rdg wit="#R">an</rdg>
                </app>ont
-               <app xml:id="l-30_5" type="insertion">
+               <app xml:id="l-30_5"><!-- type="insertion">-->
                   <rdg wit="#B #R">si</rdg>
                   <rdg wit="#P1 #W"></rdg>
                </app> grant mestier
@@ -1101,31 +1100,31 @@
             W Se tost nel faites, nes verrés repairier.-->
             
             <l xml:id="l-31">se tost
-               <app xml:id="l-31_1" type="morphosyntactic">
+               <app xml:id="l-31_1" type="morsynt">
                   <rdg wit="#B">ne</rdg>
                   <rdg wit="#P1 #W">nel</rdg>
                   <rdg wit="#R">nou</rdg>
                </app>
-               <app xml:id="l-31_2" type="graphemic">
+               <app xml:id="l-31_2" type="graph">
                   <rdg wit="#B">fetes</rdg>
                   <rdg wit="#P1 #R #W">faites</rdg>
                </app>
-               <app xml:id="l-31_3" type="lexsem:weak">
+               <app xml:id="l-31_3" type="semlex:minor">
                   <rdg wit="#B">nient</rdg>
                   <rdg wit="#P1 #R #W">
-                     <app xml:id="l-31_4" type="morphosyntactic">
+                     <app xml:id="l-31_4" type="morsynt">
                         <rdg wit="#P1">nel</rdg>
                         <rdg wit="#R">nou</rdg>
                         <rdg wit="#W">nes</rdg>
                      </app>
                   </rdg>
                </app>
-               <app xml:id="l-31_5" type="lexsem:weak">
+               <app xml:id="l-31_5" type="semlex:minor">
                   <rdg wit="#B">est du</rdg>
                   <rdg wit="#P1 #R #W">
-                     <app xml:id="l-31_6" type="morphosyntactic">
+                     <app xml:id="l-31_6" type="morsynt">
                         <rdg wit="#P1 #W">
-                           <app xml:id="l-31_7" type="graphemic">
+                           <app xml:id="l-31_7" type="graph">
                               <rdg wit="#P1">varrez</rdg>
                               <rdg wit="#W">verrés</rdg>
                            </app>
@@ -1134,7 +1133,7 @@
                      </app>
                   </rdg>
                </app>
-               <app xml:id="l-31_8" type="graphemic">
+               <app xml:id="l-31_8" type="graph">
                   <rdg wit="#B">reperier</rdg>
                   <rdg wit="#P1 #R #W">repairierś</rdg>
                </app>
@@ -1147,40 +1146,40 @@
             W Qui al besoing demoërra arrier,-->
             
             <l xml:id="l-32">qui
-               <app xml:id="l-32_1" type="lexsem:weak">
+               <app xml:id="l-32_1" type="semlex:minor">
                   <rdg wit="#B #P1 #R">au</rdg>
                   <rdg wit="#W">al</rdg>
                </app>
-               <app xml:id="l-32_2" type="graphemic">
+               <app xml:id="l-32_2" type="graph">
                   <rdg wit="#B">besoign</rdg>
                   <rdg wit="#P1 #W">besoing</rdg>
                   <rdg wit="#R">besoig</rdg>
                </app>
-               <app xml:id="l-32_3" type="rewrite">
+               <app xml:id="l-32_3" type="semlex:major">
                   <rdg wit="#B #P1">ne
-                     <app xml:id="l-32_4" type="morphosyntactic">
+                     <app xml:id="l-32_4" type="morsynt">
                         <rdg wit="#B">li</rdg>
                         <rdg wit="#P1">loz</rdg>
                      </app>
-                     <app xml:id="l-32_5" type="lexsem:weak">
+                     <app xml:id="l-32_5" type="semlex:minor">
                         <rdg wit="#B">uiendra</rdg>
                         <rdg wit="#P1">ira</rdg>
                      </app>
-                     <app xml:id="l-32_6" type="graphemic">
+                     <app xml:id="l-32_6" type="graph">
                         <rdg wit="#B">edier</rdg>
                         <rdg wit="#P1">aidier</rdg>
                      </app>
                   </rdg>
                   <rdg wit="#R #W">
-                     <app xml:id="l-32_7" type="insertion">
+                     <app xml:id="l-32_7"><!-- type="insertion">-->
                         <rdg wit="#R">I</rdg>
                         <rdg wit="#W"></rdg>
                      </app>
-                     <app xml:id="l-32_8" type="graphemic">
+                     <app xml:id="l-32_8" type="graph">
                         <rdg wit="#R">demorra</rdg>
                         <rdg wit="#W">demoërra</rdg>
                      </app>
-                     <app xml:id="l-32_9" type="graphemic">
+                     <app xml:id="l-32_9" type="graph">
                         <rdg wit="#R">errier</rdg>
                         <rdg wit="#W">arrier</rdg>
                      </app>
@@ -1194,15 +1193,15 @@
             W Karles, nos rois, le fera detrenchier.∞»-->
             
             <l xml:id="l-33">Karles
-               <app xml:id="l-33_1" type="lexsem:weak">
+               <app xml:id="l-33_1" type="semlex:minor">
                   <rdg wit="#B #P1 #R">li</rdg>
                   <rdg wit="#W">nos</rdg>
                </app> rois
-               <app xml:id="l-33_2" type="graphemic">
+               <app xml:id="l-33_2" type="graph">
                   <rdg wit="#B #P1 #W">le</rdg>
                   <rdg wit="#R">lou</rdg>
                </app> fera
-               <app xml:id="l-33_3" type="graphemic">
+               <app xml:id="l-33_3" type="graph">
                   <rdg wit="#B #W">detrenchier</rdg>
                   <rdg wit="#P1">detauchier</rdg>
                   <rdg wit="#R">dettoinchier</rdg>
@@ -1216,24 +1215,24 @@
             W Qant cil l'oïrent, or n'i a q'aïrier.-->
             
             <l xml:id="l-34">
-               <app xml:id="l-34_1" type="graphemic">
+               <app xml:id="l-34_1" type="graph">
                   <rdg wit="#B #P1 #R">quant</rdg>
                   <rdg wit="#W">qant</rdg>
                </app> cil
-               <app xml:id="l-34_2" type="graphemic">
+               <app xml:id="l-34_2" type="graph">
                   <rdg wit="#B #P1 #W">l'oirent</rdg>
                   <rdg wit="#R">loierent</rdg>
                </app>
-               <app xml:id="l-34_3" type="insertion">
+               <app xml:id="l-34_3"><!-- type="insertion">-->
                   <rdg wit="#B #P1 #R"></rdg>
                   <rdg wit="#W">or</rdg>
                </app>
-               <app xml:id="l-34_4" type="morphosyntactic">
+               <app xml:id="l-34_4" type="morsynt">
                   <rdg wit="#B #W">n'i</rdg>
                   <rdg wit="#P1">not en</rdg>
                   <rdg wit="#R">ne</rdg>
                </app>
-               <app xml:id="l-34_5" type="lexsem:strong">
+               <app xml:id="l-34_5" type="semlex:major">
                   <rdg wit="#B">atargier</rdg>
                   <rdg wit="#P1">elsquier</rdg>
                   <rdg wit="#R">estrargier</rdg>
@@ -1248,16 +1247,16 @@
             W As armes corent serjant et escuier-->
             
             <l xml:id="l-35">
-               <app xml:id="l-35_1" type="graphemic">
+               <app xml:id="l-35_1" type="graph">
                   <rdg wit="#B P1 #W">as</rdg>
                   <rdg wit="#R">es</rdg>
                </app> armes
-               <app xml:id="l-35_2" type="graphemic">
+               <app xml:id="l-35_2" type="graph">
                   <rdg wit="#B">cuerent</rdg>
                   <rdg wit="#P1 #W">corent</rdg>
                   <rdg wit="#R">corrent</rdg>
                </app>
-               <app xml:id="l-35_3" type="graphemic">
+               <app xml:id="l-35_3" type="graph">
                   <rdg wit="#B">seriant</rdg>
                   <rdg wit="#P1">sergant</rdg>
                   <rdg wit="#R">sergent</rdg>
@@ -1270,18 +1269,18 @@
             W Et canberlenc et keu et boutellier-->
             
             <l xml:id="l-36">
-               <app xml:id="l-36_1" type="addition">
+               <app xml:id="l-36_1" ><!-- type="addition">-->
                   <rdg wit="#B #R"></rdg>
                   <rdg wit="#P1 #W">et
-                     <app xml:id="l-36_2" type="graphemic">
+                     <app xml:id="l-36_2" type="graph">
                         <rdg wit="#P1">chanbellam</rdg>
                         <rdg wit="#W">chanberlenc</rdg>
                      </app>et
-                     <app xml:id="l-36_3" type="graphemic">
+                     <app xml:id="l-36_3" type="graph">
                         <rdg wit="#P1">que</rdg>
                         <rdg wit="#W">keu</rdg>
                      </app>et
-                     <app xml:id="l-36_4" type="graphemic">
+                     <app xml:id="l-36_4" type="graph">
                         <rdg wit="#P1">botillier</rdg>
                         <rdg wit="#W">boutellier</rdg>
                      </app>
@@ -1296,16 +1295,16 @@
             W Et escançon et vallet et huissier;-->
             
             <l xml:id="l-37">
-               <app xml:id="l-37_1" type="rewrite">
+               <app xml:id="l-37_1" type="semlex:major">
                   <rdg wit="#B #R">grant et petit</rdg>
                   <rdg wit="#P1 #W">et
-                     <app xml:id="l-37_2" type="lexsem:strong">
+                     <app xml:id="l-37_2" type="semlex:major">
                         <rdg wit="#P1">esfecan</rdg>
                         <rdg wit="#W"> escançon</rdg>
                      </app>
                   </rdg>
                </app>et
-               <app xml:id="l-37_3" type="graphemic">
+               <app xml:id="l-37_3" type="graph">
                   <rdg wit="#B #R #W">vallet</rdg>
                   <rdg wit="#P1">varlet</rdg>
                </app> et huissier
@@ -1318,20 +1317,20 @@
             W Nis li navré vont lor plaies loier;ć-->
             
             <l xml:id="l-38">
-               <app xml:id="l-38_1" type="lexsem:weak">
+               <app xml:id="l-38_1" type="semlex:minor">
                   <rdg wit="#B #P1 #W">
-                     <app xml:id="l-38_2" type="graphemic">
+                     <app xml:id="l-38_2" type="graph">
                         <rdg wit="#B #P1">nes</rdg>
                         <rdg wit="#W">nis</rdg>
                      </app>
                   </rdg>
                   <rdg wit="#R">des</rdg>
                </app> li
-               <app xml:id="l-38_3" type="lexsem:weak">
+               <app xml:id="l-38_3" type="semlex:minor">
                   <rdg wit="#B #P1 #R">naure</rdg>
-                  <rdg wit="#W" cert="low" cause="paleographic">navre</rdg>
+                  <rdg wit="#W" cert="low" cause="paleo">navre</rdg>
                </app> vont lor plaies
-               <app xml:id="l-38_4" type="graphemic">
+               <app xml:id="l-38_4" type="graph">
                   <rdg wit="#B #R">lier</rdg>
                   <rdg wit="#P1 #W">loier</rdg>
                </app>
@@ -1344,25 +1343,25 @@
             W El palefroi monta qui n'a destrier:-->
             
             <l xml:id="l-39">
-               <app xml:id="l-39_1" type="lexsem:weak">
+               <app xml:id="l-39_1" type="semlex:minor">
                   <rdg wit="#B">es</rdg>
                   <rdg wit="#P1 #W">el</rdg>
                   <rdg wit="#R">an</rdg>
                </app> palefroi monta
-               <app xml:id="l-39_2" type="morphosyntactic">
+               <app xml:id="l-39_2" type="morsynt">
                   <rdg wit="#B #P1 #W">qui</rdg>
                   <rdg wit="#R">qu'il</rdg>
                </app>
-               <app xml:id="l-39_3" type="lexsem:weak">
+               <app xml:id="l-39_3" type="semlex:minor">
                   <rdg wit="#B #P1 #R">
-                     <app xml:id="l-39_4" type="graphemic">
+                     <app xml:id="l-39_4" type="graph">
                         <rdg wit="#B #R">n'out</rdg>
                         <rdg wit="#P1">n'ot</rdg>
                      </app>
                   </rdg>
                   <rdg wit="#W">n'a</rdg>
                </app>
-               <app xml:id="l-39_5" type="graphemic">
+               <app xml:id="l-39_5" type="graph">
                   <rdg wit="#B #R #W">destrier</rdg>
                   <rdg wit="#P1">destier</rdg>
                </app>
@@ -1374,28 +1373,28 @@
             R chascuns [sa…] con muiz pour esploitier-->
             
             <l xml:id="l-40">
-               <app xml:id="l-40_1" type="deletion">
+               <app xml:id="l-40_1" ><!--  type="deletion">-->
                   <rdg wit="#B #P1 #R">
-                     <app xml:id="l-40_2" type="lexsem:weak">
+                     <app xml:id="l-40_2" type="semlex:minor">
                         <rdg wit="#B #R">
-                           <app xml:id="l-40_3" type="graphemic">
+                           <app xml:id="l-40_3" type="graph">
                               <rdg wit="#B">chascun</rdg>
                               <rdg wit="#R">chascuns</rdg>
                            </app>
                         </rdg>
                         <rdg wit="#P1">chasques</rdg>
                      </app> s'arma
-                     <app xml:id="l-40_4" type="rewrite">
+                     <app xml:id="l-40_4" type="semlex:major">
                         <rdg wit="#B #R">
-                           <app xml:id="l-40_5" type="lexsem:weak">
+                           <app xml:id="l-40_5" type="semlex:minor">
                               <rdg wit="#B">qui</rdg>
                               <rdg wit="#R">con</rdg>
                            </app>
-                           <app xml:id="l-40_6" type="graphemic">
+                           <app xml:id="l-40_6" type="graph">
                               <rdg wit="#B">miuz</rdg>
                               <rdg wit="#R">muiz</rdg>
                            </app>
-                           <app xml:id="l-40_7" type="lexsem:weak">
+                           <app xml:id="l-40_7" type="semlex:minor">
                               <rdg wit="#B">poist</rdg>
                               <rdg wit="#R">pour</rdg>
                            </app> esploitier
@@ -1414,17 +1413,17 @@
             W Qui n'a espee, baston quiert ou levier;-->
             
             <l xml:id="l-41">
-               <app xml:id="l-41_1" type="morphosyntactic">
+               <app xml:id="l-41_1" type="morsynt">
                   <rdg wit="#B #P1 #W">qui</rdg>
                   <rdg wit="#R">qu'il</rdg>
                </app>
-               <app xml:id="l-41_2" type="lexsem:weak">
+               <app xml:id="l-41_2" type="semlex:minor">
                   <rdg wit="#B #R #W">n'a</rdg>
                   <rdg wit="#P1">n'ot</rdg>
                </app> espee
-               <app xml:id="l-41_3" type="rewrite">
+               <app xml:id="l-41_3" type="semlex:major">
                   <rdg wit="#B #R #W">baston
-                     <app xml:id="l-41_4" type="graphemic">
+                     <app xml:id="l-41_4" type="graph">
                         <rdg wit="#B #W">quiert</rdg>
                         <rdg wit="#R">quier</rdg>
                      </app> ou levier
@@ -1440,34 +1439,34 @@
             W Portent maçuës et grans cotials d'achier;-->
             
             <l xml:id="l-42">
-               <app xml:id="l-42_1" type="lexsem:strong">
+               <app xml:id="l-42_1" type="semlex:major">
                   <rdg wit="#B #R">pesant</rdg>
                   <rdg wit="#P1">ou grant</rdg>
                   <rdg wit="#W">portent</rdg>
                </app>
-               <app xml:id="l-42_2" type="graphemic">
+               <app xml:id="l-42_2" type="graph">
                   <rdg wit="#B">machue</rdg>
                   <rdg wit="#P1 #R">macue</rdg>
                   <rdg wit="#W">maçuës</rdg>
                </app>
-               <app xml:id="l-42_3" type="lexsem:weak">
+               <app xml:id="l-42_3" type="semlex:minor">
                   <rdg wit="#B #P1 #R">ou</rdg>
                   <rdg wit="#W">et</rdg>
                </app>
-               <app xml:id="l-42_4" type="graphemic">
+               <app xml:id="l-42_4" type="graph">
                   <rdg wit="#B #P1 #R">grant</rdg>
                   <rdg wit="#W">grans</rdg>
                </app>
-               <app xml:id="l-42_5" type="deletion">
+               <app xml:id="l-42_5" ><!--  type="deletion">-->
                   <rdg wit="#B"></rdg>
                   <rdg wit="#P1 #R #W">
-                     <app xml:id="l-42_6" type="morphological">
+                     <app xml:id="l-42_6" type="flex">
                         <rdg wit="#P1 #R">coutel</rdg>
                         <rdg wit="#W">cotials</rdg>
                      </app>
                   </rdg>
                </app>
-               <app xml:id="l-42_7" type="graphemic">
+               <app xml:id="l-42_7" type="graph">
                   <rdg wit="#B #P1 #R">d'acier</rdg>
                   <rdg wit="#W">d'achier</rdg>
                </app>
@@ -1480,26 +1479,26 @@
             M Ei(ke) (p)[-\-]ten g[-\-\-\-\-\-\-\-\-\-]-->
             
             <l xml:id="l-43">
-               <app xml:id="l-43_1" type="deletion">
+               <app xml:id="l-43_1" ><!--  type="deletion">-->
                   <rdg wit="#B"></rdg>
                   <rdg wit="#P1 #R #W">
-                     <app xml:id="l-43_2" type="rewrite">
+                     <app xml:id="l-43_2" type="semlex:major">
                         <rdg wit="#P1" xml:id="l-43_P1">et mainte perche et firent</rdg>
                         <rdg wit="#R #W #M">
-                           <app xml:id="l-43_3" type="graphemic" corresp="l-43_P1">
+                           <app xml:id="l-43_3" type="graph" corresp="l-43_P1">
                               <rdg wit="#R">par ches</rdg>
                               <rdg wit="#W">perces</rdg>
                            </app> de
                            <app xml:id="l-43_4" type="translation">
                               <rdg wit="#R #W">
-                                 <app xml:id="l-43_5" type="graphemic">
+                                 <app xml:id="l-43_5" type="graph">
                                     <rdg wit="#R">chaigne</rdg>
                                     <rdg wit="#W">caisne</rdg>
                                  </app> 
                               </rdg>
                               <rdg wit="#M">Ei(ke)</rdg>
                            </app>
-                           <app xml:id="l-43_6" type="graphemic">
+                           <app xml:id="l-43_6" type="graph">
                               <rdg wit="#R">corrurent agusier</rdg>
                               <rdg wit="#W">corurent aguissier</rdg>
                            </app>
@@ -1516,26 +1515,26 @@
             W Colpent et fendent toalles et doblier-->
             
             <l xml:id="l-44">
-               <app xml:id="l-44_1" type="rewrite">
+               <app xml:id="l-44_1" type="semlex:major">
                   <rdg wit="#B" corresp="l-43_P1" xml:id="l-44_B">perches de coupent</rdg>
                   <rdg wit="#P1">et si de piecent</rdg>
                   <rdg wit="#R #W">
-                     <app xml:id="l-44_2" type="graphemic" corresp="l-44_B">
+                     <app xml:id="l-44_2" type="graph" corresp="l-44_B">
                         <rdg wit="#R">coupent</rdg>
                         <rdg wit="#W">colpent</rdg>
                      </app> et
-                     <app xml:id="l-44_3" type="graphemic">
+                     <app xml:id="l-44_3" type="graph">
                         <rdg wit="#R">fandent</rdg>
                         <rdg wit="#W">fendent</rdg>
                      </app>
                   </rdg>
                </app>
-               <app xml:id="l-44_4" type="rewrite">
+               <app xml:id="l-44_4" type="semlex:major">
                   <rdg wit="#B"> et tendent isier</rdg>
                   <rdg wit="#P1 #R #W #M">
                      <app xml:id="l-44_5" type="translation">
                         <rdg wit="#P1 #R #W">
-                           <app xml:id="l-44_6" type="graphemic">
+                           <app xml:id="l-44_6" type="graph">
                               <rdg wit="#P1">tovalies</rdg>
                               <rdg wit="#R">tovailles</rdg>
                               <rdg wit="#W">toalles</rdg>
@@ -1545,7 +1544,7 @@
                      </app> et
                   </rdg>
                </app>
-               <app xml:id="l-44_7" type="graphemic">
+               <app xml:id="l-44_7" type="graph">
                   <rdg wit="#B #W">doblier</rdg>
                   <rdg wit="#P1">doubliers</rdg>
                   <rdg wit="#R">doublier</rdg>
@@ -1559,11 +1558,11 @@
             W Cofanons font por paiens esmaier.-->
             
             <l xml:id="l-45">
-               <app xml:id="l-45_1" type="graphemic">
+               <app xml:id="l-45_1" type="graph">
                   <rdg wit="#B">goffanon</rdg>
                   <rdg wit="#P1 #R #W">confanons</rdg>
                </app> font por
-               <app xml:id="l-45_2" type="graphemic">
+               <app xml:id="l-45_2" type="graph">
                   <rdg wit="#B">paien</rdg>
                   <rdg wit="#P1 #R #W">paiens</rdg>
                </app> esmaier
@@ -1576,27 +1575,27 @@
             W En Rollandin n'en ot que aïrier.-->
             
             <l xml:id="l-46">
-               <app xml:id="l-46_1" type="graphemic">
+               <app xml:id="l-46_1" type="graph">
                   <rdg wit="#B #P1 #W">en</rdg>
                   <rdg wit="#R">an</rdg>
                </app>
-               <app xml:id="l-46_2" type="graphemic">
+               <app xml:id="l-46_2" type="graph">
                   <rdg wit="#B #P1 #W">rollandin</rdg>
                   <rdg wit="#R">rolandin</rdg>
                </app> ne
-               <app xml:id="l-46_3" type="rewrite">
+               <app xml:id="l-46_3" type="semlex:major">
                   <rdg wit="#B">fu</rdg>
                   <rdg wit="#P1 #R #W">
-                     <app xml:id="l-46_4" type="morphosyntactic">
+                     <app xml:id="l-46_4" type="morsynt">
                         <rdg wit="#P1 #R">
-                           <app xml:id="l-46_5" type="graphemic">
+                           <app xml:id="l-46_5" type="graph">
                               <rdg wit="#P1">n'ot</rdg>
                               <rdg wit="R">ne out</rdg>
                            </app>
                         </rdg>
                         <rdg wit="#W">n'en ot</rdg>
                      </app> que
-                     <app xml:id="l-46_6" type="lexsem:strong">
+                     <app xml:id="l-46_6" type="semlex:major">
                         <rdg wit="#P1">a trier</rdg>
                         <rdg wit="#W">aïrier</rdg>
                         <rdg wit="#R">cortocier</rdg>
@@ -1612,13 +1611,13 @@
             W 4965 Haton apele, Guion et Berengier.-->
             
             <l xml:id="l-47">
-               <app xml:id="l-47_1" type="morphosyntactic">
+               <app xml:id="l-47_1" type="morsynt">
                   <rdg wit="#B #R #W">haton apele</rdg>
                   <rdg wit="#P1">il apela haton</rdg>
                </app>
-               <app xml:id="l-47_2" type="deletion">
+               <app xml:id="l-47_2" ><!--  type="deletion">-->
                   <rdg wit="#B #R #W">
-                     <app xml:id="l-47_3" type="graphemic">
+                     <app xml:id="l-47_3" type="graph">
                         <rdg wit="#B">G</rdg>
                         <rdg wit="#R">givon</rdg>
                         <rdg wit="#W">Guion</rdg>
@@ -1626,7 +1625,7 @@
                   </rdg>
                   <rdg wit="#P1"></rdg>
                </app>et
-               <app xml:id="l-47_4" type="graphemic">
+               <app xml:id="l-47_4" type="graph">
                   <rdg wit="#B #W">Berengier</rdg>   
                   <rdg wit="#P1">barengier</rdg>
                   <rdg wit="#R">baraingier</rdg>
@@ -1660,17 +1659,17 @@
                W Or faites pais, por Deu le creator.-->
                
             <l xml:id="l-48">or
-               <app xml:id="l-48_1" type="graphemic">
+               <app xml:id="l-48_1" type="graph">
                   <rdg wit="#B">fetes pes</rdg>
                   <rdg wit="#P1 #R #W">faites pais</rdg>
                </app>
-               <app xml:id="l-48_2" type="rewrite">
+               <app xml:id="l-48_2" type="semlex:major">
                   <rdg wit="#B #R">
-                     <app xml:id="l-48_3" type="graphemic">
+                     <app xml:id="l-48_3" type="graph">
                         <rdg wit="#B">seignor</rdg>
                         <rdg wit="#R">soignor</rdg>
                      </app> por
-                     <app xml:id="l-48_4" type="graphemic">
+                     <app xml:id="l-48_4" type="graph">
                         <rdg wit="#B">dieu</rdg>
                         <rdg wit="#R">deu</rdg>
                      </app> amor
@@ -1687,23 +1686,23 @@
                W De dant Girart dirai, le pogneor,-->
                
             <l xml:id="l-49">
-               <app xml:id="l-49_1" type="graphemic">
+               <app xml:id="l-49_1" type="graph">
                   <rdg wit="#B #R">dedan</rdg>
                   <rdg wit="#P1 #W">dedant</rdg>
                </app>
-               <app xml:id="l-49_2" type="graphemic">
+               <app xml:id="l-49_2" type="graph">
                   <rdg wit="#B #R #W">Girart</rdg>
                   <rdg wit="#P1">Girant</rdg>
                </app>
-               <app xml:id="l-49_3" type="morphosyntactic">
+               <app xml:id="l-49_3" type="morsynt">
                   <rdg wit="#B #P1 #W">dirai</rdg>
                   <rdg wit="#R">dira</rdg>
                </app>
-               <app xml:id="l-49_4" type="graphemic">
+               <app xml:id="l-49_4" type="graph">
                   <rdg wit="#B #P1 #W">le</rdg>
                   <rdg wit="#R">lou</rdg>
                </app>
-               <app xml:id="l-49_5" type="graphemic">
+               <app xml:id="l-49_5" type="graph">
                   <rdg wit="#B">poignoior</rdg>
                   <rdg wit="#P1">poigneor</rdg>
                   <rdg wit="#R">poignaor</rdg>
@@ -1718,23 +1717,23 @@
                W Celui d'Eufrate, le bon tornoieor;-->
                
             <l xml:id="l-50">
-               <app xml:id="l-50_1" type="graphemic">
+               <app xml:id="l-50_1" type="graph">
                   <rdg wit="#B #P1 #W">celui</rdg>
                   <rdg wit="#R">celu</rdg>
                </app>
-               <app xml:id="l-50_2" type="graphemic">
+               <app xml:id="l-50_2" type="graph">
                   <rdg wit="#B">du Frate</rdg>
                   <rdg wit="#P1">do fraite</rdg>
                   <rdg wit="#R">dou fraite</rdg>
                   <rdg wit="#W">d'Eufrate</rdg>
                </app>
-               <app xml:id="l-50_3" type="graphemic">
+               <app xml:id="l-50_3" type="graph">
                   <rdg wit="#B #P1 #W">le</rdg>
                   <rdg wit="#R">lou</rdg>
                </app>
-               <app xml:id="l-50_4" type="lexsem:strong">
+               <app xml:id="l-50_4" type="semlex:major">
                   <rdg wit="#B #R #W"> bon
-                     <app xml:id="l-50_5" type="graphemic">
+                     <app xml:id="l-50_5" type="graph">
                         <rdg wit="#B">tornoior</rdg>
                         <rdg wit="#R #W">tornoieor</rdg>
                      </app>
@@ -1750,23 +1749,23 @@
                W N'asambla mie as jens l'empereor;-->
                
             <l xml:id="l-51">
-               <app xml:id="l-51_1" type="graphemic">
+               <app xml:id="l-51_1" type="graph">
                   <rdg wit="#B">n'asembla</rdg>
                   <rdg wit="#P1">n'asenbla</rdg>
                   <rdg wit="#R">ne sambla</rdg>
                   <rdg wit="#W">n'asambla</rdg>
                </app> mie
-               <app xml:id="l-51_2" type="graphemic">
+               <app xml:id="l-51_2" type="graph">
                   <rdg wit="#B #P1 #W">as</rdg>
                   <rdg wit="#R">es</rdg>
                </app>
-               <app xml:id="l-51_3" type="graphemic">
+               <app xml:id="l-51_3" type="graph">
                   <rdg wit="#B">gens</rdg>
                   <rdg wit="#P1">grenz</rdg>
                   <rdg wit="#R">genz</rdg>
                   <rdg wit="#W">jenz</rdg>
                </app>
-               <app xml:id="l-51_4" type="graphemic">
+               <app xml:id="l-51_4" type="graph">
                   <rdg wit="#B #P1 #W">l'empereor</rdg>
                   <rdg wit="#R">lampeor</rdg>
                </app>
@@ -1779,9 +1778,9 @@
                W 4995 Mais ou Aumons fait tenir s'orieflor-->
                
             <l xml:id="l-52">
-               <app xml:id="l-52_1" type="deletion">
+               <app xml:id="l-52_1" ><!--  type="deletion">-->
                   <rdg wit="#B #R #W">
-                     <app xml:id="l-52_2" type="graphemic">
+                     <app xml:id="l-52_2" type="graph">
                         <rdg wit="#B">mes</rdg>
                         <rdg wit="#R">mas</rdg>
                         <rdg wit="#W">mais</rdg>
@@ -1789,17 +1788,17 @@
                   </rdg>
                   <rdg wit="#P1"></rdg>
                </app>
-               <app xml:id="l-52_3" type="insertion">
+               <app xml:id="l-52_3"><!-- type="insertion">-->
                   <rdg wit="#B #W"></rdg>
                   <rdg wit="#P1 #R">l'a</rdg>
                </app>ou
-               <app xml:id="l-52_4" type="graphemic">
+               <app xml:id="l-52_4" type="graph">
                   <rdg wit="#B">Hiamont</rdg>
                   <rdg wit="#P1">Eaumont</rdg>
                   <rdg wit="#R">E.</rdg>
                   <rdg wit="#W">Aumons</rdg>
                </app>
-               <app xml:id="l-52_5" type="lexsem:weak">
+               <app xml:id="l-52_5" type="semlex:minor">
                   <rdg wit="#B #P1 #R">
                      <app xml:id="l-52_6">
                         <rdg wit="#B #P1">fist</rdg>
@@ -1808,7 +1807,7 @@
                   </rdg>
                   <rdg wit="#W">fait</rdg>
                </app>tenir
-               <app xml:id="l-52_7" type="graphemic">
+               <app xml:id="l-52_7" type="graph">
                   <rdg wit="#B #P1 #R">s'oriflor</rdg>
                   <rdg wit="#W">s'orieflor</rdg>
                </app>
@@ -1821,19 +1820,19 @@
                W La vint Girars et tot si fereor;-->
                
             <l xml:id="l-53">la
-               <app xml:id="l-53_1" type="rewrite">
+               <app xml:id="l-53_1" type="semlex:major">
                   <rdg wit="#B #R #W"> vint
-                     <app xml:id="l-53_2" type="graphemic">
+                     <app xml:id="l-53_2" type="graph">
                         <rdg wit="#B #R">Girart</rdg>
                         <rdg wit="#W">Girars</rdg>
                      </app>
-                     <app xml:id="l-53_3" type="rewrite">
+                     <app xml:id="l-53_3" type="semlex:major">
                         <rdg wit="#B #R">
-                           <app xml:id="l-53_4" type="graphemic">
+                           <app xml:id="l-53_4" type="graph">
                               <rdg wit="#B">o</rdg>
                               <rdg wit="#R">ou</rdg>
                            </app> lui maint
-                           <app xml:id="l-53_5" type="graphemic">
+                           <app xml:id="l-53_5" type="graph">
                               <rdg wit="#B">poignoior</rdg>
                               <rdg wit="#R">poignaor</rdg>
                            </app>
@@ -1852,21 +1851,21 @@
                W Cinqante mile furent tot d'un ator;-->
             
             <l xml:id="l-54">
-               <app xml:id="l-54_1" type="rewrite">
+               <app xml:id="l-54_1" type="semlex:major">
                   <rdg wit="#B #W" corresp="l-53_P1">
-                     <app xml:id="l-54_2" type="lexsem:strong">
+                     <app xml:id="l-54_2" type="semlex:major">
                         <rdg wit="#B">cinq</rdg>
                         <rdg wit="#W">cinquante</rdg>
                      </app>
-                     <app xml:id="l-54_3" type="graphemic">
+                     <app xml:id="l-54_3" type="graph">
                         <rdg wit="#B">mil</rdg>
                         <rdg wit="#W">mile</rdg>
                      </app>
-                     <app xml:id="l-54_4" type="morphosyntactic">
+                     <app xml:id="l-54_4" type="morsynt">
                         <rdg wit="#B">estoient</rdg>
                         <rdg wit="#W" corresp="l-53_P1">furent</rdg>
                      </app>
-                     <app xml:id="l-54_5" type="lexsem:weak">
+                     <app xml:id="l-54_5" type="semlex:minor">
                         <rdg wit="#B">ensemble</rdg>
                         <rdg wit="#W">tot</rdg>
                      </app> d'un ator
@@ -1883,30 +1882,30 @@
                W Cent mile i sont de la jent paienor.-->
             
             <l xml:id="l-55">
-               <app xml:id="l-55_1" type="rewrite">
+               <app xml:id="l-55_1" type="semlex:major">
                   <rdg wit="#B #R #W" corresp="l-54_P1">
-                     <app xml:id="l-55_2" type="lexsem:strong">
+                     <app xml:id="l-55_2" type="semlex:major">
                         <rdg wit="#B">dix</rdg>
                         <rdg wit="#R #W" corresp="l-54_P1">cent</rdg>
                      </app>
-                     <app xml:id="l-55_3" type="graphemic">
+                     <app xml:id="l-55_3" type="graph">
                         <rdg wit="#B">mil</rdg>
                         <rdg wit="#R #W">mile</rdg>
                      </app>
-                     <app xml:id="l-55_4" type="insertion">
+                     <app xml:id="l-55_4"><!-- type="insertion">-->
                         <rdg wit="#B #R"></rdg>
                         <rdg wit="#W">i</rdg>
                      </app>
-                     <app xml:id="l-55_5" type="morphosyntactic">
+                     <app xml:id="l-55_5" type="morsynt">
                         <rdg wit="#B">estoient</rdg>
                         <rdg wit="#R">furent</rdg>
                         <rdg wit="#W">sont</rdg>
                      </app> de la
-                     <app xml:id="l-55_6" type="graphemic">
+                     <app xml:id="l-55_6" type="graph">
                         <rdg wit="#B #R" corresp="l-54_P1">gent</rdg>
                         <rdg wit="#W">jent</rdg>
                      </app>
-                     <app xml:id="l-55_7" type="graphemic">
+                     <app xml:id="l-55_7" type="graph">
                         <rdg wit="#B #W" corresp="l-54_P1">paienor</rdg>
                         <rdg wit="#R">paenor</rdg>
                      </app>
@@ -1922,27 +1921,27 @@
                W Li dus Girars les asalli cel jor.-->
                
             <l xml:id="l-56">
-               <app xml:id="l-56_1" type="rewrite">
+               <app xml:id="l-56_1" type="semlex:major">
                   <rdg wit="#B #R #W" corresp="l-55_P1"> li dus
-                     <app xml:id="l-56_2" type="graphemic">
+                     <app xml:id="l-56_2" type="graph">
                         <rdg wit="#B #R">Girart</rdg>
                         <rdg wit="#W">Girars</rdg>
                      </app> les
-                     <app xml:id="l-56_3" type="graphemic">
+                     <app xml:id="l-56_3" type="graph">
                         <rdg wit="#B">assalli</rdg>
                         <rdg wit="#R" corresp="l-55_P1">assailli</rdg>
                         <rdg wit="#W">asalli</rdg>
                      </app>
-                     <app xml:id="l-56_4" type="lexsem:weak">
+                     <app xml:id="l-56_4" type="semlex:minor">
                         <rdg wit="#B #R">
-                           <app xml:id="l-56_5" type="graphemic">
+                           <app xml:id="l-56_5" type="graph">
                               <rdg wit="#B">le</rdg>
                               <rdg wit="#R">lou</rdg>
                            </app>
                         </rdg>
                         <rdg wit="#W" corresp="l-55_P1">cel</rdg>
                      </app>
-                     <app xml:id="l-56_6" type="graphemic">
+                     <app xml:id="l-56_6" type="graph">
                         <rdg wit="#B #R">ior</rdg>
                         <rdg wit="#W" corresp="l-55_P1">jor</rdg>
                      </app>
@@ -1958,32 +1957,32 @@
                W 5000 Dex le maintiegne, li pere creator.-->
             
             <l xml:id="l-57">
-               <app xml:id="l-57_1" type="deletion">
+               <app xml:id="l-57_1" ><!--  type="deletion">-->
                   <rdg wit="#B #R #W">
-                     <app xml:id="l-57_2" type="lexsem:strong">
+                     <app xml:id="l-57_2" type="semlex:major">
                         <rdg wit="#B #W">
-                           <app xml:id="l-57_3" type="graphemic">
+                           <app xml:id="l-57_3" type="graph">
                               <rdg wit="#B">diex</rdg>
                               <rdg wit="#W">dex</rdg>
                            </app>
                         </rdg>
                         <rdg wit="#R">de</rdg>
                      </app>
-                     <app xml:id="l-57_4" type="graphemic">
+                     <app xml:id="l-57_4" type="graph">
                         <rdg wit="#B #W">le</rdg>
                         <rdg wit="#R">lou</rdg>
                      </app>
-                     <app xml:id="l-57_5" type="graphemic">
+                     <app xml:id="l-57_5" type="graph">
                         <rdg wit="#B">maintiengne</rdg>
                         <rdg wit="#R">mainteigne</rdg>
                         <rdg wit="#W">maintiegne</rdg>
                      </app>
-                     <app xml:id="l-57_6" type="graphemic">
+                     <app xml:id="l-57_6" type="graph">
                         <rdg wit="#B">le</rdg>
                         <rdg wit="#R">lou</rdg>
                         <rdg wit="#W">li</rdg>
                      </app> pere
-                     <app xml:id="l-57_7" type="graphemic">
+                     <app xml:id="l-57_7" type="graph">
                         <rdg wit="#B">criator</rdg>
                         <rdg wit="#R #W" corresp="l-56_P1">creator</rdg>
                      </app>
@@ -1996,14 +1995,14 @@
                <!--W Huimais orés del jentil pogneor-->
            
            <l xml:id="l-58">
-              <app xml:id="l-58_1" type="deletion">
+              <app xml:id="l-58_1" ><!--  type="deletion">-->
                  <rdg wit="#B #R"></rdg>
                  <rdg wit="#P1 #W"> huimais
-                    <app xml:id="l-58_2" type="graphemic">
+                    <app xml:id="l-58_2" type="graph">
                        <rdg wit="#P1">orres</rdg>
                        <rdg wit="#R">orés</rdg>
                     </app> del
-                    <app xml:id="l-58_3" type="graphemic">
+                    <app xml:id="l-58_3" type="graph">
                        <rdg wit="#P1">gentil poigneor</rdg>
                        <rdg wit="#W">jentil pogneor</rdg>
                     </app>
@@ -2019,15 +2018,15 @@
                W Qui l'estandart conquist par sa valor.-->
 
            <l xml:id="l-59">
-              <app xml:id="l-59_1" type="lexsem:weak">
+              <app xml:id="l-59_1" type="semlex:minor">
                  <rdg wit="#B">que</rdg>
                  <rdg wit="#P1 #R #W">qui</rdg>
               </app>
-              <app xml:id="l-59_2" type="graphemic">
+              <app xml:id="l-59_2" type="graph">
                  <rdg wit="#B #R #W">l'estandart</rdg>
                  <rdg wit="#P1">l'estendart</rdg>
               </app> conquist par sa
-              <app xml:id="l-59_3" type="lexsem:strong">
+              <app xml:id="l-59_3" type="semlex:major">
                  <rdg wit="#B #P1 #W">valor</rdg>
                  <rdg wit="#R">vigor</rdg>
               </app>
@@ -2061,23 +2060,23 @@
                W Se mes voisins movoit vers moi tençon,-->
            
            <l xml:id="l-60">
-              <app xml:id="l-60_1" type="rewrite">
+              <app xml:id="l-60_1" type="semlex:major">
                  <rdg wit="#B #R">s'un mien</rdg>
                  <rdg wit="#P1 #W">se mes</rdg>
               </app>
-              <app xml:id="l-60_2" type="morphosyntactic">
+              <app xml:id="l-60_2" type="morsynt">
                  <rdg wit="#B">voisin</rdg>
                  <rdg wit="#P1 #R #W">voisins</rdg>
               </app>
-              <app xml:id="l-60_3" type="lexsem:strong">
+              <app xml:id="l-60_3" type="semlex:major">
                  <rdg wit="#B #R #W">movoit</rdg>
                  <rdg wit="#P1">meriast</rdg>
               </app> vers
-              <app xml:id="l-60_4" type="deletion">
+              <app xml:id="l-60_4" ><!--  type="deletion">-->
                  <rdg wit="#B #P1 #W">moi</rdg>
                  <rdg wit="#R"></rdg>
               </app>
-              <app xml:id="l-60_5" type="graphemic">
+              <app xml:id="l-60_5" type="graph">
                  <rdg wit="#B #P1 #W">tencon</rdg>
                  <rdg wit="#R">tancon</rdg>
               </app>
@@ -2088,18 +2087,18 @@
                W Ardoit ma tere a fu et a carbon-->
             
             <l xml:id="l-61">
-               <app xml:id="l-61_1" type="deletion">
+               <app xml:id="l-61_1" ><!--  type="deletion">-->
                   <rdg wit="#B #R"></rdg>
                   <rdg wit="#P1 #W"> ardoit
-                     <app xml:id="l-61_2" type="lexsem:strong">
+                     <app xml:id="l-61_2" type="semlex:major">
                         <rdg wit="#P1">maitre</rdg>
                         <rdg wit="#W">ma tere</rdg>
                      </app>
-                     <app xml:id="l-61_3" type="graphemic">
+                     <app xml:id="l-61_3" type="graph">
                         <rdg wit="#P1">en feu</rdg>
                         <rdg wit="#W">a fu</rdg>
                      </app> et
-                     <app xml:id="l-61_4" type="graphemic">
+                     <app xml:id="l-61_4" type="graph">
                         <rdg wit="#P1">en charbon</rdg>
                         <rdg wit="#W">a carbon</rdg>
                      </app>
@@ -2111,10 +2110,10 @@
                W Et je la soie entor et environ,-->
             
             <l xml:id="l-62">
-               <app xml:id="l-62_1" type="deletion">
+               <app xml:id="l-62_1" ><!--  type="deletion">-->
                   <rdg wit="#B #R"></rdg>
                   <rdg wit="#P1 #W"> et je la
-                     <app xml:id="l-62_2" type="graphemic">
+                     <app xml:id="l-62_2" type="graph">
                         <rdg wit="#P1">soe entar</rdg>
                         <rdg wit="#W">soie entor</rdg>
                      </app> et environ                     
@@ -2126,14 +2125,14 @@
                W 5015 S'il me toloit o castel o dognon,-->
             
             <l xml:id="l-63">
-               <app xml:id="l-63_1" type="deletion">
+               <app xml:id="l-63_1" ><!--  type="deletion">-->
                   <rdg wit="#B #R"></rdg>
                   <rdg wit="#P1 #W">s'il me
-                     <app xml:id="l-63_2" type="lexsem:weak">
+                     <app xml:id="l-63_2" type="semlex:minor">
                         <rdg wit="#P1">raloit</rdg>
                         <rdg wit="#W">toloit</rdg>
                      </app>
-                     <app xml:id="l-63_3" type="graphemic">
+                     <app xml:id="l-63_3" type="graph">
                         <rdg wit="#P1">ou chastel ou donjon</rdg>
                         <rdg wit="#W">o castel o dognon</rdg>
                      </app>
@@ -2148,13 +2147,13 @@
                W Tant aloit l'uevre que nos racordïon,-->
             
             <l xml:id="l-64">tant aloit
-               <app xml:id="l-64_1" type="graphemic">
+               <app xml:id="l-64_1" type="graph">
                   <rdg wit="#B">l'eure</rdg>
                   <rdg wit="#P1 #R #W">l'ueure</rdg>
                </app> que nos
-               <app xml:id="l-64_2" type="lexsem:weak">
+               <app xml:id="l-64_2" type="semlex:minor">
                   <rdg wit="#B #P1 #W">
-                     <app xml:id="l-64_3" type="graphemic">
+                     <app xml:id="l-64_3" type="graph">
                         <rdg wit="#B #W">racordion</rdg>
                         <rdg wit="#P1">racordoions</rdg>
                      </app>
@@ -2170,26 +2169,26 @@
                W Ou jel metoie ou il moi en prisson;-->
             
             <l xml:id="l-65">
-               <app xml:id="l-65_1" type="lexsem:weak">
+               <app xml:id="l-65_1" type="semlex:minor">
                   <rdg wit="#B #W">ou</rdg>
                   <rdg wit="#P1">de</rdg>
                   <rdg wit="#R">qu</rdg>
                </app>   
-               <app xml:id="l-65_2" type="graphemic">
+               <app xml:id="l-65_2" type="graph">
                   <rdg wit="#B">geu</rdg>
                   <rdg wit="#P1">guel</rdg>
                   <rdg wit="#R">iou</rdg>
                   <rdg wit="#W">jel</rdg>
                </app>
-               <app xml:id="l-65_3" type="rewrite">
+               <app xml:id="l-65_3" type="semlex:major">
                   <rdg wit="#B #R #W" xml:id="l-65_BRW">metoie</rdg>
                   <rdg wit="#P1">pernoie</rdg>
                </app>
-               <app xml:id="l-65_4" type="rewrite">
+               <app xml:id="l-65_4" type="semlex:major">
                   <rdg wit="#B #R #W">ou il moi</rdg>
                   <rdg wit="#P1" corresp="l-65_BRW">Gel metoie</rdg>
                </app>
-               <app xml:id="l-65_5" type="graphemic">
+               <app xml:id="l-65_5" type="graph">
                   <rdg wit="#B">em</rdg>
                   <rdg wit="#P1 #W">en</rdg>
                   <rdg wit="#R">an</rdg>
@@ -2203,24 +2202,24 @@
                W S'il me caçoit a coite d'esperon,-->
             
             <l xml:id="l-66">
-               <app xml:id="l-66_1" type="morphosyntactic">
+               <app xml:id="l-66_1" type="morsynt">
                   <rdg wit="#B">si</rdg>
                   <rdg wit="#P1 #R #W">s'il</rdg>
                </app>
-               <app xml:id="l-66_2" type="graphemic">
+               <app xml:id="l-66_2" type="graph">
                   <rdg wit="#B">m'</rdg>
                   <rdg wit="#P1 #R #W">me</rdg>
                </app>
-               <app xml:id="l-66_3" type="lexsem:weak">
+               <app xml:id="l-66_3" type="semlex:minor">
                   <rdg wit="#B">achacoit</rdg>
                   <rdg wit="#P1 #R #W">
-                     <app xml:id="l-66_4" type="graphemic">
+                     <app xml:id="l-66_4" type="graph">
                         <rdg wit="#P1 #R">chacoit</rdg>
                         <rdg wit="#W">caçoit</rdg>
                      </app>
                   </rdg>
                </app> a
-               <app xml:id="l-66_5" type="lexsem:strong">
+               <app xml:id="l-66_5" type="semlex:major">
                   <rdg wit="#B #P1 #W">coite</rdg>
                   <rdg wit="#R">quotte</rdg>
                </app> d'esperon
@@ -2236,7 +2235,7 @@
             <l xml:id="l-67">
                <app xml:id="l-67_1" type="translation">
                   <rdg wit="#B #P1 #R #W">
-                     <app xml:id="l-67_2" type="graphemic">
+                     <app xml:id="l-67_2" type="graph">
                         <rdg wit="#B">ge</rdg>
                         <rdg wit="#P1 #R">je</rdg>
                         <rdg wit="#W">jo</rdg>
@@ -2244,12 +2243,12 @@
                   </rdg>
                   <rdg wit="#M">Ende ic soude gesont wederkeren</rdg>
                </app> la nuit
-               <app xml:id="l-67_3" type="graphemic">
+               <app xml:id="l-67_3" type="graph">
                   <rdg wit="#B #W">a</rdg>
                   <rdg wit="#P1">en</rdg>
                   <rdg wit="#R">an</rdg>
                </app> ma
-               <app xml:id="l-67_4" type="graphemic">
+               <app xml:id="l-67_4" type="graph">
                   <rdg wit="#B">meson</rdg>
                   <rdg wit="#P1 #R">maison</rdg>
                   <rdg wit="#W">maizon</rdg>
@@ -2266,7 +2265,7 @@
             <l xml:id="l-68">
                <app xml:id="l-68_1" type="translation">
                   <rdg wit="#B #P1 #R #W">
-                     <app xml:id="l-68_2" type="graphemic">
+                     <app xml:id="l-68_2" type="graph">
                         <rdg wit="#B">mes</rdg>
                         <rdg wit="#P1 #W">mais</rdg>
                         <rdg wit="#R">mas</rdg>
@@ -2274,7 +2273,7 @@
                   </rdg>
                   <rdg wit="#M">Mar</rdg>
                </app>
-               <app xml:id="l-68_3" type="lexsem:weak">
+               <app xml:id="l-68_3" type="semlex:minor">
                   <rdg wit="#B">ci</rdg>
                   <rdg wit="#P1 #W">cist</rdg>
                   <rdg wit="#R">cil</rdg>
@@ -2283,7 +2282,7 @@
                   <rdg wit="#B #P1 #R #W">paien ou nos nos</rdg>
                   <rdg wit="#M">ocht ons die heidine</rdg>
                </app>
-               <app xml:id="l-68_5" type="morphological" subtype="grammeme">
+               <app xml:id="l-68_5" type="flex" subtype="gramm">
                   <rdg wit="#B #R #W">conbaton</rdg>
                   <rdg wit="#P1">conbatons</rdg>
                </app>
@@ -2299,7 +2298,7 @@
             <l xml:id="l-69">se il nos
                <app xml:id="l-69_1" type="translation">
                   <rdg wit="#B #P1 #R #W">
-                     <app xml:id="l-69_2" type="graphemic">
+                     <app xml:id="l-69_2" type="graph">
                         <rdg wit="#B #P1 #R">chacent</rdg>
                         <rdg wit="#W">cacent</rdg>
                      </app>
@@ -2310,9 +2309,9 @@
                   <rdg wit="#B #P1 #R #W">dites ou nos</rdg>
                   <rdg wit="#M">Segt mi hoe mogewi</rdg>
                </app>
-               <app xml:id="l-69_4" type="morphological" subtype="grammeme">
+               <app xml:id="l-69_4" type="flex">
                   <rdg wit="#B #R #W">
-                     <app xml:id="l-69_5" type="graphemic">
+                     <app xml:id="l-69_5" type="graph">
                         <rdg wit="#B #W">fuiron</rdg>
                         <rdg wit="#R">furon</rdg>
                      </app>
@@ -2328,14 +2327,14 @@
                M Gi siet wel hoet met ons staet-->
             
             <l xml:id="l-70">
-               <app xml:id="l-70_1" type="deletion">
+               <app xml:id="l-70_1" ><!--  type="deletion">-->
                   <rdg wit="#B #R #W">nos
-                     <app xml:id="l-70_2" type="graphemic">
+                     <app xml:id="l-70_2" type="graph">
                         <rdg wit="#B">sommes</rdg>
                         <rdg wit="#R">sumes</rdg>
                         <rdg wit="#W">somes</rdg>
                      </app> pris quel
-                     <app xml:id="l-70_3" type="graphemic">
+                     <app xml:id="l-70_3" type="graph">
                         <rdg wit="#B #W">part</rdg>
                         <rdg wit="#R">par</rdg>
                      </app> que nos tornon
@@ -2352,9 +2351,9 @@
 -->
             
             <l xml:id="l-71">il n'i a plus
-               <app xml:id="l-71_1" type="rewrite">
+               <app xml:id="l-71_1" type="semlex:major">
                   <rdg wit="#B #R">
-                     <app xml:id="l-71_2" type="graphemic">
+                     <app xml:id="l-71_2" type="graph">
                         <rdg wit="#B">mes</rdg>
                         <rdg wit="#R">mas</rdg>
                      </app> or
@@ -2363,9 +2362,9 @@
                </app> nos
                <app xml:id="l-71_3" type="translation">
                   <rdg wit="#B #P1 #R #W">
-                     <app xml:id="l-71_4" type="morphological" subtype="grammeme">
+                     <app xml:id="l-71_4" type="flex">
                         <rdg wit="#B #R #W">
-                           <app xml:id="l-71_5" type="graphemic">
+                           <app xml:id="l-71_5" type="graph">
                               <rdg wit="#B #R">commandon</rdg>
                               <rdg wit="#W">comandon</rdg>
                            </app>
@@ -2386,15 +2385,15 @@
                M Onsen here van hemelrike-->
             
             <l xml:id="l-72">
-               <app xml:id="l-72_1" type="deletion">
+               <app xml:id="l-72_1" ><!--  type="deletion">-->
                   <rdg wit="#B #R #M">
                      <app xml:id="l-72_2" type="translation" subtype="non-literal">
                         <rdg wit="#B #R">a
-                           <app xml:id="l-72_3" type="graphemic">
+                           <app xml:id="l-72_3" type="graph">
                               <rdg wit="#B">ceu seignor</rdg>
                               <rdg wit="#R">ce soignor</rdg>
                            </app> cui
-                           <app xml:id="l-72_4" type="graphemic">
+                           <app xml:id="l-72_4" type="graph">
                               <rdg wit="#B">baptesme</rdg>
                               <rdg wit="#R">baptisme</rdg>
                            </app> tenon
@@ -2413,37 +2412,37 @@
                W Qui nos forma, qant nos nen estïon. »-->
             
             <l xml:id="l-73">
-               <app xml:id="l-73_1" type="lexsem:strong">
+               <app xml:id="l-73_1" type="semlex:major">
                   <rdg wit="#B #P1 #W">qui</rdg>
                   <rdg wit="#R">a</rdg>
                </app>
-               <app xml:id="l-73_2" type="deletion">
+               <app xml:id="l-73_2" ><!--  type="deletion">-->
                   <rdg wit="#B #P1 #R">toz</rdg>
                   <rdg wit="#W"></rdg>
                </app> nos
-               <app xml:id="l-73_3" type="lexsem:strong">
+               <app xml:id="l-73_3" type="semlex:major">
                   <rdg wit="#B #P1 #R">
-                     <app xml:id="l-73_4" type="graphemic">
+                     <app xml:id="l-73_4" type="graph">
                         <rdg wit="#B #P1">fist</rdg>
                         <rdg wit="#R">fit</rdg>
                      </app>
                   </rdg>
                   <rdg wit="#W">forma</rdg>
                </app>
-               <app xml:id="l-73_5" type="graphemic">
+               <app xml:id="l-73_5" type="graph">
                   <rdg wit="#B #P1 #R">quant</rdg>
                   <rdg wit="#W">qant</rdg>
                </app>
-               <app xml:id="l-73_6" type="rewrite">
+               <app xml:id="l-73_6" type="semlex:major">
                   <rdg wit="#B">encor</rdg>
                   <rdg wit="#P1 #W"> nos
-                     <app xml:id="l-73_7" type="lexsem:weak">
+                     <app xml:id="l-73_7" type="semlex:minor">
                         <rdg wit="#P1">pas</rdg>
                         <rdg wit="#W">ne</rdg>
                      </app>
                   </rdg>
                </app> n'
-               <app xml:id="l-73_8" type="lexsem:weak">
+               <app xml:id="l-73_8" type="semlex:minor">
                   <rdg wit="#B #R #W">estion</rdg>
                   <rdg wit="#P1">estorons</rdg>
                </app>
@@ -2454,9 +2453,9 @@
                R si voiremant con soffri passion-->
             
             <l xml:id="l-74">
-               <app xml:id="l-74_1" type="deletion">
+               <app xml:id="l-74_1" ><!--  type="deletion">-->
                   <rdg wit="#B #R">si
-                     <app xml:id="l-74_2" type="lexsem:weak">
+                     <app xml:id="l-74_2" type="semlex:minor">
                         <rdg wit="#B">vraiement</rdg>
                         <rdg wit="#R">voiremant</rdg>
                      </app> con soffri passion
@@ -2473,9 +2472,9 @@
                M Ende verlose vte derre noet-->
             
             <l xml:id="l-75">
-               <app xml:id="l-75_1" type="deletion">
+               <app xml:id="l-75_1" ><!--  type="deletion">-->
                   <rdg wit="#B #R">nos
-                     <app xml:id="l-75_2" type="lexsem:strong">
+                     <app xml:id="l-75_2" type="semlex:major">
                         <rdg wit="#B" cert="low" cause="paleographic">defen hui</rdg>
                         <rdg wit="#R">desfandil</rdg>
                      </app> 
@@ -2495,9 +2494,9 @@
                -->
             
             <l xml:id="l-76">
-               <app xml:id="l-76_1" type="deletion">
+               <app xml:id="l-76_1" ><!--  type="deletion">-->
                   <rdg wit="#B #R #W">a
-                     <app xml:id="l-76_2" type="morphosyntactic">
+                     <app xml:id="l-76_2" type="morsynt">
                         <rdg wit="#B #R">ice</rdg>
                         <rdg wit="#W">icest</rdg>
                      </app> mot que
@@ -2505,7 +2504,7 @@
                         <rdg wit="#B">ci nos vos</rdg>
                         <rdg wit="#R #W">nos si vos</rdg>
                      </app>
-                     <app xml:id="l-76_4" type="graphemic">
+                     <app xml:id="l-76_4" type="graph">
                         <rdg wit="#B #R">dison</rdg>
                         <rdg wit="#W">disson</rdg>
                      </app>
@@ -2530,13 +2529,13 @@
                M G(era)rt die hertoge vercoren M Nopede sin ors metten sporen-->
             
             <l xml:id="l-77">
-               <app xml:id="l-77_1" type="rewrite">
+               <app xml:id="l-77_1" type="semlex:major">
                   <rdg wit="#B #R #W">li
-                     <app xml:id="l-77_2" type="lexsem:strong">
+                     <app xml:id="l-77_2" type="semlex:major">
                         <rdg wit="#B #R #M">
                            <app xml:id="l-77_3" type="translation">
                               <rdg wit="#B #R">
-                                 <app xml:id="l-77_4" type="graphemic">
+                                 <app xml:id="l-77_4" type="graph">
                                     <rdg wit="#B">dus</rdg>
                                     <rdg wit="#R">dux</rdg>
                                  </app>
@@ -2546,24 +2545,24 @@
                         </rdg>
                         <rdg wit="#W">viels</rdg>
                      </app>
-                     <app xml:id="l-77_5" type="graphemic">
+                     <app xml:id="l-77_5" type="graph">
                         <rdg wit="#B #R">Girart</rdg>
                         <rdg wit="#W">Girars</rdg>
                      </app>
                   </rdg>
                   <rdg wit="#P1">ai cel mot</rdg>
                </app>
-               <app xml:id="l-77_6" type="insertion">
+               <app xml:id="l-77_6"><!-- type="insertion">-->
                   <rdg wit="#B #R">a</rdg>
                   <rdg wit="#P1 #W"></rdg>
                </app>
-               <app xml:id="l-77_7" type="graphemic">
+               <app xml:id="l-77_7" type="graph">
                   <rdg wit="#B">brochié</rdg>
                   <rdg wit="#P1">broche</rdg>
                   <rdg wit="#R">broichie</rdg>
                   <rdg wit="#W">broce</rdg>
                </app>
-               <app xml:id="l-77_8" type="lexsem:strong">
+               <app xml:id="l-77_8" type="semlex:major">
                   <rdg wit="#B #M">
                      <app xml:id="l-77_9" type="translation">
                         <rdg wit="#B">l'Aragon</rdg>
@@ -2584,29 +2583,29 @@
                -->
             
             <l xml:id="l-78">
-               <app xml:id="l-78_1" type="graphemic">
+               <app xml:id="l-78_1" type="graph">
                   <rdg wit="#B #W">brandist</rdg>
                   <rdg wit="#P1 #R">brandit</rdg>
                </app>
-               <app xml:id="l-78_2" type="lexsem:strong">
+               <app xml:id="l-78_2" type="semlex:major">
                   <rdg wit="#B">la lance</rdg>
                   <rdg wit="#P1">l'espie</rdg>
                   <rdg wit="#R #W">
-                     <app xml:id="l-78_3" type="graphemic">
+                     <app xml:id="l-78_3" type="graph">
                         <rdg wit="#R">hante</rdg>
                         <rdg wit="#W">hanste</rdg>
                      </app>
                   </rdg>
                </app>
-               <app xml:id="l-78_4" type="graphemic">
+               <app xml:id="l-78_4" type="graph">
                   <rdg wit="#B">destor</rdg>
                   <rdg wit="#P1 #R #W">destort</rdg>
                </app>
-               <app xml:id="l-78_5" type="graphemic">
+               <app xml:id="l-78_5" type="graph">
                   <rdg wit="#B #P1 #W">le</rdg>
                   <rdg wit="#R">lou</rdg>
                </app>
-               <app xml:id="l-78_6" type="graphemic">
+               <app xml:id="l-78_6" type="graph">
                   <rdg wit="#B">gonfanon</rdg>
                   <rdg wit="#P1 #R">confanon</rdg>
                   <rdg wit="#W">cofanon</rdg>
@@ -2621,21 +2620,21 @@
                -->
             
             <l xml:id="l-79">
-               <app xml:id="l-79_1" type="graphemic">
+               <app xml:id="l-79_1" type="graph">
                   <rdg wit="#B #R #W">fiert</rdg>
                   <rdg wit="#P1">fiers</rdg>
                </app>
-               <app xml:id="l-79_2" type="graphemic">
+               <app xml:id="l-79_2" type="graph">
                   <rdg wit="#B #W">un</rdg>
                   <rdg wit="#P1 #R">.i.</rdg>
                </app> paien qui
-               <app xml:id="l-79_3" type="graphemic">
+               <app xml:id="l-79_3" type="graph">
                   <rdg wit="#B">Maucabré</rdg>
                   <rdg wit="#P1">malcabre</rdg>
                   <rdg wit="#R">macabrez</rdg>
                   <rdg wit="#W">Macabrés</rdg>
                </app>
-               <app xml:id="l-79_4" type="graphemic">
+               <app xml:id="l-79_4" type="graph">
                   <rdg wit="#B #R">out</rdg>
                   <rdg wit="#P1 #W">ot</rdg>
                </app> non
@@ -2648,16 +2647,16 @@
                M So dat hi sine wapene brac-->
             
             <l xml:id="l-80">
-               <app xml:id="l-80_1" type="graphemic">
+               <app xml:id="l-80_1" type="graph">
                   <rdg wit="#B #P1 #R">l'escu</rdg>
                   <rdg wit="#W">l'escut</rdg>
                </app> li perce et
-               <app xml:id="l-80_2" type="graphemic">
+               <app xml:id="l-80_2" type="graph">
                   <rdg wit="#B #P1">l'auberc</rdg>
                   <rdg wit="#R">l'auber</rdg>
                   <rdg wit="#W">l'oberc</rdg>
                </app>
-               <app xml:id="l-80_3" type="graphemic">
+               <app xml:id="l-80_3" type="graph">
                   <rdg wit="#B #R">fremillon</rdg>
                   <rdg wit="#P1">fremeillon</rdg>
                   <rdg wit="#W">fremellon</rdg>
@@ -2672,18 +2671,18 @@
                M [-\-\-\-\-\-\-\-\-\-] buec stac-->
             
             <l xml:id="l-81">
-               <app xml:id="l-81_1" type="rewrite">
+               <app xml:id="l-81_1" type="semlex:major">
                   <rdg wit="#B #R #W">
-                     <app xml:id="l-81_2" type="rewrite">
+                     <app xml:id="l-81_2" type="semlex:major">
                         <rdg wit="#B #R">
-                           <app xml:id="l-81_3" type="graphemic">
+                           <app xml:id="l-81_3" type="graph">
                               <rdg wit="#B">en deus</rdg>
                               <rdg wit="#R">an .ii.</rdg>
                            </app>
                         </rdg>
                         <rdg wit="#W">qu'il</rdg>
                      </app> li
-                     <app xml:id="l-81_4" type="lexsem:weak">
+                     <app xml:id="l-81_4" type="semlex:minor">
                         <rdg wit="#B #R">part</rdg>
                         <rdg wit="#W #M">
                            <app xml:id="l-81_5" type="translation">
@@ -2692,15 +2691,15 @@
                            </app>
                         </rdg>
                      </app>
-                     <app xml:id="l-81_6" type="graphemic">
+                     <app xml:id="l-81_6" type="graph">
                         <rdg wit="#B #W">le</rdg>
                         <rdg wit="#R">lou</rdg>
                      </app> foie et
-                     <app xml:id="l-81_7" type="graphemic">
+                     <app xml:id="l-81_7" type="graph">
                         <rdg wit="#B #W">le</rdg>
                         <rdg wit="#R">lou</rdg>
                      </app>
-                     <app xml:id="l-81_8" type="graphemic">
+                     <app xml:id="l-81_8" type="graph">
                         <rdg wit="#B">poumon</rdg>
                         <rdg wit="#R">pormon</rdg>
                         <rdg wit="#W">polmon</rdg>
@@ -2717,21 +2716,21 @@
                W Entre paiens l'abat mort de l'arçon.-->
             
             <l xml:id="l-82">
-               <app xml:id="l-82_1" type="graphemic">
+               <app xml:id="l-82_1" type="graph">
                   <rdg wit="#B #P1 #W">entre</rdg>
                   <rdg wit="#R">antre</rdg>
                </app>
-               <app xml:id="l-82_2" type="graphemic">
+               <app xml:id="l-82_2" type="graph">
                   <rdg wit="#B">paien</rdg>
                   <rdg wit="#P1">.p.</rdg>
                   <rdg wit="#R #W">paiens</rdg>
                </app> l'abat mort
-               <app xml:id="l-82_3" type="lexsem:weak">
+               <app xml:id="l-82_3" type="semlex:minor">
                   <rdg wit="#B #W">de</rdg>
                   <rdg wit="#P1">el</rdg>
                   <rdg wit="#R">ou</rdg>
                </app>
-               <app xml:id="l-82_4" type="lexsem:strong">
+               <app xml:id="l-82_4" type="semlex:major">
                   <rdg wit="#B #W">l'arcon</rdg>
                   <rdg wit="#P1 #R">sablon</rdg>
                </app>
@@ -2746,7 +2745,7 @@
             <l xml:id="l-83">
                <app xml:id="l-83_1" type="lexsem">
                   <rdg wit="#B #R">
-                     <app xml:id="l-83_2" type="graphemic">
+                     <app xml:id="l-83_2" type="graph">
                         <rdg wit="#B">"Eufrate"</rdg>
                         <rdg wit="#R">l'oufraite</rdg>
                      </app>
@@ -2754,21 +2753,21 @@
                   <rdg wit="#P1">s'enseigne</rdg>
                   <rdg wit="#W"></rdg>
                </app>
-               <app xml:id="l-83_3" type="graphemic">
+               <app xml:id="l-83_3" type="graph">
                   <rdg wit="#B #R #W">crie</rdg>
                   <rdg wit="#P1">escrie</rdg>
                </app>
-               <app xml:id="l-83_4" type="order">
+               <app xml:id="l-83_4">
                   <rdg wit="#B #P1 #R"></rdg>
                   <rdg wit="#W">"Viene"</rdg>
                </app>
-               <app xml:id="l-83_5" type="rewrite">
+               <app xml:id="l-83_5" type="semlex:major">
                   <rdg wit="#B #R #W">or i</rdg>
                   <rdg wit="#P1">tuit</rdg>
                </app>
-               <app xml:id="l-83_6" type="lexsem:weak">
+               <app xml:id="l-83_6" type="semlex:minor">
                   <rdg wit="#B #R #W">
-                     <app xml:id="l-83_7" type="graphemic">
+                     <app xml:id="l-83_7" type="graph">
                         <rdg wit="#B #R">ferez</rdg>
                         <rdg wit="#W">feré</rdg>
                      </app>
@@ -2784,22 +2783,22 @@
                W Li drois est nostre: se Deu plaist, si vaintron.∞»-->
             
             <l xml:id="l-84">li
-               <app xml:id="l-84_1" type="graphemic">
+               <app xml:id="l-84_1" type="graph">
                   <rdg wit="#B #P1 #R">droiz</rdg>
                   <rdg wit="#W">drois</rdg>
                </app> est nostre se
-               <app xml:id="l-84_2" type="graphemic">
+               <app xml:id="l-84_2" type="graph">
                   <rdg wit="#B">diex</rdg>
                   <rdg wit="#P1 #R #W">deu</rdg>
                </app>
-               <app xml:id="l-84_3" type="graphemic">
+               <app xml:id="l-84_3" type="graph">
                   <rdg wit="#B">plest</rdg>
                   <rdg wit="#P1 #W">plaist</rdg>
                   <rdg wit="#R">plait</rdg>
                </app>
-               <app xml:id="l-84_4" type="lexsem:strong">
+               <app xml:id="l-84_4" type="semlex:major">
                   <rdg wit="#B #P1 #W"> si
-                     <app xml:id="l-84_5" type="graphemic">
+                     <app xml:id="l-84_5" type="graph">
                         <rdg wit="#B">veintron</rdg>
                         <rdg wit="#P1">vaintrons</rdg>
                         <rdg wit="#W">vaintron</rdg>
@@ -2819,7 +2818,7 @@
                W Dïent François: « Dex, soiés nos aidant.-->
             
             <l xml:id="l-85">Dïent François: « Dex,
-               <app xml:id="l-85_1" type="graphemic">
+               <app xml:id="l-85_1" type="graph">
                   <rdg wit="#B #R">soiez</rdg>
                   <rdg wit="#W">soié</rdg>
                </app> nos aidant
@@ -2831,27 +2830,27 @@
                W 5380 Qui cest rice home aroit en son comant-->
             
             <l xml:id="l-86">qui
-               <app xml:id="l-86_1" type="graphemic">
+               <app xml:id="l-86_1" type="graph">
                   <rdg wit="#B #W">cest</rdg>
                   <rdg wit="#R">ce</rdg>
                </app>
-               <app xml:id="l-86_2" type="graphemic">
+               <app xml:id="l-86_2" type="graph">
                   <rdg wit="#B #R">riche</rdg>
                   <rdg wit="#W">rice</rdg>
                </app>
-               <app xml:id="l-86_3" type="graphemic">
+               <app xml:id="l-86_3" type="graph">
                   <rdg wit="#B">homme</rdg>
                   <rdg wit="#R #W">home</rdg>
                </app>
-               <app xml:id="l-86_4" type="graphemic">
+               <app xml:id="l-86_4" type="graph">
                   <rdg wit="#B #R">auroit</rdg>
                   <rdg wit="#W">aroit</rdg>
                </app>
-               <app xml:id="l-86_5" type="graphemic">
+               <app xml:id="l-86_5" type="graph">
                   <rdg wit="#B #W">en</rdg>
                   <rdg wit="#R">an</rdg>
                </app> son
-               <app xml:id="l-86_6" type="graphemic">
+               <app xml:id="l-86_6" type="graph">
                   <rdg wit="#B #R">commant</rdg>
                   <rdg wit="#W">comant</rdg>
                </app>
@@ -2863,14 +2862,14 @@
                W Et a Karlon peüst faire presant-->
             
             <l xml:id="l-87">
-               <app xml:id="l-87_1" type="rewrite">
+               <app xml:id="l-87_1" type="semlex:major">
                   <rdg wit="#B">bien en</rdg>
                   <rdg wit="#R">et ni</rdg>
                   <rdg wit="#W">et a</rdg>
                </app>
-               <app xml:id="l-87_2" type="morphosyntactic">
+               <app xml:id="l-87_2" type="morsynt">
                   <rdg wit="#B #R">
-                     <app xml:id="l-87_3" type="graphemic">
+                     <app xml:id="l-87_3" type="graph">
                         <rdg wit="#B">poroit</rdg>
                         <rdg wit="#R">porroit</rdg>
                      </app>
@@ -2881,13 +2880,13 @@
                   <rdg wit="#B #R"></rdg>
                   <rdg wit="#W" corresp="l-87_order">peüst</rdg>
                </app>
-               <app xml:id="l-87_5" type="graphemic">
+               <app xml:id="l-87_5" type="graph">
                   <rdg wit="#B #R">fere</rdg>
                   <rdg wit="#W">faire</rdg>
                </app>
-               <app xml:id="l-87_6" type="lexsem:strong">
+               <app xml:id="l-87_6" type="semlex:major">
                   <rdg wit="#B #W">
-                     <app xml:id="l-87_7" type="graphemic">
+                     <app xml:id="l-87_7" type="graph">
                         <rdg wit="#B">present</rdg>
                         <rdg wit="#W">presant</rdg>
                      </app>
@@ -2901,25 +2900,25 @@
                W N'estroit mais eure que il n'en fust joiant.∞»-->
             
             <l xml:id="l-88">
-               <app xml:id="l-88_1" type="rewrite">
+               <app xml:id="l-88_1" type="semlex:major">
                   <rdg wit="#B #W">n'estroit
-                     <app xml:id="l-88_2" type="lexsem:strong">
+                     <app xml:id="l-88_2" type="semlex:major">
                         <rdg wit="#B">nul</rdg>
                         <rdg wit="#W" corresp="l-88_R">mais</rdg>
                      </app>
-                     <app xml:id="l-88_3" type="lexsem:weak">
+                     <app xml:id="l-88_3" type="semlex:minor">
                         <rdg wit="#B" corresp="l-88_R">ior</rdg>
                         <rdg wit="#W">eure</rdg>
                      </app> que
-                     <app xml:id="l-88_4" type="morphosyntactic">
+                     <app xml:id="l-88_4" type="morsynt">
                         <rdg wit="#B"></rdg>
                         <rdg wit="#W">il</rdg>
                      </app> n'en
-                     <app xml:id="l-88_5" type="morphosyntactic">
+                     <app xml:id="l-88_5" type="morsynt">
                         <rdg wit="#B">fussons</rdg>
                         <rdg wit="#W">fust</rdg>
                      </app>
-                     <app xml:id="l-88_6" type="lexsem:strong">
+                     <app xml:id="l-88_6" type="semlex:major">
                         <rdg wit="#B">avant</rdg>
                         <rdg wit="#W">joiant</rdg>
                      </app>
@@ -2933,11 +2932,11 @@
                R ai ce mot laissent lor parlemant-->
             
             <l xml:id="l-89">ai ce mot
-               <app xml:id="l-89_1" type="graphemic">
+               <app xml:id="l-89_1" type="graph">
                   <rdg wit="#B">leissent</rdg>
                   <rdg wit="#R">laissent</rdg>
                </app> lor
-               <app xml:id="l-89_2" type="graphemic">
+               <app xml:id="l-89_2" type="graph">
                   <rdg wit="#B">parlement</rdg>
                   <rdg wit="#R">parlemant</rdg>
                </app>
@@ -2950,22 +2949,22 @@
                -->
             
             <l xml:id="l-90">
-               <app xml:id="l-90_1" type="graphemic">
+               <app xml:id="l-90_1" type="graph">
                   <rdg wit="#B">Hiamont</rdg>
                   <rdg wit="#R">E.</rdg>
                   <rdg wit="#W">Aumon</rdg>
                </app>
-               <app xml:id="l-90_2" type="graphemic">
+               <app xml:id="l-90_2" type="graph">
                   <rdg wit="#B">assaillent</rdg>
                   <rdg wit="#R">essaillent</rdg>
                   <rdg wit="#W">asalent</rdg>
                </app> et
-               <app xml:id="l-90_3" type="graphemic">
+               <app xml:id="l-90_3" type="graph">
                   <rdg wit="#B">deriere</rdg>
                   <rdg wit="#R">derrier</rdg>
                   <rdg wit="#W">derriere</rdg>
                </app> et
-               <app xml:id="l-90_4" type="graphemic">
+               <app xml:id="l-90_4" type="graph">
                   <rdg wit="#B #W">devant</rdg>
                   <rdg wit="#R">davant</rdg>
                </app>
@@ -2976,21 +2975,21 @@
                W Et li paiens fu fors et sorpoant,-->
             
             <l xml:id="l-91">
-               <app xml:id="l-91_1" type="rewrite">
+               <app xml:id="l-91_1" type="semlex:major">
                   <rdg wit="#B #R">
-                     <app xml:id="l-91_2" type="graphemic">
+                     <app xml:id="l-91_2" type="graph">
                         <rdg wit="#B">mes</rdg>
                         <rdg wit="#R">mas</rdg>
                      </app> li
-                     <app xml:id="l-91_3" corresp="l-91_R" type="graphemic">
+                     <app xml:id="l-91_3" corresp="l-91_R" type="graph">
                         <rdg wit="#B">paien</rdg>
                         <rdg wit="#R">paiens</rdg>
                      </app>
-                     <app xml:id="l-91_4" type="lexsem:weak">
+                     <app xml:id="l-91_4" type="semlex:minor">
                         <rdg wit="#B">a</rdg>
                         <rdg wit="#R">et</rdg>
                      </app> moult
-                     <app xml:id="l-91_5" type="graphemic">
+                     <app xml:id="l-91_5" type="graph">
                         <rdg wit="#B">le cors</rdg>
                         <rdg wit="#R">lou cuer</rdg>
                      </app> puissant
@@ -3006,33 +3005,33 @@
                M Ene palm[-\-\-\-\-\-\-\-\-\-]-->
             
             <l xml:id="l-92">
-               <app xml:id="l-92_1" type="graphemic">
+               <app xml:id="l-92_1" type="graph">
                   <rdg wit="#B #W">entre</rdg>
                   <rdg wit="#R">antre</rdg>
                </app>
-               <app xml:id="l-92_2" type="graphemic">
+               <app xml:id="l-92_2" type="graph">
                   <rdg wit="#B #R">ii</rdg>
                   <rdg wit="#W">dos</rdg>
                </app>
-               <app xml:id="l-92_3" type="graphemic">
+               <app xml:id="l-92_3" type="graph">
                   <rdg wit="#B">euz</rdg>
                   <rdg wit="#R">euiz</rdg>
                   <rdg wit="#W">iels</rdg>
                </app>
-               <app xml:id="l-92_4" type="graphemic">
+               <app xml:id="l-92_4" type="graph">
                   <rdg wit="#B">pleine</rdg>
                   <rdg wit="#R #W">plainne</rdg>
                </app>
                <app xml:id="l-92_5" type="translation">
                   <rdg wit="#B #R #W">
-                     <app xml:id="l-92_6" type="graphemic">
+                     <app xml:id="l-92_6" type="graph">
                         <rdg wit="#B #R">paume</rdg>
                         <rdg wit="#W">palme</rdg>
                      </app>
                   </rdg>
                   <rdg wit="#M">palm</rdg>
                </app>
-               <app xml:id="l-92_7" type="lexsem:weak">
+               <app xml:id="l-92_7" type="semlex:minor">
                   <rdg wit="#B #W">tenant</rdg>
                   <rdg wit="#R">devant</rdg>
                </app>
@@ -3045,16 +3044,16 @@
                M Met dure[ndale -\-\-\-\-\-\-\-\-\-]-->
             
             <l xml:id="l-93">
-               <app xml:id="l-93_1" type="lexsem:weak">
+               <app xml:id="l-93_1" type="semlex:minor">
                   <rdg wit="#B">tret</rdg>
                   <rdg wit="#R #W">
-                     <app xml:id="l-93_2" type="graphemic">
+                     <app xml:id="l-93_2" type="graph">
                         <rdg wit="#R">tint</rdg>
                         <rdg wit="#W">tient</rdg>
                      </app>
                   </rdg>
                </app>
-               <app xml:id="l-93_3" type="graphemic">
+               <app xml:id="l-93_3" type="graph">
                   <rdg wit="#B #R">Durendart</rdg>
                   <rdg wit="#W #M">
                      <app xml:id="l-93_4" type="translation">
@@ -3063,17 +3062,17 @@
                      </app>
                   </rdg>
                </app>
-               <app xml:id="l-93_5" type="graphemic">
+               <app xml:id="l-93_5" type="graph">
                   <rdg wit="#B">don</rdg>
                   <rdg wit="#R">donc</rdg>
                   <rdg wit="#W">dont</rdg>
                </app> bien
-               <app xml:id="l-93_6" type="graphemic">
+               <app xml:id="l-93_6" type="graph">
                   <rdg wit="#B">trenche</rdg>
                   <rdg wit="#R">troiche</rdg>
                   <rdg wit="#W">trencent</rdg>
                </app>
-               <app xml:id="l-93_7" type="graphemic">
+               <app xml:id="l-93_7" type="graph">
                   <rdg wit="#B #W">li</rdg>
                   <rdg wit="#R">le</rdg>
                </app> brant
@@ -3085,11 +3084,11 @@
                W Cui il consiut ne puet aler avant-->
             
             <l xml:id="l-94">cui il consuit ne
-               <app xml:id="l-94_1" type="graphemic">
+               <app xml:id="l-94_1" type="graph">
                   <rdg wit="#B #W">puet</rdg>
                   <rdg wit="#R">pout</rdg>
                </app>
-               <app xml:id="l-94_2" type="lexsem:strong">
+               <app xml:id="l-94_2" type="semlex:major">
                   <rdg wit="#B #W" xml:id="l-94_end">aler avant</rdg>
                   <rdg wit="#R"> avoir garant</rdg>
                </app>
@@ -3101,17 +3100,17 @@
                W Et neporqant ne li valist nïant,-->
             
             <l xml:id="l-95">et ne
-               <app xml:id="l-95_1" type="graphemic">
+               <app xml:id="l-95_1" type="graph">
                   <rdg wit="#B #R">porquant</rdg>
                   <rdg wit="#W">porqant</rdg>
                </app> ne
-               <app xml:id="l-95_2" type="rewrite">
+               <app xml:id="l-95_2" type="semlex:major">
                   <rdg wit="#B #W"> li
-                     <app xml:id="l-95_3" type="graphemic">
+                     <app xml:id="l-95_3" type="graph">
                         <rdg wit="#B">vausist</rdg>
                         <rdg wit="#W">valist</rdg>
                      </app>
-                     <app xml:id="l-95_4" type="graphemic">
+                     <app xml:id="l-95_4" type="graph">
                         <rdg wit="#B">naient</rdg>
                         <rdg wit="#W">niant</rdg>
                      </app>
@@ -3126,15 +3125,15 @@
                W Ne fust « Aufrique! » que il vait escrïant.-->
             
             <l xml:id="l-96">ne
-               <app xml:id="l-96_1" type="graphemic">
+               <app xml:id="l-96_1" type="graph">
                   <rdg wit="#B #W">fust</rdg>
                   <rdg wit="#R">fut</rdg>
                </app> Aufrique
-               <app xml:id="l-96_2" type="graphemic">
+               <app xml:id="l-96_2" type="graph">
                   <rdg wit="#B">qu'il</rdg>
                   <rdg wit="#R #W">que il</rdg>
                </app>
-               <app xml:id="l-96_3" type="graphemic">
+               <app xml:id="l-96_3" type="graph">
                   <rdg wit="#B #R">va</rdg>
                   <rdg wit="#W">vait</rdg>
                </app> escriant
@@ -3146,24 +3145,24 @@
                W 5390 A tant i vint pognant rois Moysant,-->
             
             <l xml:id="l-97">
-               <app xml:id="l-97_1" type="lexsem:weak">
+               <app xml:id="l-97_1" type="semlex:minor">
                   <rdg wit="#B">avant</rdg>
                   <rdg wit="#R #W">a tant</rdg>
                </app> i vint
-               <app xml:id="l-97_2" type="order">
+               <app xml:id="l-97_2">
                   <rdg wit="#B #R">
-                     <app xml:id="l-97_3" type="graphemic">
+                     <app xml:id="l-97_3" type="graph">
                         <rdg wit="#B">roi Moisant</rdg>
                         <rdg wit="#R" xml:id="l-97_R">rois moysant</rdg>
                      </app>
                   </rdg>
                   <rdg wit="#W"></rdg>
                </app>
-               <app xml:id="l-97_4" type="graphemic">
+               <app xml:id="l-97_4" type="graph">
                   <rdg wit="#B #R">poignant</rdg>
                   <rdg wit="#W">pognant</rdg>
                </app>
-               <app xml:id="l-97_5" type="order">
+               <app xml:id="l-97_5"> <!--type="order">-->
                   <rdg wit="#B #R"></rdg>
                   <rdg wit="#W" corresp="l-97_R">rois Moysant</rdg>
                </app>
@@ -3175,11 +3174,11 @@
                W Salatïel, un molt rice amirant,-->
             
             <l xml:id="l-98">
-               <app xml:id="l-98_1" type="graphemic">
+               <app xml:id="l-98_1" type="graph">
                   <rdg wit="#B #W">Salatiel un</rdg>
                   <rdg wit="#R">Salathyel .i.</rdg>
                </app>
-               <app xml:id="l-98_2" type="graphemic">
+               <app xml:id="l-98_2" type="graph">
                   <rdg wit="#B #R">moult riche</rdg>
                   <rdg wit="#W">molt rice</rdg>
                </app> amirant
@@ -3191,7 +3190,7 @@
                W Trïamodés le parcreü, le grant,-->
             
             <l xml:id="l-99">
-               <app xml:id="l-99_1" type="lexsem:strong">
+               <app xml:id="l-99_1" type="semlex:major">
                   <rdg wit="#B #R" xml:id="l-99_BR">
                      <app xml:id="l-99_2" type="translation">
                         <rdg wit="#B #R">Cador d'Egypte</rdg>
@@ -3200,7 +3199,7 @@
                   </rdg>
                   <rdg wit="#W" xml:id="l-99_W">Triomadés</rdg>
                </app>
-               <app xml:id="l-99_3" type="graphemic">
+               <app xml:id="l-99_3" type="graph">
                   <rdg wit="#B">li percreuz li</rdg>
                   <rdg wit="#R">lou pereu lou</rdg>
                   <rdg wit="#W">le parcreü le</rdg>
@@ -3213,11 +3212,11 @@
                W Cador d'Egypte et li fors roi Balant-->
             
             <l xml:id="l-100">
-               <app xml:id="l-100_1" type="lexsem:strong">
+               <app xml:id="l-100_1" type="semlex:major">
                   <rdg wit="#B #R" corresp="l-99_W">
                      <app xml:id="l-100_2" type="translation">
                         <rdg wit="#B #R">
-                           <app xml:id="l-100_3" type="graphemic">
+                           <app xml:id="l-100_3" type="graph">
                               <rdg wit="#B">Triamodes</rdg>
                               <rdg wit="#R">Tryamodes</rdg>
                            </app>
@@ -3227,11 +3226,11 @@
                   </rdg>
                   <rdg wit="#W" corresp="l-99_BR">Cador d'Egypte</rdg>
                </app> et
-               <app xml:id="l-100_4" type="graphemic">
+               <app xml:id="l-100_4" type="graph">
                   <rdg wit="#B #W">li</rdg>
                   <rdg wit="#R">lou</rdg>
                </app>
-               <app xml:id="l-100_5" type="graphemic">
+               <app xml:id="l-100_5" type="graph">
                   <rdg wit="#B">forz</rdg>
                   <rdg wit="#R">fort</rdg>
                   <rdg wit="#W">fors</rdg>
@@ -3244,21 +3243,21 @@
                W Et Sarrasin plus de mile et set çant.-->
             
             <l xml:id="l-101">et
-               <app xml:id="l-101_1" type="graphemic">
+               <app xml:id="l-101_1" type="graph">
                   <rdg wit="#B">Sarrazin</rdg>
                   <rdg wit="#R">sarraz</rdg>
                   <rdg wit="#W">Sarrasin</rdg>
                </app> plus de
-               <app xml:id="l-101_2" type="graphemic">
+               <app xml:id="l-101_2" type="graph">
                   <rdg wit="#B #R">mil</rdg>
                   <rdg wit="#W">mile</rdg>
                </app> et
-               <app xml:id="l-101_3" type="graphemic">
+               <app xml:id="l-101_3" type="graph">
                   <rdg wit="#B">sept</rdg>
                   <rdg wit="#R">vii</rdg>
                   <rdg wit="#W">set</rdg>
                </app>
-               <app xml:id="l-101_4" type="graphemic">
+               <app xml:id="l-101_4" type="graph">
                   <rdg wit="#B #R">cent</rdg>
                   <rdg wit="#W">çant</rdg>
                </app>
@@ -3270,12 +3269,12 @@
                W 5395 La veïssiés un estor molt pesant.-->
             
             <l xml:id="l-102">la
-               <app xml:id="l-102_1" type="graphemic">
+               <app xml:id="l-102_1" type="graph">
                   <rdg wit="#B">veissiez</rdg>
                   <rdg wit="#R">veusrez</rdg>
                   <rdg wit="#W">veïssiés</rdg>
                </app> un estor
-               <app xml:id="l-102_2" type="graphemic">
+               <app xml:id="l-102_2" type="graph">
                   <rdg wit="#B #R">moult</rdg>
                   <rdg wit="#W">molt</rdg>
                </app> pesant
@@ -3287,29 +3286,29 @@
                W Aumon rescossent, car il en i ot tant,-->
             
             <l xml:id="l-103">
-               <app xml:id="l-103_1" type="graphemic">
+               <app xml:id="l-103_1" type="graph">
                   <rdg wit="#B">Hiamont</rdg>
                   <rdg wit="#R">E.</rdg>
                   <rdg wit="#W">Aumon</rdg>
                </app>
-               <app xml:id="l-103_2" type="lexsem:weak">
+               <app xml:id="l-103_2" type="semlex:minor">
                   <rdg wit="#B #W">
-                     <app xml:id="l-103_3" type="graphemic">
+                     <app xml:id="l-103_3" type="graph">
                         <rdg wit="#B">rescostrent</rdg>
                         <rdg wit="#W">recossent</rdg>
                      </app>
                   </rdg>
                   <rdg wit="#R">requeurent</rdg>
                </app>
-               <app xml:id="l-103_4" type="graphemic">
+               <app xml:id="l-103_4" type="graph">
                   <rdg wit="#B #W">car</rdg>
                   <rdg wit="#R">qar</rdg>
                </app> il
-               <app xml:id="l-103_5" type="graphemic">
+               <app xml:id="l-103_5" type="graph">
                   <rdg wit="#B #W">en</rdg>
                   <rdg wit="#R">an</rdg>
                </app> i
-               <app xml:id="l-103_6" type="graphemic">
+               <app xml:id="l-103_6" type="graph">
                   <rdg wit="#B #R">out</rdg>
                   <rdg wit="#W">ot</rdg>
                </app> tant
@@ -3321,10 +3320,10 @@
                W Et son destrier li rendent maintenant.-->
             
             <l xml:id="l-104">et son destrier li
-               <app xml:id="l-104_1" type="lexsem:strong">
+               <app xml:id="l-104_1" type="semlex:major">
                   <rdg wit="#B">liurent</rdg>
                   <rdg wit="#R #W">
-                     <app xml:id="l-104_2" type="graphemic">
+                     <app xml:id="l-104_2" type="graph">
                         <rdg wit="#R">randent</rdg>
                         <rdg wit="#W">rendent</rdg>
                      </app>
